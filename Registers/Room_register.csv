@@ -1,4 +1,4 @@
-﻿Building,Room,Use,West E ft,South N ft,East E ft,North N ft,Rectangle ft²,Basis
+﻿Building,Room,Use,West E ft,South N ft,East E ft,North N ft,Planning ft²,Basis
 A L1,101,Receiving,0,0,22,17,374,Nominal planning zone
 A L1,102,CNC shop,0,17,22,41,528,Nominal planning zone
 A L1,103,Prototype hall,22,0,64,41,1722,Nominal planning zone
@@ -36,6 +36,7 @@ A L2,209,IT / stores,12,49,28,75,416,Nominal planning zone
 A L2,210,Occupancy hold,28,49,60,75,832,Nominal planning zone
 A L2,211,Dry electronics,60,49,80,75,520,Nominal planning zone
 A L2,212,Dry break room,80,49,100,75,520,Nominal planning zone
+A L1,116,Project gallery,100,41,130,110,2140,With 70 sq ft recess at conversion
 D,401,Production lines,-232,25,-112,205,21600,Nominal planning zone
 D,402,Prototype bays,-232,-35,-112,25,7200,Nominal planning zone
 D,403,Dispatch,-232,205,-112,265,7200,Nominal planning zone
@@ -52,20 +53,20 @@ D,413,Wash 2,-92,65,-72,85,400,Nominal planning zone
 D,414,Building services,-112,85,-72,145,2400,Nominal planning zone
 D,415,Inspection,-112,145,-72,205,2400,Nominal planning zone
 D,416,Outbound,-112,205,-72,265,2400,Nominal planning zone
-B+ incl. optional wing,501,Reactor hall incl. enclosure,-7,482,137,558,10944,Nominal planning zone
-B+ incl. optional wing,502,Receiving,-15,460,43,482,1276,Nominal planning zone
-B+ incl. optional wing,503,Preparation,43,460,67,482,528,Nominal planning zone
-B+ incl. optional wing,504,Monitoring,67,460,95,482,616,Nominal planning zone
-B+ incl. optional wing,505,Entry,95,460,115,482,440,Nominal planning zone
-B+ incl. optional wing,506,Briefing,115,460,145,482,660,Nominal planning zone
-B+ incl. optional wing,507,Service plant,-15,558,20,580,770,Nominal planning zone
-B+ incl. optional wing,508,Power conversion,20,558,70,580,1100,Nominal planning zone
-B+ incl. optional wing,509,Mechanical,70,558,110,580,880,Nominal planning zone
-B+ incl. optional wing,510,Building operations,110,558,145,580,770,Nominal planning zone
-B+ incl. optional wing,511,West access,-15,482,-7,558,608,Nominal planning zone
-B+ incl. optional wing,512,East access,137,482,145,558,608,Nominal planning zone
-B+ incl. optional wing,513,Shared product test bay,161,534,225,574,2560,Nominal planning zone
-B+ incl. optional wing,514,Service aisle,145,534,161,574,640,Nominal planning zone
+B+ incl. optional wing,501,Reactor hall incl. enclosure,63,132,207,208,10944,Nominal planning zone
+B+ incl. optional wing,502,Staging,55,110,113,132,1276,Nominal planning zone
+B+ incl. optional wing,503,Preparation,113,110,137,132,528,Nominal planning zone
+B+ incl. optional wing,504,Monitoring,137,110,165,132,616,Nominal planning zone
+B+ incl. optional wing,505,Entry,165,110,185,132,440,Nominal planning zone
+B+ incl. optional wing,506,Briefing,185,110,215,132,660,Nominal planning zone
+B+ incl. optional wing,507,Service plant,55,208,90,230,770,Nominal planning zone
+B+ incl. optional wing,508,Power conversion,90,208,140,230,1100,Nominal planning zone
+B+ incl. optional wing,509,Mechanical,140,208,180,230,880,Nominal planning zone
+B+ incl. optional wing,510,Building operations,180,208,215,230,770,Nominal planning zone
+B+ incl. optional wing,511,West access,55,132,63,208,608,Nominal planning zone
+B+ incl. optional wing,512,East access,207,132,215,208,608,Nominal planning zone
+B+ incl. optional wing,513,Shared product test bay,231,184,295,224,2560,Nominal planning zone
+B+ incl. optional wing,514,Service aisle,215,184,231,224,640,Nominal planning zone
 Alternative lease (local),001,Receiving,0,0,30,20,600,Nominal planning zone
 Alternative lease (local),002,ANOR III dry fit,0,20,30,60,1200,Nominal planning zone
 Alternative lease (local),003,Bench + QA,0,60,30,80,600,Nominal planning zone

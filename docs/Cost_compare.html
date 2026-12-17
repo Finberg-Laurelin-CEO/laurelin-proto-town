@@ -55,15 +55,20 @@ footer p{font-size:12.5px}
 [hidden]{display:none!important}
 @media(max-width:840px){.cards,.cards.two{grid-template-columns:1fr}.controls{align-items:start;flex-direction:column}.title{padding:18px 0}.row input{max-width:155px}nav button{flex:1;padding:10px 6px}.brand .mono,nav button span{display:none}.horizon{padding:8px 11px}.horizon input{height:34px}.horizon{font-size:13px}}
 @media print{@page{margin:8mm;size:landscape}body{background:white;color:#111}nav,header button{display:none!important}.title{padding:10px 0}h1{font-size:25px}main{padding:0}section,section[hidden]{display:block!important;break-before:page;padding:10px 0}section:first-of-type{break-before:auto}.cards{display:grid;grid-template-columns:repeat(3,1fr)}.cards.two{grid-template-columns:repeat(2,1fr)}.controls{flex-direction:row;align-items:center}article{padding:11px}input{height:24px;border:0;border-bottom:1px solid silver}.compare{padding:8px 0;border-top:1px solid silver}article p,footer p,.row,.compare p{font-size:11px}.result output{font-size:17px}article p{padding:8px 0}section:last-of-type{padding-bottom:0}header{display:none}.title{padding:0}.title p{font-size:12px}.tag,.controls{margin:4px 0}.row{margin-top:5px}h2{font-size:20px}article{padding:8px 12px}footer{padding:7px 0}.compare div{min-width:220px}}
+.time{min-width:min(100%,276px)}
+.seed{display:grid;align-items:center;grid-template-columns:1.9fr 1.1fr 1.1fr;gap:16px;padding:13px 15px;background:#e8ebe5;border-radius:9px;margin-bottom:12px}.seed p{font-size:13px}.seed .row{margin:0}
+#study3 .row input{width:min(43%,175px)}#study3 .controls{gap:18px}
+@media screen and (max-width:840px){nav{display:grid;grid-template-columns:1fr 1fr}.seed{grid-template-columns:1fr;gap:8px}.time{width:100%}}
+@media print{#study3 .controls p,#study3 .seed p,#study3>p{font-size:10px}#study3 .controls{margin:2px 0 4px}#study3 .row{margin-top:2px}#study3 input{height:19px;font-size:12px}#study3 .seed{padding:6px 0;margin:3px 0}#study3 h3{font-size:14px}#study3 .tag{font-size:10px}#study3 .result{padding-top:6px}#study3 .compare{margin:6px 0;padding:5px 0}#study3 .result output{font-size:15px;margin:2px 0}footer{gap:0}footer p{font-size:10px}}
 </style>
 </head>
 <body>
 <main>
-<header><div class="brand"><i></i>Laurelin &nbsp; <span class="mono">PT-01 &nbsp; / &nbsp; Proto-Town, TX</span></div><button id="print">Print all studies</button></header>
+<header><div class="brand"><i></i>Laurelin &nbsp; <span class="mono">PT-01 M &nbsp; / &nbsp; Proto-Town, TX</span></div><button id="print">Print all studies</button></header>
 <div class="title"><div class="intro"><div class="label">Owner worksheet &nbsp; / &nbsp; USD</div><h1>What would each path cost?</h1>
 <p>Enter comparable quotes for each option. Use 0 only for a confirmed zero cost. A blank leaves the relevant total open. All entries stay in this tab and disappear when you reload.</p></div>
 <label class="horizon">Compare over <input id="months" type="number" inputmode="numeric" min="1" max="600" step="1" autocomplete="off" value="36"> months</label></div>
-<nav aria-label="Cost studies"><button data-tab="0" aria-pressed="true"><span>01</span>Workshop</button><button data-tab="1" aria-pressed="false"><span>02</span>Testing</button><button data-tab="2" aria-pressed="false"><span>03</span>Lodging</button></nav>
+<nav aria-label="Cost studies"><button data-tab="0" aria-pressed="true"><span>01</span>Workshop</button><button data-tab="1" aria-pressed="false"><span>02</span>Testing</button><button data-tab="2" aria-pressed="false"><span>03</span>Lodging</button><button data-tab="3" aria-pressed="false"><span>04</span>High bay</button></nav>
 <div id="studies"></div>
 <footer><small>Limits of this comparison</small>
 <p>Use one pricing date and the same treatment of taxes, financing and contingencies. Include site work, equipment, commissioning and lease exit costs where applicable. Count each expense once. Allocate only incremental costs to shared space.</p>
@@ -78,28 +83,40 @@ const shared=(id,title,tag,one,monthly,extra,body)=>'<article><h3>'+title+'</h3>
 const quotes=(id,name,tag,rate,body)=>shared(id,name,tag,'One-time total','Monthly fixed',field(id+'v',rate),body);
 const panel=(idx,title,context,demand,cards,hold)=>'<section id="study'+idx+'" '+(idx?'hidden':'')+'><h2>'+title+'</h2><div class="controls"><p>'+context+'</p>'+demand+'</div><div class="cards '+(!idx?'two':'')+'">'+cards+'</div><div class="compare" id="cmp'+idx+'" aria-live="polite"></div><p>'+hold+'</p></section>';
 $('studies').innerHTML=
-panel(0,'Start small or move directly into the growth shop?',
-'Both paths end in the same growth shop if the move falls within the comparison. Enter the growth shop quote once. The lease path uses it after the move.',
+panel(0,'Lease first or start with the connected high bay?',
+'Compare pre-seed space only. The lease path moves into M at the end of the chosen lease. The initial M quote is shared with High bay. Use that tab for later expansion costs.',
 field('delay','Months in starter lease',true),
 shared('s','Lease first, then move','4,000 sq ft &nbsp; / &nbsp; A100','Lease setup','Monthly lease + services',field('move','Move + lease exit')+field('down','Downtime cost'),
-'Count the move at the start of the first growth month. Include overlapping rent, relocation, restoration and lost work. Enter the full horizon as the lease duration to defer relocation beyond this study.')+
-shared('g','Start in the growth shop','8,900 sq ft &nbsp; / &nbsp; ground floor','One-time total','Monthly occupancy','',
-'Price the growth shop with the dock, temporary roof, supports for a future floor and cleanroom shell. Include rent or ownership costs, labor tied to the premises, maintenance and utilities. Omit any future second floor.'),
+'Count the move at the start of the first month in M. Include overlapping rent, relocation, restoration and lost work. Enter the full horizon as the lease duration to defer relocation beyond this study.')+
+shared('g','Build the connected shop first','M &nbsp; / &nbsp; 23,860 sq ft','One-time total','Monthly occupancy','',
+'Quote the 8,900 sq ft shop, 2,800 sq ft link and 12,160 sq ft open tall bay. Include foundations, future support provisions, temporary roof, dock, cleanroom shell and services. Exclude future fit-out and conversion costs.'),
 'Confirm written expansion rights and the availability of the larger space. Check freight access and the separate cost and availability of qualified testing before signing.')
 +panel(1,'How much test demand justifies dedicated space?',
 'Use the same mix of qualified runs across all options. Include mobilization, transport, changeovers and downtime in the quoted totals. Each option covers the full horizon.',
 field('runs','Total runs over horizon',true),
 quotes('x','Outside facility','Qualified provider','Cost per run','Include onboarding, retainers, handling, transport, staff travel and any minimum purchase.')+
-quotes('w','One shared wing','513 + 514 &nbsp; / &nbsp; 3,200 sq ft','Cost per run','Include the full incremental wing cost, services, changeovers and east delivery access. The current fence blocks delivery.')+
+quotes('w','One shared wing','513 + 514 &nbsp; / &nbsp; 3,200 sq ft','Cost per run','Include the full incremental wing cost, services, changeovers and delivery access. Verify industrial traffic and housing separation.')+
 quotes('d','Two independent spaces','Combined quote for both','Blended cost per run','Enter capital and monthly totals for both spaces. Use the weighted average variable cost of the same run mix.'),
 'Check peak demand against available slots, staffing and changeover time. A shared wing assumes sequential bookings. The wing is a space allowance only. Independent review must establish suitability and authorization for every test.')
 +panel(2,'How much lodging is needed on site?',
 'Count one person for one night as one guest-night. Use the same demand over the full horizon. Base the comparison on actual availability and the people present at the busiest time.',
 field('nights','Total guest-nights',true),
-quotes('r','RV parking','Temporary option','Cost per guest-night','C110 shows parking only. Count guest-nights only with approval for overnight stays. Include vehicle, pad, hookups, sanitation and upkeep.')+
+quotes('r','RV parking','Temporary option','Cost per guest-night','The interim RV pad is for parking only. Count guest-nights only with approval for overnight stays. Include vehicle, pad, hookups, sanitation and upkeep.')+
 quotes('c','Adobe house','C1 &nbsp; / &nbsp; 1,320 sq ft','Cost per guest-night','Include construction or rent, furnishings, site work, water, wastewater and cleaning.')+
 quotes('a','Three homes','C1 + C2 + C3 &nbsp; / &nbsp; 2,360 sq ft','Cost per guest-night','Use totals for all three homes and shared amenities. Count common services only once.'),
-'Check allowable occupancy, peak beds, parking, residential use, utilities, emergency access and separation from industrial activity. Include alternative lodging for periods of unavailability.');
+'Check allowable occupancy, peak beds, parking, residential use, utilities, emergency access and separation from industrial activity. Include alternative lodging for periods of unavailability. Confirm separation from research activity.')
++panel(3,'Convert one tall bay or build a detached hall later?',
+'Compare two complete build paths. Use months elapsed from opening. Each change starts the following month. Set conversion to the full horizon to defer it. The two initial M fields also update Workshop.',
+'<div class="time">'+field('seedAt','Months before seed',true)+field('bayAt','Months before conversion',true)+'</div>',
+shared('b','M · Connected high bay','23,860 → 37,740 sq ft','Initial build','Monthly before conversion',
+field('bstrip','Two strips + stub removal')+field('bretro','Reviewed protective retrofit')+field('bmove','Bench move + shutdown')+field('blost','Replacement space / lost use')+field('bpost','Monthly after conversion'),
+'Include the initial structure, 2,800 sq ft link and 12,160 sq ft open bay. Two 3,520 sq ft plant and staff strips replace 660 sq ft of link, adding 6,380 sq ft net. Price the loss of open work space through the horizon.')+
+shared('l','L · Detached research hall','8,900 → 35,600 sq ft','Initial shop','Monthly before expansion',
+field('learly','Interim tall space / services')+field('lhall','Detached shell + utilities')+field('lfit','Reviewed protective fit-out')+field('lmove','Move + disruption')+field('lpost','Monthly after expansion'),
+'Quote the shop first and the complete 19,200 sq ft research building later. Include standalone services and access. Price any equivalent high-bay work needed before the hall opens as a single interim total.'),
+'Quote comparable activities and staff access. Verify expansion rights, structural feasibility, temporary relocation, industrial access, housing proximity and approvals before relying on either path. Keep the optional test wing separate.');
+$('study3').querySelector('.cards').classList.add('two');
+$('study3').querySelector('.cards').insertAdjacentHTML('beforebegin','<div class="seed"><div><strong>Common seed scope</strong><p>7,500 sq ft upstairs and cleanroom fit-out in each path. Enter the increment once. Exclude it from both sets of monthly rates.</p></div>'+field('seedCost','One-time upgrade')+field('seedRent','Monthly increase')+'</div>');
 const read=(id,isCount=false)=>{
  const el=$(id),n=el.valueAsNumber;
  if(!el.validity.valid||!Number.isFinite(n)||n<0)return null;
@@ -127,9 +144,28 @@ function pair(base,alt,noun){
  }
  return compare(alt.name+' and '+base.name,t)
 }
+function conversion(m){
+ const seed=read('seedAt',true),early=read('bayAt',true),valid=ok(m,seed,early)&&seed<=early&&early<=m;
+ const shared=[read('seedCost'),read('seedRent')],later=valid&&early<m;
+ const seedTotal=!valid?null:seed===m?0:ok(...shared)?shared[0]+(m-seed)*shared[1]:null;
+ const timing='Choose seed, then conversion, both within the horizon. Use the full horizon to defer a stage.';
+ function path(id,items){
+  const f=read(id+'f'),monthly=read(id+'m'),post=read(id+'post'),interim=id==='l'?read('learly'):0;
+  const costs=items.map(k=>read(k)),change=later?ok(...costs)?costs.reduce((x,y)=>x+y,0):null:0;
+  const base=ok(seedTotal,f,monthly,interim)&&(!later||ok(post))?seedTotal+f+early*monthly+interim+(later?(m-early)*post:0):null;
+  const total=ok(base,change)?base+change:null;
+  result(id,total,!valid?timing:ok(total)?(later?usd(change)+' for conversion or expansion, including disruption.':'Conversion and expansion costs fall outside the horizon.'):'Complete all applicable fields, including the common seed quote.');
+  return {total,base}
+ }
+ const M=path('b',['bstrip','bretro','bmove','blost']),L=path('l',['lhall','lfit','lmove']);
+ const threshold=ok(L.total,M.base)?L.total-M.base:null;
+ const cap=!valid?timing:!later?'No conversion occurs within this horizon.':threshold===null?'Enter the L path, common seed and M upfront and monthly costs to find the break-even budget.':threshold<0?'M already costs '+usd(-threshold)+' more before any conversion spending.':'M matches L at '+usd(threshold)+' in total conversion, retrofit, move, shutdown and lost-use costs.';
+ $('cmp3').innerHTML=compare('M over this horizon',ok(M.total,L.total)?delta(M.total,L.total,'the detached path'):'Complete both paths to compare.')+compare('Conversion budget at parity',cap);
+}
 function recalc(){
  const m=read('months',true),delay=read('delay',true);
  document.querySelectorAll('.period').forEach(el=>el.textContent=m?' / '+m+' mo':'');
+ conversion(m);
  const [sf,sm,mv,dt,gf,gm]=['sf','sm','move','down','gf','gm'].map(k=>read(k));
  const direct=ok(m,gf,gm)?gf+m*gm:null;
  const timing=ok(m,delay)&&delay>=1&&delay<=m;
@@ -146,7 +182,7 @@ function recalc(){
    note=n<m?'The lower monthly cost recovers lease setup, moving and downtime after '+n+' leased month'+(n===1?'':'s')+'.':'No payback before a move within this horizon.';
   }
  }
- $('cmp0').innerHTML=compare('Lease path over this horizon',ok(first,direct)?delta(first,direct,'starting in the growth shop'):'Complete both paths to compare total outlays.')+compare('Lease duration and payback',note);
+ $('cmp0').innerHTML=compare('Lease path over this horizon',ok(first,direct)?delta(first,direct,'starting in M'):'Complete both paths to compare total outlays.')+compare('Lease duration and payback',note);
  for(const [index,q,ids,names,noun] of [[1,'runs','xwd',['outside testing','one wing','two spaces'],'run'],[2,'nights','rca',['RV parking','one house','three homes'],'guest-night']]){
   const count=read(q,true);
   let options=[...ids].map((id,i)=>{
@@ -162,7 +198,13 @@ function recalc(){
 document.querySelectorAll('[data-tab]').forEach(button=>button.onclick=()=>{
  document.querySelectorAll('[data-tab]').forEach(b=>{b.setAttribute('aria-pressed',b===button);$('study'+b.dataset.tab).hidden=b!==button});
 });
-document.addEventListener('input',recalc);$('print').onclick=()=>window.print();recalc();
+document.addEventListener('input',e=>{
+ const twin=({bf:'gf',bm:'gm',gf:'bf',gm:'bm'})[e.target.id];
+ if(twin)$(twin).value=e.target.value;
+ recalc();
+});
+if(location.hash==='#conversion')document.querySelector('[data-tab="3"]').click();
+$('print').onclick=()=>window.print();recalc();
 </script>
 </body>
 </html>
