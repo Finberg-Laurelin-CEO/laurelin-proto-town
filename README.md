@@ -1,29 +1,33 @@
 # Laurelin at Proto-Town, Texas
 
-Joseph Finberg · Laurelin Technologies · PT-01 · Revision K · 17 December 2026
+Joseph Finberg · Laurelin Technologies · PT-01 · Revision L · 17 December 2026
 
-**[Explore the campus](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/?rev=K#site)** · [Open the scrolling drawings](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=K#C101) · [Download the 48-sheet ARCH D PDF](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Campus_ARCH_D.pdf) · [Download the repository](https://github.com/Finberg-Laurelin-CEO/laurelin-proto-town/archive/refs/heads/main.zip)
+**[Compare stages in 3D](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/?rev=L#stages)** · [Open the full site](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/?rev=L#site) · [View the phase plans](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=L#G006) · [Download the 52-sheet PDF](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Campus_ARCH_D.pdf?rev=L) · [Compare quotes](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Cost_compare.html?rev=L)
 
-The immediate request is still a **3,000–5,000 sq ft starter space** with room for prototyping, a large door, clean work and material handling. The drawings explore a phased custom campus for later investment. No parcel or utility commitment is assumed.
+The first decision is whether to lease a small industrial shop or secure a site with room to grow. Please price the **8,900 sq ft single-storey shop** and an **existing 3,000–5,000 sq ft space** separately. We would also like to understand available power, delivery dates, dock access, expansion rights and how housing could be separated from industrial work. No site or utility commitment is assumed.
 
-![Campus with three homes and the separate factory](Preview/Site.png)
+![Pre-seed shop with office, dock, prototype space and cleanroom shell](Preview/Preseed.png)
 
-## Tour the proposed campus
+## Proposed sequence
 
-| Stage | Explore in 3D | Proposed use |
-|---|---|---|
-| 01 | [Site](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/#site) · [Parking](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html#C109) | Reserve land, roads and utilities. Study 22 staff and six residential spaces including ten proposed charging positions. |
-| 02 | [Shop](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/#shop) · [ANOR III](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/#anor) · [Cleanroom](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/#clean) · [Office](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/#office) | A covers 16,400 sq ft including room 115, the 1,400 sq ft seed cleanroom. See A409 for the five assumed equipment layouts. |
-| 03 | [RDG-1](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/#rdg) · [Inside the bay](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/#plusinside) · [Component study](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/#transfer) | B+ covers 19,200 sq ft. Assemble the test article in its permanent position in room 501. The animation moves only a component allowance. |
-| 04 | [Factory](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/#factory) · [Assembly lines](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/#lines) · [Dispatch](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/#dispatch-s) | D adds 60,000 sq ft for Silmaril and Telperion. Prototype each product, then validate a pilot before considering volume production. |
-| C | [Three adobe homes](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/#home-compound) · [Terrace](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/#home-terrace) · [Casitas](Drawings/Casitas_ARCH_D.pdf) | 2,360 sq ft enclosed with separate access, gardens and shared outdoor space. Residential occupancy and site suitability remain open. |
+[Download the nine phase sheets](Drawings/Phasing_ARCH_D.pdf) or open the [stage register](Stages.csv). Industrial areas below are cumulative. Housing is separate. In the model, select a stage, change the housing choice, then select **Site** to see the entire phase. On the full site map, select a building and then a room.
 
-## Drawings and models
+| Stage | Industrial area | Proposed commitment |
+|---|---:|---|
+| 00 · Lease alternative | 4,000 sq ft example | [Existing shop study](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/?rev=L#starter) with office, dock and dry-fit space for ANOR III. An alternative to 01. |
+| 01 · Pre-seed | 8,900 sq ft | [Ground floor and temporary parking](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=L#C110). Provide four desks in 105, ANOR III development in 108, a dock, a glazed hangar door and a shell for 115. Price the roof conversion, future supports and utility options before committing. |
+| 02 · Seed | 16,400 sq ft | Fit the [1,400 sq ft cleanroom](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=L#A409) and add [7,500 sq ft upstairs](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/?rev=L#office) when needed. The provisional equipment layout leaves 71.54 m² usable, subject to supplier confirmation. |
+| 03 · Research | 35,600 sq ft | Add 19,200 sq ft at B+ for [fixed RDG-1 assembly and testing](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/?rev=L#plusinside). [G008](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=L#G008) compares exterior dimensions. Protective design and operating approvals remain open. |
+| 03T · Optional | 38,800 sq ft | [Room 513](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/?rev=L#room-513) and aisle 514 would add 3,200 sq ft for sequential Silmaril and Telperion testing. The east fence blocks delivery. Resolve access and confirm compatibility. Seek qualified outside facilities for earlier tests. |
+| 04 · Production | 95,600 or 98,800 sq ft | Validate a pilot before committing to [Factory D](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/?rev=L#factory). Release [two production lines](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/?rev=L#lines) independently. The higher area includes 03T. |
+| C · Housing | Separate | Interim truck and trailer parking occupies the future west casita site. Consider the 1,320 sq ft adobe home first. Remove the pad before the two casitas. [Three homes](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/?rev=L#home-compound) total 2,360 sq ft, subject to separate approval. |
 
-- [Site and landscape](Drawings/Site_ARCH_D.pdf) · [Factory and fixed hall](Drawings/Factory_and_Hall_ARCH_D.pdf) · [Residential plans](Drawings/Housing_ARCH_D.pdf) · [Full ARCH D set](Drawings/Laurelin_PT01_K_ARCH_D.pdf)
-- [Campus STEP](STEP/AdobeCampus.step) · [Campus GLB](GLB/AdobeCampus.glb) · [Factory STEP](STEP/Factory.step) · [B+ STEP](STEP/HallPlus.step) · [Housing STEP](STEP/Court.step)
-- [Stages](Stages.csv) · [Production readiness](Registers/Production_Readiness.csv) · [Review log](Registers/Coordination.csv) · [Open reviews](Open_Reviews.md)
+## Drawings and exchange files
 
-For offline use, save [the viewer](docs/index.html) and open it in a browser with WebGL 2. The model and drawings are embedded. STEP is in millimetres, Z up. GLB is in metres, Y up. Use the active master once. The individual exports isolate parts of that master. The previous hall, trailers and older IFC files in [Archive](Archive) and earlier revisions in [Drawings](Drawings) are superseded.
+- [Full set](Drawings/Laurelin_PT01_L_ARCH_D.pdf) · [Site](Drawings/Site_ARCH_D.pdf) · [Factory and hall](Drawings/Factory_and_Hall_ARCH_D.pdf) · [Housing](Drawings/Housing_ARCH_D.pdf) · [Casitas](Drawings/Casitas_ARCH_D.pdf)
+- [Pre-seed STEP](STEP/Preseed.step) · [Lease STEP](STEP/Starter.step) · [Full campus STEP](STEP/AdobeCampus.step) · [Factory STEP](STEP/Factory.step) · [B+ with optional wing](STEP/HallPlus.step) · [Residential STEP](STEP/Court.step) · [GLB files](GLB)
+- [Production readiness](Registers/Production_Readiness.csv) · [Review log](Registers/Coordination.csv) · [Open reviews](Open_Reviews.md) · [Offline viewer](docs/index.html)
 
-**Owner concept for discussion only.** The site uses a local grid. All technical, cost, test and occupancy decisions remain open. This package does not authorize construction, procurement, installation or operation.
+The 3D viewer includes the plan set. Open it with WebGL 2. STEP uses millimetres with Z up, GLB uses metres with Y up. The full master includes optional future work. Preseed and Starter are independent alternatives. The residential geometry is carried forward from K. Earlier material in Archive and earlier revision PDFs are superseded.
+
+**Owner concept for review only.** Geometry uses a local grid. No verified parcel, operating envelope or shielding performance is implied. No construction, procurement, occupancy or test release is given.

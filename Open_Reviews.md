@@ -1,15 +1,16 @@
-# Proto-Town · Revision K owner review
+# Proto-Town · Revision L owner review
 
-Start with **C101** for the site and **G006** for the sequence. The drawings support a planning discussion. Construction, occupancy, equipment purchases, testing and product releases remain open.
+Use **G006** for sequencing, **C110** for the first commitment and **G008** for the equipment fit comparison. The site is on a local grid. This package is for design review only. It does not authorize construction, procurement, occupancy, energization or tests.
 
-| Review | What changed | Evidence still needed |
-| --- | --- | --- |
-| A and B+ · A109, M101 | B+ replaces the 10,000 sq ft hall and all 300-series studies. A and B+ total 35,600 sq ft. RDG-1 stays in room 501. | Confirm site rights, separation, specialist review and utility capacity. The T2 yard shifted 35 ft east. |
-| Factory D · A108, A208, L105 | D adds 60,000 sq ft for a total of 95,600 industrial sq ft. Silmaril and Telperion have separate prototype and production positions. | Verify actual workspace, equipment, staffing, supplier capacity and measured pilot results for each product. No rate is assumed. |
-| Shared access · L104, L105 | The north route studies loose components for B+. Products leave through H403 toward the east apron. | Review the carrier and packaged load, conflicting movements, drive crossing, buried utility corridor and onward collection. The digital checks exclude simultaneous use. |
-| Three homes · C108, L201, L202 | The homes total 2,360 enclosed sq ft, separate from industrial areas. The shared terrace grows to 591 sq ft. | Confirm residential use, separation, emergency access, water and wastewater capacity, cooking equipment and outdoor services. |
-| Parking · C107, C109, M101 | The 22 staff and six residential spaces include ten proposed charging posts. | Check backing, accessible routes, pedestrian crossings, charging demand and cable reach. C107 covers the pickup loop and forward approach to P1 only. |
+| Decision | Working proposal | Evidence needed before commitment |
+|---|---|---|
+| Pre-seed · C110, A100 | Request prices for the 8,900 sq ft ground floor of A and a 3,000–5,000 sq ft lease. The 4,000 sq ft lease model is an alternative. | Compare cash needs over the same period. Confirm expansion rights, truck and dock geometry, permitted use, site access, available service and power delivery times. Price a future floor, temporary roof, foundations and disruption now. |
+| ANOR III · 108 | Reserve room 108 for development and unpowered fit checks. | Set the approved scope and location of actual tests independently. T1 reserves space for a transformer. Obtain a utility study and an engineered design. |
+| Seed · A101, A102, A409 | Fit room 115 and move the four workstations from 105 to the upstairs team area. | Qualify the five station layouts, equipment service areas and final usable clean floor. Review stairs, lift, structure, roof conversion, egress and continued operations before committing. |
+| RDG-1 · A103, A109, G008 | The R10 reference exterior is about 82 × 13 × 21.1 ft. It exceeds the 42 × 41 ft prototype room even diagonally. Keep one permanent build and test location at 501. | Verify current equipment, rigging, support loads, utilities and site separation. No shielding performance has been assigned. Require independent protective design, review and applicable approvals before any use. |
+| Shared testing · A110 | Price an optional 3,200 sq ft wing with one scheduled bay 513 and aisle 514. Use approved outside facilities for earlier testing, subject to availability. | The east fence leaves only 10 ft beyond G54. Resolve access and property rights first. Verify packaged movement, test compatibility, changeovers, isolation, simultaneous work and staffing. |
+| Factory D · L104, L105 | Pilot each product before a 60,000 sq ft factory commitment. S3 and T3 are acceptance positions. Parts go to B+ independently of outbound articles. | Review actual demand and throughput. Verify carrier, packaging, turning, system conflicts and emergency routes. Transfer and dispatch studies are geometric only. |
+| Housing · C110, C108, L201, L202 | Interim parking on C2. If employee demand warrants, prioritize C1. Remove the pad before constructing C2 and C3. The three homes add 2,360 sq ft separately. | No overnight use assumed. Review tow path, residential rights, setbacks, separation, water, wastewater, emergency access and outdoor equipment. |
+| Parking · C107, C109, M101 | Completed site has 22 staff and six residential positions with ten proposed charging posts. | Verify stall access, pedestrian routes, electrical capacity and cable reach. C107 covers the pickup loop and forward approach to P1 only. |
 
-## Using the readiness register
-
-Copy `Production_Readiness.csv` before entering data. Filter by product and review. Assign each evidence row, link the dated record and identify any blocker, corrective action and recheck. Record the decision, scope and signoff against the same revision and lot. Each product has its own prototype, pilot and volume decisions. Copy its repeat-production rows for each subsequent lot, assigning unique IDs. Keep prior decisions intact.
+Copy the blank production register before recording evidence. Make independent decisions for each product and retain the records for each lot. Earlier observations in the coordination register remain for traceability. G006 and the current plans govern the proposed sequence.
