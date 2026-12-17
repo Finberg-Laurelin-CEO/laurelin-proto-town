@@ -1,0 +1,50 @@
+Level,ID,Use,Width ft,Depth ft,Gross planning sf,Category
+1,101,Receiving,22,17,374,works
+1,102,CNC shop,22,24,528,cnc
+1,103,Prototype hall,42,41,1722,works
+1,104,Entry,24,16,384,office
+1,105,Bench gallery,14,25,350,link
+1,106,Service spine,100,8,800,link
+1,107,Power / plant,16,26,416,support
+1,108,ANOR III,20,26,520,test
+1,109,Controls,10,10,100,test
+1,114,Clean staging,10,16,160,clean
+1,110,Gowning,22,6.5,143.0,clean
+1,111,Parts lock,20,6.5,130.0,clean
+1,112,Clean A,22,19.5,429.0,clean
+1,113,Clean B,20,19.5,390.0,clean
+1,1A,Stair A,12,26,312,support
+1,1B,Stair B,12,26,312,support
+1,1L,Lift,10,10,100,support
+1,1W1,WC 1,11,15,165,support
+1,1W2,WC 2,11,15,165,support
+2,2A,Stair A,12,26,312,support
+2,2B,Stair B,12,26,312,support
+2,2L,Lift,10,10,100,support
+2,2W1,WC 1,11,15,165,support
+2,2W2,WC 2,11,15,165,support
+2,201,Boardroom,24,16,384,office
+2,202,Executive,16,16,256,office
+2,203,Project room,14,16,224,office
+2,204,Focus,10,16,160,office
+2,205,Team landing,24,16,384,staff
+2,206,Engineering,64,25,1600,office
+2,207,Gallery,14,25,350,link
+2,208,Cross hall,100,8,800,link
+2,209,IT / stores,16,26,416,support
+2,210,Occupancy hold,32,26,832,hold
+2,211,Dry electronics,20,26,520,clean
+2,212,Dry break room,20,26,520,staff
+3,301,RDG-1 bay,106,44,4664,test
+3,302,Receiving / laydown,67,18,1206,works
+3,311,Vestibule,18,18,324,link
+3,303,Control room,20,18,360,office
+3,304,Staff entry,20,9,180,link
+3,312,WC / wash,11,9,99,support
+3,313,Change,9,9,81,link
+3,305,Service plant,30,18,540,support
+3,306,Power conversion,45,18,810,support
+3,307,Cooling plant,25,18,450,support
+3,308,Monitoring,25,18,450,support
+3,309,West access,12,44,528,link
+3,310,East access,7,44,308,link

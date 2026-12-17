@@ -1,0 +1,77 @@
+id,level,type,width,height,location,notes
+D101,1,Glazed pair,6,8,104 / S ext.,Two glazed leaves
+D102,1,Exterior door,4,8,1A / E ext.,Provisional swing
+D103,1,Exterior door,4,8,101 / W ext.,Provisional swing
+D104,1,Exterior door,4,8,106 / W ext.,Provisional swing
+D105,1,Exterior door,4,8,106 / E ext.,Provisional swing
+D106,1,Exterior door,4,8,1B / W ext.,Provisional swing
+D107,1,Exterior pair,6,8,107 / N ext.,Paired leaves
+D108,1,Hinged door,4,8,104 / 1A,Provisional swing
+D109,1,Hinged door,4,8,103 / 104,Provisional swing
+D110,1,Hinged door,4,8,102 / 106,Provisional swing
+D111,1,Sliding door,10,8,103 / 106,Travel to be confirmed
+D112,1,Hinged door,4,8,103 / 106,Provisional swing
+D113,1,Hinged door,3.5,8,1W1 / 106,Provisional swing
+D114,1,Hinged door,3.5,8,1W2 / 106,Provisional swing
+D115,1,Hinged door,4.0,8,106 / 1B,Provisional swing
+D116,1,Hinged door,4,8,106 / 107,Provisional swing
+D117,1,Sliding door,10,8,106 / 108,Travel to be confirmed
+D118,1,Hinged door,4,8,106 / 109,Provisional swing
+D119,1,Hinged door,4,8,106 / 110,Provisional swing
+D120,1,Sliding door,9,8,106 / 111,Travel to be confirmed
+D121,1,Hinged door,4,8,110 / 112,Provisional swing
+D122,1,Sliding door,9,8,111 / 113,Travel to be confirmed
+D123,1,Sliding door,8,8,112 / 113,Travel to be confirmed
+D124,1,Sliding door,6,8,114 / 112,Travel to be confirmed
+H101,1,Dock shutter,10,10,101 / S ext.,Depressed approach
+H102,1,Folding hangar,40,16,103 / S ext.,Exterior fold study
+H103,1,Roll-up,10,11,102 / 103,Internal transfer
+L101,1,Lift landing,4,8,105 / 1L,Centre opening
+W101,1,Fixed glass,5,8,104 / S ext.,Sill 1 ft above floor
+W102,1,Fixed glass,5,8,104 / S ext.,Sill 1 ft above floor
+W103,1,Vision panel,4,5,103 / 105,Sill 3 ft above floor
+D201,2,Hinged door,4,8,205 / 2A,Provisional swing
+D202,2,Hinged door,4,8,201 / 206,Provisional swing
+D203,2,Hinged door,4,8,202 / 206,Provisional swing
+D204,2,Hinged door,4,8,203 / 206,Provisional swing
+D205,2,Hinged door,3.5,8,204 / 206,Provisional swing
+D206,2,Hinged door,3.5,8,2W1 / 208,Provisional swing
+D207,2,Hinged door,3.5,8,2W2 / 208,Provisional swing
+D208,2,Hinged door,4.0,8,208 / 2B,Provisional swing
+D209,2,Hinged door,4,8,208 / 209,Provisional swing
+D210,2,Hinged door,4,8,208 / 210,Provisional swing
+D211,2,Hinged door,4,8,208 / 211,Provisional swing
+D212,2,Hinged door,4,8,208 / 212,Provisional swing
+L201,2,Lift landing,4,8,207 / 2L,Centre opening
+W201,2,Fixed glass,16,6,201 / S ext.,Sill 3 ft above floor
+W202,2,Fixed glass,12,6,202 / S ext.,Sill 3 ft above floor
+W203,2,Fixed glass,10,6,203 / S ext.,Sill 3 ft above floor
+W204,2,Fixed glass,7,6,204 / S ext.,Sill 3 ft above floor
+W205,2,Fixed glass,18,6,205 / S ext.,Sill 3 ft above floor
+W206,2,Fixed glass,9,6,201 / W ext.,Sill 3 ft above floor
+W207,2,Fixed glass,8,6,206 / W ext.,Sill 3 ft above floor
+W208,2,Fixed glass,7,6,206 / W ext.,Sill 3 ft above floor
+W209,2,Fixed glass,4,6,208 / E ext.,Sill 3 ft above floor
+W210,2,Fixed glass,8,6,212 / E ext.,Sill 3 ft above floor
+W211,2,Fixed glass,9,6,212 / E ext.,Sill 3 ft above floor
+W212,2,Fixed glass,14,6,211 / N ext.,Sill 3 ft above floor
+W213,2,Fixed glass,14,6,212 / N ext.,Sill 3 ft above floor
+D301,3,Exterior door,4,8,302 / S ext.,Provisional swing
+D302,3,Exterior door,4,8,304 / S ext.,Provisional swing
+D303,3,Exterior door,4.0,8,310 / E ext.,Provisional swing
+D304,3,Exterior door,4,8,305 / W ext.,Provisional swing
+D305,3,Exterior door,4,8,308 / N ext.,Provisional swing
+D306,3,Hinged door,4.0,8,303 / 304,Provisional swing
+D307,3,Vestibule door,4.0,8,311 / 303,Shown closed
+D308,3,Hinged door,4,8,313 / 310,Provisional swing
+D309,3,Hinged door,8.5,10,309 / 305,Provisional swing
+D310,3,Hinged door,4.0,8,310 / 308,Provisional swing
+D311,3,Hinged door,8,10,305 / 306,Provisional swing
+D312,3,Hinged door,4,8,306 / 307,Provisional swing
+D313,3,Hinged door,4,8,307 / 308,Provisional swing
+D314,3,Hinged door,4,8,312 / 313,Provisional swing
+H301,3,Freight shutter,24,20,302 / S ext.,Overhead closure
+H302,3,Freight shutter,20.0,22,309 / W ext.,Overhead closure
+P301,3,Transfer panel,6,9,311 / 301,Closed face only
+P302,3,End cover,22,21,309 / 301,Removable face only
+P303,3,End cover,22,21,301 / 310,Removable face only
