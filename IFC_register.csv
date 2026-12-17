@@ -110,7 +110,7 @@ WALL-3-x-522--14.4,2DyLJQHEbT5925Z_YjDHAr,IfcWall,WALL-3-x-522--14.4 partition,3
 WALL-3-y-52-460.6,2yzTVePzzLIPC$Quv6hkro,IfcWall,WALL-3-y-52-460.6 partition,3,03,15.78864,140.39088,0.0,0.12192,5.30352,4.2672
 void/H101,2Di8WOtKjG3h6e49LDPPij,IfcOpeningElement,H101 nominal void,1,02,1.8288,-0.024384,0.0,3.048,0.231648,3.048
 H101,2BkyrpOz5MUeSjIU8xXj5m,IfcDoor,H101 | Dock shutter,1,02,1.8288,0.065532,0.0,3.048,0.051816,3.048
-void/H102,2$wYKVt3vVNxmEIiFVaW8b,IfcOpeningElement,H102 nominal void,1,02,6.7056,-0.024384,0.0,12.192,0.231648,4.8768
+void/H102,2$wYKVt3vVNxmEIiFVaW8b,IfcOpeningElement,H102 nominal void,1,02,6.443472,-0.024384,0.0,12.716256,0.231648,5.42544
 H102,2ebWLiuUTTEBCQOKM9Hxla,IfcDoor,H102 | Folding hangar,1,02,6.7056,0.065532,0.0,12.192,0.051816,4.8768
 void/W101,3VtjloD4jNZ9g7OXbYoOWS,IfcOpeningElement,W101 nominal void,1,02,20.7264,-0.024384,0.3048,1.524,0.231648,2.4384
 W101,24wy_JVfrLUvrTXafN1Dbu,IfcWindow,W101 | Fixed glass,1,02,20.7264,0.073152,0.3048,1.524,0.036576,2.4384
@@ -254,6 +254,8 @@ void/D311,3tRO3uaIHQZgaMa9JzhqXn,IfcOpeningElement,D311 nominal void,3,03,4.4927
 D311,2hCnFYaY9STvuetJEu89QZ,IfcDoor,D311 | Hinged door,3,03,4.546092,160.02,0.0,0.051816,2.4384,3.048
 void/D312,1TXnj0U55O0R3UZ8HPyS6d,IfcOpeningElement,D312 nominal void,3,03,18.208752,160.9344,0.0,0.158496,1.2192,2.4384
 D312,0R72igUkPHtelsLrCqNXda,IfcDoor,D312 | Hinged door,3,03,18.262092,160.9344,0.0,0.051816,1.2192,2.4384
+void/M306,2FbvUt5HjHJBZ$U92cWeDs,IfcOpeningElement,M306 panel recess,3,03,5.0292,164.392356,0.021336,12.8016,0.216408,3.6576
+M306,13V$DdJ9jPghbujBaBScS4,IfcBuildingElementProxy,M306 | closed wall set,3,03,5.0292,164.41674,0.021336,12.8016,0.16764,3.6576
 L2 slab-Upper plate-1,05y1xULzPMzRhqI0aD5iGQ,IfcSlab,Upper plate,2,02,0.18288,0.18288,5.6388,26.63952,4.69392,0.4572
 L2 slab-Upper plate-2,0EjHUfVSDHKRhWkTOeKSEa,IfcSlab,Upper plate,2,02,0.18288,4.8768,5.6388,23.59152,3.048,0.4572
 L2 slab-Upper plate-3,1Y7G3lM8nMNfzu94IoZzRQ,IfcSlab,Upper plate,2,02,0.18288,7.9248,5.6388,30.11424,7.0104,0.4572
@@ -261,11 +263,11 @@ L2 slab-Upper plate-4,1_fwTTdpXNqPCR4PaS9H3D,IfcSlab,Upper plate,2,02,3.6576,14.
 L1 skin-dock jamb-1,1irac7S9TRpOrB3GRC_0Ot,IfcBuildingElementPart,dock jamb,1,02,1.719072,-0.05334,0.0,0.109728,0.28956,3.16992
 L1 skin-dock jamb-2,304LmS_H5Gx8qS3By6U1CN,IfcBuildingElementPart,dock jamb,1,02,4.8768,-0.05334,0.0,0.109728,0.28956,3.16992
 L1 skin-dock header-1,2b7W9$QwnPn8UeK35ZNHL7,IfcBuildingElementPart,dock header,1,02,1.7526,-0.06096,3.048,3.2004,0.3048,0.18288
-L1 skin-hangar jamb-1,1NiJ24Y8TKGx41hAe67M97,IfcBuildingElementPart,hangar jamb,1,02,6.541008,0.0,0.0,0.164592,0.18288,4.8768
-L1 skin-hangar side support-1,09RgwdfeDNohWpbqkUCct3,IfcBuildingElementPart,hangar side support,1,02,6.638544,-0.19812,0.0,0.067056,0.19812,5.42544
-L1 skin-hangar jamb-2,3uypOEyebHbuLddOLjfpxl,IfcBuildingElementPart,hangar jamb,1,02,18.8976,0.0,0.0,0.164592,0.18288,4.8768
-L1 skin-hangar side support-2,29IB6Hig1RsAPmLm9Rx6sG,IfcBuildingElementPart,hangar side support,1,02,18.8976,-0.19812,0.0,0.067056,0.19812,5.42544
-L1 skin-hangar header-1,0KLjhjIubVYgF8BsfrkPYt,IfcBuildingElementPart,hangar header,1,02,6.541008,0.0,4.8768,12.521184,0.33528,0.54864
+L1 skin-hangar jamb-1,1NiJ24Y8TKGx41hAe67M97,IfcBuildingElementPart,hangar jamb,1,02,6.443472,0.0,0.0,0.164592,0.18288,4.8768
+L1 skin-hangar side support-1,09RgwdfeDNohWpbqkUCct3,IfcBuildingElementPart,hangar side support,1,02,6.541008,-0.19812,0.0,0.067056,0.19812,5.42544
+L1 skin-hangar jamb-2,3uypOEyebHbuLddOLjfpxl,IfcBuildingElementPart,hangar jamb,1,02,18.995136,0.0,0.0,0.164592,0.18288,4.8768
+L1 skin-hangar side support-2,29IB6Hig1RsAPmLm9Rx6sG,IfcBuildingElementPart,hangar side support,1,02,18.995136,-0.19812,0.0,0.067056,0.19812,5.42544
+L1 skin-hangar header-1,0KLjhjIubVYgF8BsfrkPYt,IfcBuildingElementPart,hangar header,1,02,6.443472,0.10668,4.8768,12.716256,0.3048,0.54864
 L1 stairs-Stair tread-1,1F3ifPWV1MM9kbpQx$Bff_,IfcBuildingElementPart,Stair tread,1,02,0.3048,16.4592,0.065701,1.46304,0.27432,0.103632
 L1 stairs-Stair tread-2,1FG_7m0lPNARbJ3gnANNMJ,IfcBuildingElementPart,Stair tread,1,02,1.8288,21.12264,3.113701,1.46304,0.27432,0.103632
 L1 stairs-Stair tread-3,3vaX_5WqHNfwpaUo80EVK$,IfcBuildingElementPart,Stair tread,1,02,0.3048,16.73352,0.235035,1.46304,0.27432,0.103632
@@ -355,6 +357,8 @@ Roof-Air handling allowance-3,3ZI5DqdJzU58CzQbbKGOnt,IfcBuildingElementProxy,Air
 L1 entry-Entry canopy-1,0ENO3Cs_bSvxFpHvPnD17s,IfcBuildingElementPart,Entry canopy,1,02,19.5072,-2.7432,3.16992,10.9728,2.7432,0.18288
 L1 entry-Entry column-1,0JZ45l7$bTNQveDh3BQ_pF,IfcBuildingElementPart,Entry column,1,02,19.812,-2.4384,0.0,0.128016,0.128016,3.16992
 L1 entry-Entry column-2,3g3pIV6_LQDvYQQkrJ2qZO,IfcBuildingElementPart,Entry column,1,02,30.0228,-2.4384,0.0,0.128016,0.128016,3.16992
+Site near-Dock bumper-1,2wgH9JV4zHKg6YZ_InAkXv,IfcBuildingElementProxy,Dock bumper,0,01,1.63068,-0.35052,-0.6096,0.13716,0.3048,0.6096
+Site near-Dock bumper-2,0bgN4vlPHLixuVgmwWKkUh,IfcBuildingElementProxy,Dock bumper,0,01,4.953,-0.35052,-0.6096,0.13716,0.3048,0.6096
 Site near-Dock head seal-1,2iQctPWh5OjfRH1r_un0NL,IfcBuildingElementProxy,Dock head seal,0,01,1.63068,-0.35052,3.048,3.45948,0.35052,0.24384
 L1 kit-CNC base-1,0KEmchUZ5OSvrHXR05PxS$,IfcFurniture,CNC base,1,02,0.9144,8.2296,0.012192,4.2672,2.4384,0.3048
 L1 kit-CNC enclosure-1,16TLR7WiTMBgmS2MwnT_Om,IfcFurniture,CNC enclosure,1,02,0.9144,8.2296,0.316992,4.2672,2.4384,2.1336
@@ -471,10 +475,11 @@ L2 kit-Sink-1,1a4aIhubvKfOiXNDlupkgy,IfcFurniture,Sink,2,02,26.2128,10.0584,6.10
 L2 kit-WC-2,1l_N9qxXXVXOo8M1b4DnqR,IfcFurniture,WC,2,02,28.0416,8.2296,6.108192,0.70104,0.9144,0.51816
 L2 kit-Sink-2,1pJR88FmDJYOCskIWxfdqK,IfcFurniture,Sink,2,02,29.5656,10.0584,6.108192,0.6096,0.9144,0.79248
 Site near-Concrete paving-1,3CoCkcjjvJ3xHo1o642DMk,IfcBuildingElementProxy,Concrete paving,0,01,-6.7056,-40.8432,-0.10668,7.9248,28.0416,0.10668
-Site near-Concrete paving-2,3T5aBGsHbG7eZ5_JUe1y0$,IfcBuildingElementProxy,Concrete paving,0,01,-6.7056,-12.8016,-0.10668,6.096,1.2192,0.10668
-Site near-Concrete paving-3,0r5dVPP3LSGggWWO2i_nj2,IfcBuildingElementProxy,Concrete paving,0,01,0.6096,-12.8016,-0.10668,0.6096,1.2192,0.10668
-Site near-Concrete paving-4,0j2NxVozfUxhMba8kjzi$d,IfcBuildingElementProxy,Concrete paving,0,01,-6.7056,-11.5824,-0.10668,7.9248,11.5824,0.10668
-Site near-Concrete paving-5,3hxzVM5wTVkg5ODpVMSBV0,IfcBuildingElementProxy,Concrete paving,0,01,5.4864,-40.8432,-0.10668,15.8496,40.8432,0.10668
+Site near-Concrete paving-2,3T5aBGsHbG7eZ5_JUe1y0$,IfcBuildingElementProxy,Concrete paving,0,01,-6.7056,-12.8016,-0.10668,0.6096,1.2192,0.10668
+Site near-Concrete paving-3,0r5dVPP3LSGggWWO2i_nj2,IfcBuildingElementProxy,Concrete paving,0,01,-4.8768,-12.8016,-0.10668,4.2672,1.2192,0.10668
+Site near-Concrete paving-4,0j2NxVozfUxhMba8kjzi$d,IfcBuildingElementProxy,Concrete paving,0,01,0.6096,-12.8016,-0.10668,0.6096,1.2192,0.10668
+Site near-Concrete paving-5,3hxzVM5wTVkg5ODpVMSBV0,IfcBuildingElementProxy,Concrete paving,0,01,-6.7056,-11.5824,-0.10668,7.9248,11.5824,0.10668
+Site near-Concrete paving-6,3_4XCft$nSfRwWrvh6kpbP,IfcBuildingElementProxy,Concrete paving,0,01,5.4864,-40.8432,-0.10668,15.8496,40.8432,0.10668
 Site near-Dock transition-1,2ugUapRmrP3hBXzmLd0_bO,IfcBuildingElementProxy,Dock transition,0,01,1.2192,-40.8432,-0.10668,4.2672,3.6576,0.10668
 Site near-Concrete dock wall-1,21Rj2PXsjUMuPgVfck0MFM,IfcBuildingElementProxy,Concrete dock wall,0,01,1.09728,-37.1856,-1.47828,0.12192,37.1856,1.53924
 Site near-Rail-1,2vb$cl0lfIvuR8akJpQVL2,IfcBuildingElementProxy,Rail,0,01,1.12776,-36.2712,0.6096,0.051816,35.9664,0.042672
@@ -482,8 +487,8 @@ Site near-Rail-2,0G4wy6$8XMSAOgbgyM6d$b,IfcBuildingElementProxy,Rail,0,01,1.1277
 Site near-Concrete dock wall-2,1c_igWqkDGJvV5Y5hZ7z8H,IfcBuildingElementProxy,Concrete dock wall,0,01,5.4864,-37.1856,-1.47828,0.12192,37.1856,1.53924
 Site near-Rail-3,0JYO9CJMLKcB9QcIfdzZli,IfcBuildingElementProxy,Rail,0,01,5.51688,-36.2712,0.6096,0.051816,35.9664,0.042672
 Site near-Rail-4,3O7WW5khfMketwmLMwwvpF,IfcBuildingElementProxy,Rail,0,01,5.51688,-36.2712,1.0668,0.051816,35.9664,0.042672
-Site near-Stripe-1,1s94FxLnfSwhhdOEUhbxMw,IfcBuildingElementProxy,Stripe,0,01,9.144,-26.2128,0.0,0.097536,26.12136,0.003658
-Site near-Stripe-2,3VCWgU1IXPxRfROMU_as9b,IfcBuildingElementProxy,Stripe,0,01,16.4592,-26.2128,0.0,0.097536,26.12136,0.003658
+Site near-Stripe-1,1s94FxLnfSwhhdOEUhbxMw,IfcBuildingElementProxy,Stripe,0,01,9.144,-26.2128,0.0,0.097536,25.908,0.003658
+Site near-Stripe-2,3VCWgU1IXPxRfROMU_as9b,IfcBuildingElementProxy,Stripe,0,01,16.4592,-26.2128,0.0,0.097536,25.908,0.003658
 Site near-Entry walk-1,0ab_rUWK9UVv9WGngppjlA,IfcBuildingElementProxy,Entry walk,0,01,21.336,-4.2672,-0.10668,12.192,4.2672,0.10668
 Site near-East walk-1,2JSph8NbHUUODPhmjFYr9e,IfcBuildingElementProxy,East walk,0,01,30.48,0.0,-0.10668,3.048,24.384,0.10668
 Site near-West walk-1,2vvaTW3GbTMwy$q64ZeId4,IfcBuildingElementProxy,West walk,0,01,-2.1336,0.0,-0.10668,2.1336,24.0792,0.10668
@@ -508,8 +513,22 @@ Site campus-Perimeter rail-3,3B8Txena5SrvFl79qms1HR,IfcBuildingElementProxy,Peri
 Site campus-Perimeter rail-4,1zO9QWM8PSywOLb4TRDzfI,IfcBuildingElementProxy,Perimeter rail,0,01,-22.2504,124.968,1.70688,0.12192,47.5488,0.054864
 Site campus-Perimeter rail-5,29aaoUvvrQMO94QK_hq8iZ,IfcBuildingElementProxy,Perimeter rail,0,01,60.96,124.968,0.3048,0.12192,47.5488,0.054864
 Site campus-Perimeter rail-6,1B1mOqOhzQwQrRP9M9Ne6k,IfcBuildingElementProxy,Perimeter rail,0,01,60.96,124.968,1.70688,0.12192,47.5488,0.054864
-Site campus-Perimeter rail-7,1SoMxFDMLMZf8ftiUEUaJa,IfcBuildingElementProxy,Perimeter rail,0,01,-22.2504,172.5168,0.3048,83.2104,0.12192,0.054864
-Site campus-Perimeter rail-8,2x$51j_YPU9Ro2wQlNpq3r,IfcBuildingElementProxy,Perimeter rail,0,01,-22.2504,172.5168,1.70688,83.2104,0.12192,0.054864
+Site campus-Perimeter rail-7,1SoMxFDMLMZf8ftiUEUaJa,IfcBuildingElementProxy,Perimeter rail,0,01,-22.2504,172.5168,0.3048,27.2796,0.12192,0.054864
+Site campus-Perimeter rail-8,2x$51j_YPU9Ro2wQlNpq3r,IfcBuildingElementProxy,Perimeter rail,0,01,17.8308,172.5168,0.3048,43.1292,0.12192,0.054864
+Site campus-306 perimeter screen-1,0Gv5cPCg9NlRUymbEAqbYb,IfcBuildingElementProxy,306 perimeter screen,0,03,5.071872,172.535088,0.3048,2.048256,0.067056,0.054864
+Site campus-306 perimeter screen-2,0fE3sW0iHVBel1_LnZXNnK,IfcBuildingElementProxy,306 perimeter screen,0,03,7.205472,172.535088,0.3048,2.048256,0.067056,0.054864
+Site campus-306 perimeter screen-3,1Va457j21TYhVcQbHpCcvA,IfcBuildingElementProxy,306 perimeter screen,0,03,9.339072,172.535088,0.3048,2.048256,0.067056,0.054864
+Site campus-306 perimeter screen-4,3bdHIhNWvUl9fKb5UQROVx,IfcBuildingElementProxy,306 perimeter screen,0,03,11.472672,172.535088,0.3048,2.048256,0.067056,0.054864
+Site campus-306 perimeter screen-5,1s1VsCNsjQSPDBxcaJ7ZZ3,IfcBuildingElementProxy,306 perimeter screen,0,03,13.606272,172.535088,0.3048,2.048256,0.067056,0.054864
+Site campus-306 perimeter screen-6,3RTqMbzp9Lrer$Oke6SQMs,IfcBuildingElementProxy,306 perimeter screen,0,03,15.739872,172.535088,0.3048,2.048256,0.067056,0.054864
+Site campus-Perimeter rail-9,0xBWwBtIDSvQqaOMRmKmIQ,IfcBuildingElementProxy,Perimeter rail,0,01,-22.2504,172.5168,1.70688,27.2796,0.12192,0.054864
+Site campus-Perimeter rail-10,10lJ1WuCjUFghBI$$oRiL8,IfcBuildingElementProxy,Perimeter rail,0,01,17.8308,172.5168,1.70688,43.1292,0.12192,0.054864
+Site campus-306 perimeter screen-7,0XLp8t4hjK1escGpz$JCXk,IfcBuildingElementProxy,306 perimeter screen,0,03,5.071872,172.535088,1.70688,2.048256,0.067056,0.054864
+Site campus-306 perimeter screen-8,33EwSpbxvOufz38SqigUnS,IfcBuildingElementProxy,306 perimeter screen,0,03,7.205472,172.535088,1.70688,2.048256,0.067056,0.054864
+Site campus-306 perimeter screen-9,0Y4KTOc7DSQhhkBlitIFZ5,IfcBuildingElementProxy,306 perimeter screen,0,03,9.339072,172.535088,1.70688,2.048256,0.067056,0.054864
+Site campus-306 perimeter screen-10,1UkMha6MDUBxkBqtCrQBFc,IfcBuildingElementProxy,306 perimeter screen,0,03,11.472672,172.535088,1.70688,2.048256,0.067056,0.054864
+Site campus-306 perimeter screen-11,1ZukrGEB1V4RW4vRmSwUW1,IfcBuildingElementProxy,306 perimeter screen,0,03,13.606272,172.535088,1.70688,2.048256,0.067056,0.054864
+Site campus-306 perimeter screen-12,3ZwtoZmkHSaPeaZJpMgLGm,IfcBuildingElementProxy,306 perimeter screen,0,03,15.739872,172.535088,1.70688,2.048256,0.067056,0.054864
 Site campus-Industrial court-1,0O7uwFLR5QFhrkyLb31lpp,IfcBuildingElementProxy,Industrial court,0,01,-22.21992,124.99848,-0.115824,83.17992,47.48784,0.09144
 Site campus-RDG receiving apron-1,2uWu54JprNkQJ5_31FtTHP,IfcBuildingElementProxy,RDG receiving apron,0,01,-9.144,128.016,-0.10668,42.672,12.192,0.10668
 Site campus-Utility corridor-1,1NfQRLI3bHeQo88yQ_ql4$,IfcBuildingElementProxy,Utility corridor,0,01,11.5824,22.86,-0.10668,3.6576,105.156,0.10668
@@ -1081,6 +1100,14 @@ L2 stairs-Stair upper guard-2,3fjkIEBefU8hTIU6t0yxW3,IfcRailing,Stair upper guar
 L2 stairs-Stair upper rail-2,3VrQJiHRrHwROcqUtW8Z5q,IfcRailing,Stair upper rail,2,02,0.237744,16.480536,7.022592,1.581912,0.048768,0.048768
 L2 stairs-Stair upper turn-2,1xbw1WmgzI6RYnDbABLND_,IfcBuildingElementPart,Stair upper turn,2,02,1.819656,16.410432,7.022592,0.097536,0.048768,0.048768
 L2 stairs-Stair upper return-2,038Ch_yF9OEwa3UgQAmAIa,IfcBuildingElementPart,Stair upper return,2,02,1.819656,16.4592,7.022592,0.048768,0.070104,0.048768
+Site near-Dock face-1,13uHIDdrPQgw8Ac6ztXFkV,IfcBuildingElementProxy,Dock face,0,01,1.2192,-0.04572,-1.2192,0.9144,0.04572,1.2192
+Site near-Dock face-2,3k41BLRIzU3Oyi9N8HZNXW,IfcBuildingElementProxy,Dock face,0,01,4.572,-0.04572,-1.2192,0.9144,0.04572,1.2192
+Site near-Dock face-3,2ZRFFRPg5HFR9Kx_awM1rT,IfcBuildingElementProxy,Dock face,0,01,2.1336,-0.04572,-1.2192,2.4384,0.04572,0.67056
+Site near-Cassette back-1,2VOQ91pfzINfqDsIBuoRxR,IfcBuildingElementProxy,Cassette back,0,01,2.1336,-0.04572,-0.54864,2.4384,0.04572,0.50292
+Site near-Cassette sill-1,3j9IeBaNPJeQHBgSk0cIrW,IfcBuildingElementProxy,Cassette sill,0,01,2.1336,-0.188976,-0.04572,2.4384,0.188976,0.04572
+Site near-Stowed lip-1,0UrSaX$JnUWA8QKQqF4NKd,IfcBuildingElementProxy,Stowed lip,0,01,2.188464,-0.188976,-0.44196,2.328672,0.03048,0.39624
+Site near-Cassette cheek-1,1ozfbqCLbN6OvwogU$vY1W,IfcBuildingElementProxy,Cassette cheek,0,01,2.1336,-0.188976,-0.54864,0.054864,0.143256,0.50292
+Site near-Cassette cheek-2,2NwxrwCRXL9ep3BXlz58Zg,IfcBuildingElementProxy,Cassette cheek,0,01,4.517136,-0.188976,-0.54864,0.054864,0.143256,0.50292
 Site near-Dock ramp-1,30TpRXKD5Nt9WWU9WiAtbt,IfcBuildingElementProxy,Dock ramp,0,01,1.2192,-37.1856,-0.073152,4.2672,2.4384,0.073152
 Site near-Lane backing-1,1PfoWKQXvO3QgJSqsMDpLp,IfcBuildingElementProxy,Lane backing,0,01,1.2192,-37.1856,-0.179832,4.2672,2.4384,0.10668
 Site near-Dock ramp-2,22CIybrG5N3ABtwE83WK0K,IfcBuildingElementProxy,Dock ramp,0,01,1.2192,-34.7472,-1.243584,4.2672,19.5072,1.170432
@@ -1089,10 +1116,106 @@ Site near-Dock ramp-3,07HoZkBKXNQ85E294scgLg,IfcBuildingElementProxy,Dock ramp,0
 Site near-Lane backing-3,21jk1OmTbK9fepLR4f00sT,IfcBuildingElementProxy,Lane backing,0,01,1.2192,-15.24,-1.437132,4.2672,2.8956,0.10668
 Site near-Dock well-1,2mpur_b7LJhQKu5xFSFAYw,IfcBuildingElementProxy,Dock well,0,01,1.2192,-12.0396,-1.330452,4.2672,11.99388,0.111252
 Site near-Lane backing-4,0UXFWZmjXPkeHxi8rdyhxX,IfcBuildingElementProxy,Lane backing,0,01,1.2192,-12.0396,-1.437132,4.2672,11.99388,0.10668
-Site near-Dock channel-1,0Tv6QpH2XGHf0g5R8avTks,IfcBuildingElementProxy,Dock channel,0,01,1.2192,-12.3444,-1.741932,4.2672,0.3048,0.036576
+Site near-Dock channel-1,0Tv6QpH2XGHf0g5R8avTks,IfcBuildingElementProxy,Dock channel,0,01,1.2192,-12.3444,-1.833372,4.2672,0.3048,0.036576
+Site near-Grate rim-1,1VN56rjRbKhQ1iNwC6ic8d,IfcBuildingElementProxy,Grate rim,0,01,1.2192,-12.3444,-1.360932,4.2672,0.03048,0.03048
+Site near-Channel lining-1,1HIez4QRDPpe$s5J55MJlP,IfcBuildingElementProxy,Channel lining,0,01,1.2192,-12.3444,-1.796796,4.2672,0.03048,0.435864
+Site near-Grate rim-2,05heFix2DRg9$KoBZJrvkS,IfcBuildingElementProxy,Grate rim,0,01,1.2192,-12.07008,-1.360932,4.2672,0.03048,0.03048
+Site near-Channel lining-2,3g727n3xHSfhnsthaT1EWx,IfcBuildingElementProxy,Channel lining,0,01,1.2192,-12.07008,-1.796796,4.2672,0.03048,0.435864
+Site near-Channel lining-3,2Wqqg0NezRNhNGvk7hkZoW,IfcBuildingElementProxy,Channel lining,0,01,5.45592,-12.31392,-1.796796,0.03048,0.24384,0.435864
+Site near-Grate bar-1,2cjPMkW5DLRv1CoVWiPAZH,IfcBuildingElementProxy,Grate bar,0,01,1.237488,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-2,31YmRBnk9PBwS$YOtBPPIu,IfcBuildingElementProxy,Grate bar,0,01,1.313688,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-3,06DnU8XVTT8RBaTaF_JEpr,IfcBuildingElementProxy,Grate bar,0,01,1.389888,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-4,0NfURxutbGzhkjA7OCGxDY,IfcBuildingElementProxy,Grate bar,0,01,1.466088,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-5,0a2RECyO1UJ9KwrsXjSShB,IfcBuildingElementProxy,Grate bar,0,01,1.542288,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-6,0PYg$OZxPGL90aiZDNo04K,IfcBuildingElementProxy,Grate bar,0,01,1.618488,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-7,0VsVfKACbNzOt1R82OaC_K,IfcBuildingElementProxy,Grate bar,0,01,1.694688,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-8,2jv3kpzRzM0gB5Cl2khu3J,IfcBuildingElementProxy,Grate bar,0,01,1.770888,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-9,0EQb1JFGTN39Oo$DtpvU0x,IfcBuildingElementProxy,Grate bar,0,01,1.847088,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-10,3L5EP3ZYTQ7Oq0CJEAf5dF,IfcBuildingElementProxy,Grate bar,0,01,1.923288,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-11,2n7FVtUxHJOOzm6$WkeDrl,IfcBuildingElementProxy,Grate bar,0,01,1.999488,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-12,1XKWDSrDXGDOv1npsYqPqq,IfcBuildingElementProxy,Grate bar,0,01,2.075688,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-13,2UtOyO_a5PHOAuYrnP$unI,IfcBuildingElementProxy,Grate bar,0,01,2.151888,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-14,1aIe2w85DNiB$7KBg6FLcz,IfcBuildingElementProxy,Grate bar,0,01,2.228088,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-15,0vaSPV91DV1h7VvU8e1Ofp,IfcBuildingElementProxy,Grate bar,0,01,2.304288,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-16,2JITcXrFjG3QRNSuEsxnnk,IfcBuildingElementProxy,Grate bar,0,01,2.380488,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-17,23hNnqoa1GTPAQcrADFJMY,IfcBuildingElementProxy,Grate bar,0,01,2.456688,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-18,0mwRszETDRW8i35oa85Dr6,IfcBuildingElementProxy,Grate bar,0,01,2.532888,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-19,1QGdFpPnrPYvz7d6kJ_plF,IfcBuildingElementProxy,Grate bar,0,01,2.609088,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-20,02gexfp$nQe8o3DwHv9n_Q,IfcBuildingElementProxy,Grate bar,0,01,2.685288,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-21,1T2tPFdPHQfBbp4vNnXeCd,IfcBuildingElementProxy,Grate bar,0,01,2.761488,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-22,0yGLdEYfLVIR_c$4YPNQhZ,IfcBuildingElementProxy,Grate bar,0,01,2.837688,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-23,0rnQ57gBfIoOtk$wt_nBpo,IfcBuildingElementProxy,Grate bar,0,01,2.913888,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-24,1161XW_UfMBx3zUXISszUj,IfcBuildingElementProxy,Grate bar,0,01,2.990088,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-25,0zp2GxSFHJTPgwjK5U7v9E,IfcBuildingElementProxy,Grate bar,0,01,3.066288,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-26,2Wzpfqv1zN7RiaoeRFCS4s,IfcBuildingElementProxy,Grate bar,0,01,3.142488,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-27,1D6frcie5RqR7rli_R6EOK,IfcBuildingElementProxy,Grate bar,0,01,3.218688,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-28,0aQrTuRKnQ4AAC4k7GpJX_,IfcBuildingElementProxy,Grate bar,0,01,3.294888,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-29,3kupZxb11LvvoA5_Y_kpXi,IfcBuildingElementProxy,Grate bar,0,01,3.371088,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-30,3D$yHJRR1TkQCDHl7M9uH0,IfcBuildingElementProxy,Grate bar,0,01,3.447288,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-31,0ARaN5tBvMIOonsZ4twm4c,IfcBuildingElementProxy,Grate bar,0,01,3.523488,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-32,1wq7qlgv9OSugGNquoY5WB,IfcBuildingElementProxy,Grate bar,0,01,3.599688,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-33,3aFBMKLo9JGxq1sivmY2Ah,IfcBuildingElementProxy,Grate bar,0,01,3.675888,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-34,1LaRZUOo9QAwhb$Jw8mR2_,IfcBuildingElementProxy,Grate bar,0,01,3.752088,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-35,2VgmpajkfOSwHfoFQooKqK,IfcBuildingElementProxy,Grate bar,0,01,3.828288,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-36,33llq_paPLUON5BbJkOtRZ,IfcBuildingElementProxy,Grate bar,0,01,3.904488,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-37,3fMj2Eo_HVpAioROfkjx9T,IfcBuildingElementProxy,Grate bar,0,01,3.980688,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-38,2pf7OQM3vHu8lbdJkbcLNR,IfcBuildingElementProxy,Grate bar,0,01,4.056888,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-39,1aQSsI_jLKcx$eUd8FrbGm,IfcBuildingElementProxy,Grate bar,0,01,4.133088,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-40,3Xsrh4HXvRn9y250vaoLuc,IfcBuildingElementProxy,Grate bar,0,01,4.209288,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-41,0SJRgBzpLN0wq_1uMmef5X,IfcBuildingElementProxy,Grate bar,0,01,4.285488,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-42,09Wb4OUdHV1xJyOObA7S8M,IfcBuildingElementProxy,Grate bar,0,01,4.361688,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-43,0VZflOsaLQIOzsovirwaq0,IfcBuildingElementProxy,Grate bar,0,01,4.437888,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-44,3eZ4rGR9PSxxQKa3$y5eCI,IfcBuildingElementProxy,Grate bar,0,01,4.514088,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-45,1llhSaLM1TkBAJTsaEA_2p,IfcBuildingElementProxy,Grate bar,0,01,4.590288,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-46,0NBJw7zaLO9Rv63VFLxOwI,IfcBuildingElementProxy,Grate bar,0,01,4.666488,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-47,2KXGtXQEHPPguC4zIWHiWP,IfcBuildingElementProxy,Grate bar,0,01,4.742688,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-48,1Y5Q7yC1LOIP7dr7hqqybk,IfcBuildingElementProxy,Grate bar,0,01,4.818888,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-49,3vJ19vKtvQDfk9PZ$2tdIn,IfcBuildingElementProxy,Grate bar,0,01,4.895088,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-50,29VY_z5hnPJA2Uxam0XcJd,IfcBuildingElementProxy,Grate bar,0,01,4.971288,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-51,0ljmn8donTUQVgLgdq$bZ4,IfcBuildingElementProxy,Grate bar,0,01,5.047488,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-52,36al$LFSfUBOlmb42E2lrp,IfcBuildingElementProxy,Grate bar,0,01,5.123688,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-53,3Y$PpK3TfKGwXK11P8Htmu,IfcBuildingElementProxy,Grate bar,0,01,5.199888,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-54,0F7vJK$LbRofeTDs2kWtPV,IfcBuildingElementProxy,Grate bar,0,01,5.276088,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-55,0txtuYOdDR494uGQ3FzY4A,IfcBuildingElementProxy,Grate bar,0,01,5.352288,-12.31392,-1.360932,0.039624,0.24384,0.03048
+Site near-Grate bar-56,1jGFj8WArSrh6nCiPaJXUo,IfcBuildingElementProxy,Grate bar,0,01,5.428488,-12.31392,-1.360932,0.039624,0.24384,0.03048
 Site near-Collection base-1,27$FqfQK9PQxHAM5SYkj2$,IfcBuildingElementProxy,Collection base,0,01,-0.6096,-12.8016,-2.1336,1.2192,1.2192,0.0762
+Site near-Collection lining-1,2UnxCQm$XLBAkbEHNoVfd4,IfcBuildingElementProxy,Collection lining,0,01,-0.6096,-12.8016,-2.0574,1.2192,0.0762,1.9812
+Site near-Collection lining-2,2hUT$JDEHRDA6uqg0_cFdo,IfcBuildingElementProxy,Collection lining,0,01,-0.6096,-11.6586,-2.0574,1.2192,0.0762,1.9812
+Site near-Collection lining-3,3Hb1SqgXnO_xVGef1_hjM0,IfcBuildingElementProxy,Collection lining,0,01,-0.6096,-12.7254,-2.0574,0.0762,0.41148,1.9812
+Site near-Collection lining-4,2ZhfoypPrMaQPweBiHJXwT,IfcBuildingElementProxy,Collection lining,0,01,-0.6096,-12.07008,-2.0574,0.0762,0.41148,1.9812
+Site near-Collection lining-5,1W84fVsZzLyhCKZJTNuUCj,IfcBuildingElementProxy,Collection lining,0,01,-0.6096,-12.31392,-2.0574,0.0762,0.24384,0.260604
+Site near-Collection lining-6,0GdyPxYNTLkRY5vpDXurG$,IfcBuildingElementProxy,Collection lining,0,01,-0.6096,-12.31392,-1.635252,0.0762,0.24384,1.559052
+Site near-Collection lining-7,3aga61IajMyP_TjvRNsPV0,IfcBuildingElementProxy,Collection lining,0,01,0.5334,-12.7254,-2.0574,0.0762,0.41148,1.9812
+Site near-Collection lining-8,21wOZp5W5ULQydtf4MtBsA,IfcBuildingElementProxy,Collection lining,0,01,0.5334,-12.07008,-2.0574,0.0762,0.41148,1.9812
+Site near-Collection lining-9,0TLMjrrvvTu93ECvP5O$VN,IfcBuildingElementProxy,Collection lining,0,01,0.5334,-12.31392,-2.0574,0.0762,0.24384,0.260604
+Site near-Collection lining-10,0X2_HhwEnPyQfFCYGQ0EJE,IfcBuildingElementProxy,Collection lining,0,01,0.5334,-12.31392,-1.635252,0.0762,0.24384,1.559052
 Site near-Access cover-1,3t2YPSw0TQOOBGEXDsT8$r,IfcBuildingElementProxy,Access cover,0,01,-0.6096,-12.8016,-0.0762,1.2192,1.2192,0.0762
-Site near-Blind corridor hold-1,3MMRaDKrTVg9twIE3ZAUHN,IfcBuildingElementProxy,Blind corridor hold,0,01,-5.4864,-12.3444,-1.741932,4.8768,0.3048,0.234696
+Site near-Collection cover mark-1,2vt5_eytbMRgmmi1HpnL6A,IfcBuildingElementProxy,Collection cover mark,0,01,-0.44196,-12.63396,0.0,0.06096,0.88392,0.003048
+Site near-Collection cover mark-2,1ULjYkuqfRtPbp0obLImMh,IfcBuildingElementProxy,Collection cover mark,0,01,0.381,-12.63396,0.0,0.06096,0.88392,0.003048
+Site near-Stub base-1,3g25K3ySrVWBCXKg$thUxg,IfcBuildingElementProxy,Stub base,0,01,-6.096,-12.8016,-2.1336,1.2192,1.2192,0.0762
+Site near-Stub lining-1,2dMrWi0ffPSOIwe6KaD$X2,IfcBuildingElementProxy,Stub lining,0,01,-6.096,-12.8016,-2.0574,1.2192,0.0762,1.9812
+Site near-Stub lining-2,2$EnqjFj1SGBgfsVRGZ_J3,IfcBuildingElementProxy,Stub lining,0,01,-6.096,-11.6586,-2.0574,1.2192,0.0762,1.9812
+Site near-Stub lining-3,38gDv500rSNOHAEPBvkBgB,IfcBuildingElementProxy,Stub lining,0,01,-6.096,-12.7254,-2.0574,0.0762,1.0668,1.9812
+Site near-Stub lining-4,1n87fNiHjOj83l6xmMxscL,IfcBuildingElementProxy,Stub lining,0,01,-4.953,-12.7254,-2.0574,0.0762,0.41148,1.9812
+Site near-Stub lining-5,3cqC$jyuTTPQMTalSiSzQA,IfcBuildingElementProxy,Stub lining,0,01,-4.953,-12.07008,-2.0574,0.0762,0.41148,1.9812
+Site near-Stub lining-6,2a3TERmDnNhOspiXDyJxOb,IfcBuildingElementProxy,Stub lining,0,01,-4.953,-12.31392,-2.0574,0.0762,0.24384,0.260604
+Site near-Stub lining-7,3o8FpLy5bJ58B2NXA1wqaM,IfcBuildingElementProxy,Stub lining,0,01,-4.953,-12.31392,-1.635252,0.0762,0.24384,1.559052
+Site near-Stub cover-1,3LaNbvv6fTege7xyRwQroo,IfcBuildingElementProxy,Stub cover,0,01,-6.096,-12.8016,-0.0762,1.2192,1.2192,0.0762
+Site near-Stub cover mark-1,2JAPSNnXTIGAgGHN5WUCMq,IfcBuildingElementProxy,Stub cover mark,0,01,-5.92836,-12.63396,0.0,0.06096,0.88392,0.003048
+Site near-Stub cover mark-2,2TE3Zt57bG3hp5xcQhKgbz,IfcBuildingElementProxy,Stub cover mark,0,01,-5.1054,-12.63396,0.0,0.06096,0.88392,0.003048
+Site near-Collector crossing hold-1,1wQYjdJo1Unh16YUMDEoFN,IfcBuildingElementProxy,Collector crossing hold,0,01,0.6096,-12.3444,-1.833372,0.6096,0.3048,0.036576
+Site near-Collector crossing hold-2,2n17KoNcrNc9bUM2sDDx9a,IfcBuildingElementProxy,Collector crossing hold,0,01,0.6096,-12.3444,-1.635252,0.6096,0.3048,0.036576
+Site near-Collector crossing hold-3,3o9dQ4t3LLAvUaIrVBFmhA,IfcBuildingElementProxy,Collector crossing hold,0,01,0.6096,-12.3444,-1.796796,0.6096,0.03048,0.161544
+Site near-Collector crossing hold-4,2KUjG$xw1UYw9WmRGfdv8A,IfcBuildingElementProxy,Collector crossing hold,0,01,0.6096,-12.07008,-1.796796,0.6096,0.03048,0.161544
+Site near-West connection hold-1,1RzqWbZATSk8J6qgUaQTDD,IfcBuildingElementProxy,West connection hold,0,01,-4.8768,-12.3444,-1.833372,4.2672,0.3048,0.036576
+Site near-West connection hold-2,3P1ME7jb1GlhXk8Zizosfo,IfcBuildingElementProxy,West connection hold,0,01,-4.8768,-12.3444,-1.635252,4.2672,0.3048,0.036576
+Site near-West connection hold-3,1ODO$aKQ5NhurMhQ867iIJ,IfcBuildingElementProxy,West connection hold,0,01,-4.8768,-12.3444,-1.796796,4.2672,0.03048,0.161544
+Site near-West connection hold-4,0PT$ghpL5Qevt68rH_Bflx,IfcBuildingElementProxy,West connection hold,0,01,-4.8768,-12.07008,-1.796796,4.2672,0.03048,0.161544
+Site near-Capped stub-1,28stpDnATO5ONb0Kcim8l9,IfcBuildingElementProxy,Capped stub,0,01,-5.4864,-12.3444,-1.833372,0.5334,0.3048,0.036576
+Site near-Capped stub-2,0b4pEcsxjPqOI9W2k8mcER,IfcBuildingElementProxy,Capped stub,0,01,-5.4864,-12.3444,-1.635252,0.5334,0.3048,0.036576
+Site near-Capped stub-3,2Q8vPsTynPOuQE6KcLxTr5,IfcBuildingElementProxy,Capped stub,0,01,-5.4864,-12.3444,-1.796796,0.5334,0.03048,0.161544
+Site near-Capped stub-4,1siHgP751KVgdFXQwFLPLL,IfcBuildingElementProxy,Capped stub,0,01,-5.4864,-12.07008,-1.796796,0.5334,0.03048,0.161544
+Site near-Stub end cap-1,3Sg7jnyXbHzfaSTsUcDwAK,IfcBuildingElementProxy,Stub end cap,0,01,-5.51688,-12.3444,-1.833372,0.03048,0.3048,0.234696
 Stay-Walk base-1,1T7bzzMy9TfxX72j8BiTVZ,IfcBuildingElementProxy,Walk base,0,ALT,58.2168,6.7056,-0.10668,1.8288,7.9248,0.10668
 Stay-Walk base-2,1C03OzPCTSrfN_FLTv3z4P,IfcBuildingElementProxy,Walk base,0,ALT,58.2168,14.6304,-0.01524,1.8288,6.7056,0.01524
 Stay-Deck approach-1,3ewX0JccrVXvBjcjb$aa61,IfcBuildingElementProxy,Deck approach,0,ALT,58.2168,6.7056,0.0,1.8288,12.8016,0.6096
@@ -1101,3 +1224,11 @@ Stay-Entry bridge-1,2d2ufugzzMa883Y9Tt0gBT,IfcBuildingElementProxy,Entry bridge,
 Stay-Approach rail-1,0fVrDw4AHROfDHS5oN2RwC,IfcBuildingElementProxy,Approach rail,0,ALT,58.168032,6.7056,0.9144,0.048768,12.8016,0.658368
 Stay-Approach rail-2,3JwTZNlXrKvxqemhx77OJY,IfcBuildingElementProxy,Approach rail,0,ALT,60.0456,6.7056,0.9144,0.048768,12.8016,0.658368
 Future hangar-Access reservation-1,1yqxvWFM1G5xfxLjB4l4KG,IfcBuildingElementProxy,Access reservation,0,04,-66.1416,-40.8432,-0.10668,9.144,30.1752,0.10668
+Site campus-306 screen post-1,2Ve38YblzVef5ZfgSB3fmA,IfcBuildingElementProxy,306 screen post,0,03,5.0292,172.5168,0.021336,0.042672,0.10668,1.807464
+Site campus-306 screen post-2,0NpYRPC5fOYg2oYlrDQaFU,IfcBuildingElementProxy,306 screen post,0,03,7.120128,172.5168,0.021336,0.085344,0.10668,1.807464
+Site campus-306 screen post-3,2opg48$OLIVAxMiRyntjjW,IfcBuildingElementProxy,306 screen post,0,03,9.253728,172.5168,0.021336,0.085344,0.10668,1.807464
+Site campus-306 screen post-4,0dYLkQdSPUhPV$l45KmTyV,IfcBuildingElementProxy,306 screen post,0,03,11.387328,172.5168,0.021336,0.085344,0.10668,1.807464
+Site campus-306 screen post-5,0ohrYtqVDSSg5zMNYqmLlk,IfcBuildingElementProxy,306 screen post,0,03,13.520928,172.5168,0.021336,0.085344,0.10668,1.807464
+Site campus-306 screen post-6,2OF4PQmPbQ4vX4t37Zx3u9,IfcBuildingElementProxy,306 screen post,0,03,15.654528,172.5168,0.021336,0.085344,0.10668,1.807464
+Site campus-306 screen post-7,0UJw0nyQLRJAqhjncWuP_d,IfcBuildingElementProxy,306 screen post,0,03,17.788128,172.5168,0.021336,0.042672,0.10668,1.807464
+Site campus-306 staging apron-1,0zjWz5Y0DHnwIPS53huP3D,IfcBuildingElementProxy,306 staging apron,0,03,5.0292,164.592,-0.024384,12.8016,8.04672,0.04572

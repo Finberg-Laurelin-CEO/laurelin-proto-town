@@ -1,4 +1,4 @@
-# PT-01 F  /  Optional route study
+# PT-01 G  /  Optional route study
 
 Load `Route_Study.step` at the campus origin in millimetres, with +X east, +Y north and +Z up. Use a top view and hide roofs, upper floors and the separate closed-leaf study. The three route names each contain four independently selectable groups. Isolate groups where projections overlap.
 
