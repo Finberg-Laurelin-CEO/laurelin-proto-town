@@ -1,35 +1,46 @@
 # Laurelin at Proto-Town, Texas
 
-Joseph Finberg · Laurelin Technologies · PT-01 · Revision M · 17 December 2026
+Joseph Finberg · Laurelin Technologies · PT-01 · Revision N · 17 December 2026
 
-**[Explore the four stages](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/index.html?rev=M#stages)** · [Compare A111 and A112](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=M#A111) · [Download 14 phase sheets](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Phasing_ARCH_D.pdf?rev=M) · [All 54 sheets](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Campus_ARCH_D.pdf?rev=M) · [Cost comparison](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Cost_compare.html?rev=M#conversion)
+**[Open the pre-seed campus](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/index.html?rev=N&stage=01#stages)** · [Tour the three homes](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/index.html?rev=N&stage=01&focus=homes#stages) · [Walk through the meadow](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/index.html?rev=N#walk-meadow) · [Pre-seed plans](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Preseed_ARCH_D.pdf?rev=N) · [All 54 sheets](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Campus_ARCH_D.pdf?rev=N)
 
-The shop, gallery and high bay form one development building. Select **Open bay · 01** and **Converted · 03** for the same view of the hangar before and after conversion. The [full site](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/index.html?rev=M#site) includes the later factory, optional test wing and three adobe homes. Select a building to see its plan, then select a room.
+The first build brings the shop, office, gallery and high bay together in one 23,860 sq ft building. Three furnished adobe homes add 2,360 sq ft. **Stage 01 totals 26,220 sq ft enclosed.** All three homes and the shared court stay in place through production.
 
-| 01 · Open assembly | 03 · Converted bay |
-|---|---|
-| ![Early hangar](Preview/Open_bay.png) | ![Same hangar after conversion](Preview/Converted.png) |
+[![Stage 01 site plan with industrial building and the three homes](Preview/Preseed.png)](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/index.html?rev=N&stage=01#stages)
 
-## Proposed sequence
+## Living at the campus
 
-The area column shows cumulative industrial floor area. The lease is a fallback. Housing is a separate decision. The first pricing question is whether securing the high bay now and converting it later can justify bringing 14,960 sq ft forward. The worksheet compares this with the earlier detached approach, including disruption and replacement workspace. Costs are unquoted.
+A 200 ft extension of the footpath connects the staff lot to the residential meadow. Two benches sit among the trees. The homes face a shared garden and a 591 sq ft terrace with shaded tables, a water feature, wet bar, smoker, umbrellas and heat lamps. Covered porches add 760 sq ft outside the enclosed area. Six residential parking spaces include a Cybertruck stall at P1 and four proposed Tesla charging posts.
 
-| Stage in 3D | Area | Proposed work | Plans |
+| Home | Enclosed area | Interior | Floor plan |
 |---|---:|---|---|
-| [00 · Lease alternative](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/index.html?rev=M#starter) | 4,000 sq ft | An example for the 3,000–5,000 sq ft space search | [A100](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=M#A100) |
-| [01 · Pre-seed](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/index.html?rev=M&stage=01#stages) | 23,860 sq ft | 8,900 sq ft shop and office, 2,800 sq ft gallery and 12,160 sq ft open hangar. [Enter the hangar](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/index.html?rev=M#hangarinside). | [A111](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=M#A111) · [C110](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=M#C110) |
-| [02 · Seed](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/index.html?rev=M&stage=02#stages) | 31,360 sq ft | Finish the 1,400 sq ft cleanroom and add 7,500 sq ft of offices above the low shop. Keep the high bay open. | [A102](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=M#A102) · [A409](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=M#A409) |
-| [03 · Conversion](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/index.html?rev=M&stage=03#stages) | 37,740 sq ft | Reuse the tall bay. Replace 660 sq ft of gallery with two 3,520 sq ft support strips. RDG-1 remains in 501. | [A112](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=M#A112) · [A109](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=M#A109) |
-| [03T · Optional](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/index.html?rev=M&stage=03T#stages) | 40,940 sq ft | Shared Silmaril and Telperion space and service aisle. Review compatibility, delivery and residential proximity independently. | [A110](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=M#A110) |
-| [04 · Production](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/index.html?rev=M&stage=04#stages) | 97,740 or 100,940 sq ft | Add Factory D after pilot validation. Release the [lines](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/index.html?rev=M#lines) independently. The higher area includes 03T. | [L105](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=M#L105) |
-| [C · Housing](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/index.html?rev=M#home-compound) | Separate | Temporary truck and trailer parking on C2. Consider C1 first. Remove the pad before adding both casitas. All three total 2,360 sq ft. | [C107](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=M#C107) · [C108](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=M#C108) |
+| [C1 · Casa del Patio](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/index.html?rev=N#home-cut) | 1,320 sq ft | Two bedrooms, one bath, kitchen, living and dining rooms, laundry | [A105](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=N#A105) |
+| [C2 · West casita](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/index.html?rev=N#home-west) | 520 sq ft | Queen bedroom, shower bath, kitchenette and café table | [A106](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=N#A106) |
+| [C3 · East casita](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/index.html?rev=N#home-east) | 520 sq ft | Twin bedroom, shower bath, kitchenette and two-seat desk | [A107](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=N#A107) |
 
-## Drawings and CAD
+[![Meadow walk looking toward the homes](Preview/Meadow.png)](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/index.html?rev=N#walk-meadow)
 
-- [Phasing](Drawings/Phasing_ARCH_D.pdf) · [Full PDF](Drawings/Laurelin_PT01_M_ARCH_D.pdf) · [Site](Drawings/Site_ARCH_D.pdf) · [Factory and hangar](Drawings/Factory_and_Hall_ARCH_D.pdf) · [Housing](Drawings/Housing_ARCH_D.pdf)
-- [Preseed STEP](STEP/Preseed.step) · [Seed STEP](STEP/Seed.step) · [Full buildout STEP](STEP/AdobeCampus.step) · [Converted hangar STEP](STEP/HallPlus.step) · [Factory STEP](STEP/Factory.step) · [Housing STEP](STEP/Court.step) · [GLB models](GLB)
-- [Stage register](Stages.csv) · [Qualification records](Registers/Production_Readiness.csv) · [Open reviews](Open_Reviews.md) · [Coordination](Registers/Coordination.csv) · [Offline viewer](docs/index.html)
+[Residential site](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=N#C108) · [Patio in 3D](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/index.html?rev=N#home-terrace) · [Terrace plan](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=N#L202) · [Parking](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=N#C109) · [Housing PDF](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Housing_ARCH_D.pdf?rev=N)
 
-Use one stage snapshot at a time. STEP uses millimetres with Z up, GLB uses metres with Y up. Starter has its own datum. The full buildout includes the optional wing. Earlier drawings and archived files are superseded.
+## Four stages
 
-**Owner study for discussion only.** The R10 reference is a simplified exterior. No shielding performance, shared occupancy or operating approval is implied. The proposed residential drive comes within 1.42 ft of the converted building. Revisit access and land use before committing. No construction or procurement release is given.
+The stage tabs follow the design from pre-seed through production. Use the map or the labels to enter a building. Select a room to look inside.
+
+| Stage | Industrial | Including homes | Scope | ARCH D |
+|---|---:|---:|---|---|
+| [01 · Pre-seed](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/index.html?rev=N&stage=01#stages) | 23,860 sq ft | 26,220 sq ft | 8,900 sq ft shop and office, 2,800 sq ft gallery, 12,160 sq ft open high bay, C1–C3 and shared grounds | [C110](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=N#C110) · [A111](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=N#A111) |
+| [02 · Seed](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/index.html?rev=N&stage=02#stages) | 31,360 sq ft | 33,720 sq ft | Add 7,500 sq ft upstairs and fit out the 1,400 sq ft cleanroom | [A102](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=N#A102) · [A409](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=N#A409) |
+| [03 · Research](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/index.html?rev=N&stage=03#stages) | 37,740 sq ft | 40,100 sq ft | Convert the same high bay. Replace 660 sq ft of temporary gallery with two 3,520 sq ft support strips. RDG-1 stays in 501. | [A112](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=N#A112) · [A109](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=N#A109) |
+| [04 · Production](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/index.html?rev=N&stage=04#stages) | 97,740 sq ft | 100,100 sq ft | D adds 60,000 sq ft for the two [assembly lines](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/index.html?rev=N#lines) after pilot validation. | [L105](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=N#L105) · [A108](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=N#A108) |
+
+The [full site map](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/index.html?rev=N#site) and master CAD show the 3,200 sq ft future study 03T for rooms 513–514. It is excluded from these four totals. A100 and Starter.step are prior lease references with an independent origin.
+
+## Plans and CAD
+
+- [Scroll through the drawings](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=N#C110) · [Four stage booklets](Drawings/Stages) · [17 phasing sheets](Drawings/Phasing_ARCH_D.pdf) · [Full PDF](Drawings/Laurelin_PT01_N_ARCH_D.pdf) · [Site](Drawings/Site_ARCH_D.pdf) · [Housing](Drawings/Housing_ARCH_D.pdf)
+- [Pre-seed STEP](STEP/Preseed.step) · [Seed STEP](STEP/Seed.step) · [Master STEP](STEP/AdobeCampus.step) · [Research STEP](STEP/HallPlus.step) · [Factory STEP](STEP/Factory.step) · [Residential STEP](STEP/Court.step) · [GLB models](GLB)
+- [Stages](Stages.csv) · [Qualification records](Registers/Production_Readiness.csv) · [Reviews](Open_Reviews.md) · [Coordination](Registers/Coordination.csv) · [Offline viewer](docs/index.html)
+
+The standalone residential grid shifts **200 ft east** to match the campus. Apply +60,960 mm along STEP X or +60.96 m along GLB X with no rotation. Preseed, Seed and AdobeCampus already include this move. Use one snapshot at a time. Previous revisions are superseded.
+
+**Owner concept for discussion only.** The additional land, residential use, utilities, wastewater, emergency access and separation from industrial work require verification. The drawings establish no protective performance or permission to occupy, test, purchase or construct.

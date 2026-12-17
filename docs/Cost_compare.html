@@ -64,7 +64,7 @@ footer p{font-size:12.5px}
 </head>
 <body>
 <main>
-<header><div class="brand"><i></i>Laurelin &nbsp; <span class="mono">PT-01 M &nbsp; / &nbsp; Proto-Town, TX</span></div><button id="print">Print all studies</button></header>
+<header><div class="brand"><i></i>Laurelin &nbsp; <span class="mono">PT-01 N &nbsp; / &nbsp; Proto-Town, TX</span></div><button id="print">Print all studies</button></header>
 <div class="title"><div class="intro"><div class="label">Owner worksheet &nbsp; / &nbsp; USD</div><h1>What would each path cost?</h1>
 <p>Enter comparable quotes for each option. Use 0 only for a confirmed zero cost. A blank leaves the relevant total open. All entries stay in this tab and disappear when you reload.</p></div>
 <label class="horizon">Compare over <input id="months" type="number" inputmode="numeric" min="1" max="600" step="1" autocomplete="off" value="36"> months</label></div>
@@ -84,11 +84,11 @@ const quotes=(id,name,tag,rate,body)=>shared(id,name,tag,'One-time total','Month
 const panel=(idx,title,context,demand,cards,hold)=>'<section id="study'+idx+'" '+(idx?'hidden':'')+'><h2>'+title+'</h2><div class="controls"><p>'+context+'</p>'+demand+'</div><div class="cards '+(!idx?'two':'')+'">'+cards+'</div><div class="compare" id="cmp'+idx+'" aria-live="polite"></div><p>'+hold+'</p></section>';
 $('studies').innerHTML=
 panel(0,'Lease first or start with the connected high bay?',
-'Compare pre-seed space only. The lease path moves into M at the end of the chosen lease. The initial M quote is shared with High bay. Use that tab for later expansion costs.',
+'Compare pre-seed space only. The lease path moves into N at the end of the chosen lease. The initial N quote is shared with High bay. Use that tab for later expansion costs.',
 field('delay','Months in starter lease',true),
 shared('s','Lease first, then move','4,000 sq ft &nbsp; / &nbsp; A100','Lease setup','Monthly lease + services',field('move','Move + lease exit')+field('down','Downtime cost'),
-'Count the move at the start of the first month in M. Include overlapping rent, relocation, restoration and lost work. Enter the full horizon as the lease duration to defer relocation beyond this study.')+
-shared('g','Build the connected shop first','M &nbsp; / &nbsp; 23,860 sq ft','One-time total','Monthly occupancy','',
+'Count the move at the start of the first month in N. Include overlapping rent, relocation, restoration and lost work. Enter the full horizon as the lease duration to defer relocation beyond this study.')+
+shared('g','Build the connected shop first','N &nbsp; / &nbsp; 23,860 sq ft','One-time total','Monthly occupancy','',
 'Quote the 8,900 sq ft shop, 2,800 sq ft link and 12,160 sq ft open tall bay. Include foundations, future support provisions, temporary roof, dock, cleanroom shell and services. Exclude future fit-out and conversion costs.'),
 'Confirm written expansion rights and the availability of the larger space. Check freight access and the separate cost and availability of qualified testing before signing.')
 +panel(1,'How much test demand justifies dedicated space?',
@@ -98,17 +98,17 @@ quotes('x','Outside facility','Qualified provider','Cost per run','Include onboa
 quotes('w','One shared wing','513 + 514 &nbsp; / &nbsp; 3,200 sq ft','Cost per run','Include the full incremental wing cost, services, changeovers and delivery access. Verify industrial traffic and housing separation.')+
 quotes('d','Two independent spaces','Combined quote for both','Blended cost per run','Enter capital and monthly totals for both spaces. Use the weighted average variable cost of the same run mix.'),
 'Check peak demand against available slots, staffing and changeover time. A shared wing assumes sequential bookings. The wing is a space allowance only. Independent review must establish suitability and authorization for every test.')
-+panel(2,'How much lodging is needed on site?',
-'Count one person for one night as one guest-night. Use the same demand over the full horizon. Base the comparison on actual availability and the people present at the busiest time.',
++panel(2,'How should we fund the three adobe homes?',
+'Stage 01 includes the 1,320 sq ft main house and two 520 sq ft casitas. Compare matching guest-nights. Each person staying one night counts once. Price housing separately from the workshop.',
 field('nights','Total guest-nights',true),
-quotes('r','RV parking','Temporary option','Cost per guest-night','The interim RV pad is for parking only. Count guest-nights only with approval for overnight stays. Include vehicle, pad, hookups, sanitation and upkeep.')+
-quotes('c','Adobe house','C1 &nbsp; / &nbsp; 1,320 sq ft','Cost per guest-night','Include construction or rent, furnishings, site work, water, wastewater and cleaning.')+
-quotes('a','Three homes','C1 + C2 + C3 &nbsp; / &nbsp; 2,360 sq ft','Cost per guest-night','Use totals for all three homes and shared amenities. Count common services only once.'),
+quotes('a','Build all three','01 · C1–C3 &nbsp; / &nbsp; 2,360 sq ft','Cost per guest-night','Include completed homes, furniture, terrace, landscaping, parking, EV posts, walks, road extension, utilities, wastewater, approvals and upkeep.')+
+quotes('c','Lease all three','Site partner builds &nbsp; / &nbsp; 2,360 sq ft','Cost per guest-night','Use a proposed lease for the same three homes and amenities. Include tenant fit-out, service charges, upkeep and any site costs outside rent.')+
+quotes('r','Off-site stays','Interim comparison only','Cost per guest-night','Use comparable lodging for the same demand. Include travel, minimum stays, taxes and fees. Check availability during the busiest weeks.'),
 'Check allowable occupancy, peak beds, parking, residential use, utilities, emergency access and separation from industrial activity. Include alternative lodging for periods of unavailability. Confirm separation from research activity.')
 +panel(3,'Convert one tall bay or build a detached hall later?',
-'Compare two complete build paths. Use months elapsed from opening. Each change starts the following month. Set conversion to the full horizon to defer it. The two initial M fields also update Workshop.',
+'Compare two complete build paths. Use months elapsed from opening. Each change starts the following month. Set conversion to the full horizon to defer it. The two initial N fields also update Workshop.',
 '<div class="time">'+field('seedAt','Months before seed',true)+field('bayAt','Months before conversion',true)+'</div>',
-shared('b','M · Connected high bay','23,860 → 37,740 sq ft','Initial build','Monthly before conversion',
+shared('b','N · Connected high bay','23,860 → 37,740 sq ft','Initial build','Monthly before conversion',
 field('bstrip','Two strips + stub removal')+field('bretro','Reviewed protective retrofit')+field('bmove','Bench move + shutdown')+field('blost','Replacement space / lost use')+field('bpost','Monthly after conversion'),
 'Include the initial structure, 2,800 sq ft link and 12,160 sq ft open bay. Two 3,520 sq ft plant and staff strips replace 660 sq ft of link, adding 6,380 sq ft net. Price the loss of open work space through the horizon.')+
 shared('l','L · Detached research hall','8,900 → 35,600 sq ft','Initial shop','Monthly before expansion',
@@ -157,10 +157,10 @@ function conversion(m){
   result(id,total,!valid?timing:ok(total)?(later?usd(change)+' for conversion or expansion, including disruption.':'Conversion and expansion costs fall outside the horizon.'):'Complete all applicable fields, including the common seed quote.');
   return {total,base}
  }
- const M=path('b',['bstrip','bretro','bmove','blost']),L=path('l',['lhall','lfit','lmove']);
- const threshold=ok(L.total,M.base)?L.total-M.base:null;
- const cap=!valid?timing:!later?'No conversion occurs within this horizon.':threshold===null?'Enter the L path, common seed and M upfront and monthly costs to find the break-even budget.':threshold<0?'M already costs '+usd(-threshold)+' more before any conversion spending.':'M matches L at '+usd(threshold)+' in total conversion, retrofit, move, shutdown and lost-use costs.';
- $('cmp3').innerHTML=compare('M over this horizon',ok(M.total,L.total)?delta(M.total,L.total,'the detached path'):'Complete both paths to compare.')+compare('Conversion budget at parity',cap);
+ const N=path('b',['bstrip','bretro','bmove','blost']),L=path('l',['lhall','lfit','lmove']);
+ const threshold=ok(L.total,N.base)?L.total-N.base:null;
+ const cap=!valid?timing:!later?'No conversion occurs within this horizon.':threshold===null?'Enter the L path, common seed and N upfront and monthly costs to find the break-even budget.':threshold<0?'N already costs '+usd(-threshold)+' more before any conversion spending.':'N matches L at '+usd(threshold)+' in total conversion, retrofit, move, shutdown and lost-use costs.';
+ $('cmp3').innerHTML=compare('N over this horizon',ok(N.total,L.total)?delta(N.total,L.total,'the detached path'):'Complete both paths to compare.')+compare('Conversion budget at parity',cap);
 }
 function recalc(){
  const m=read('months',true),delay=read('delay',true);
@@ -182,8 +182,8 @@ function recalc(){
    note=n<m?'The lower monthly cost recovers lease setup, moving and downtime after '+n+' leased month'+(n===1?'':'s')+'.':'No payback before a move within this horizon.';
   }
  }
- $('cmp0').innerHTML=compare('Lease path over this horizon',ok(first,direct)?delta(first,direct,'starting in M'):'Complete both paths to compare total outlays.')+compare('Lease duration and payback',note);
- for(const [index,q,ids,names,noun] of [[1,'runs','xwd',['outside testing','one wing','two spaces'],'run'],[2,'nights','rca',['RV parking','one house','three homes'],'guest-night']]){
+ $('cmp0').innerHTML=compare('Lease path over this horizon',ok(first,direct)?delta(first,direct,'starting in N'):'Complete both paths to compare total outlays.')+compare('Lease duration and payback',note);
+ for(const [index,q,ids,names,noun] of [[1,'runs','xwd',['outside testing','one wing','two spaces'],'run'],[2,'nights','acr',['build all three','lease all three','off-site stays'],'guest-night']]){
   const count=read(q,true);
   let options=[...ids].map((id,i)=>{
    const f=read(id+'f'),r=read(id+'m'),v=read(id+'v');
@@ -203,6 +203,7 @@ document.addEventListener('input',e=>{
  if(twin)$(twin).value=e.target.value;
  recalc();
 });
+if(location.hash==='#housing')document.querySelector('[data-tab="2"]').click();
 if(location.hash==='#conversion')document.querySelector('[data-tab="3"]').click();
 $('print').onclick=()=>window.print();recalc();
 </script>
