@@ -12,6 +12,7 @@ space/114,08hPJEcEnN$BS7gNux584p,IfcSpace,114 Clean staging,1,02,14.6304,17.9832
 space/110,3rmony9IbVuRAMf0RXdNob,IfcSpace,110 Gowning,1,02,17.6784,14.9352,0.0,6.7056,1.9812,5.6388
 space/111,3B9RK6hufUkAv2_SbFi5jb,IfcSpace,111 Parts lock,1,02,24.384,14.9352,0.0,6.096,1.9812,5.6388
 space/112,3PXUdnGSbLm9iql7ZD0SAu,IfcSpace,112 Clean A,1,02,17.6784,16.9164,0.0,6.7056,5.9436,5.6388
+space/115,2sIS7dXqjSBfXab27r_Gqi,IfcSpace,115 Clean production,1,02,17.6784,22.86,0.0,12.192,10.668,4.572
 space/113,2nPpDgpX1QSwbNzNF7S6z8,IfcSpace,113 Clean B,1,02,24.384,16.9164,0.0,6.096,5.9436,5.6388
 space/1A,3mimwHgOfQkgelhzK0jWDV,IfcSpace,1A Stair A,1,02,26.8224,0.0,0.0,3.6576,7.9248,5.6388
 space/1B,06kqIYamjPfhkNVy5GY69m,IfcSpace,1B Stair B,1,02,0.0,14.9352,0.0,3.6576,7.9248,5.6388
@@ -94,6 +95,9 @@ WALL-2-y-40-0.6,3aE3lgTlrQAPNfRkI0o5ue,IfcWall,WALL-2-y-40-0.6 partition,2,02,12
 WALL-2-y-54-0.6,3oeb_OxVfL4h$GETYeuSJo,IfcWall,WALL-2-y-54-0.6 partition,2,02,16.401288,0.18288,6.096,0.115824,4.69392,3.9624
 WALL-2-y-64-0.6,2n3MY4GfPGCwd9KeaBH43A,IfcWall,WALL-2-y-64-0.6 partition,2,02,19.449288,0.18288,6.096,0.115824,4.69392,3.9624
 WALL-2-x-16-0.6,157ArH2mjLUhyXVOR9c8iw,IfcWall,WALL-2-x-16-0.6 partition,2,02,0.18288,4.818888,6.096,19.32432,0.115824,3.9624
+WALL-1-y-58.25-75,2oGWvIxenUPw$tHaeZYunQ,IfcWall,WALL-1-y-58.25-75 exterior,1,02,17.6784,22.86,0.0,0.1524,10.668,4.572
+WALL-1-x-109.75-58.5,2oVCljZPnJnB6_lu4wMkin,IfcWall,WALL-1-x-109.75-58.5 exterior,1,02,17.8308,33.3756,0.0,11.8872,0.1524,4.572
+WALL-1-y-97.75-75,3WviU2CNDV6OC8IxHwamwr,IfcWall,WALL-1-y-97.75-75 exterior,1,02,29.718,22.86,0.0,0.1524,10.668,4.572
 WALL-3-x-460.3--15,3eHIui2y5In8p$TwarzCTk,IfcWall,WALL-3-x-460.3--15 exterior,3,03,-4.572,140.21562,0.0,38.1,0.16764,15.8496
 WALL-3-x-539.7--15,37$ZwBCwTR88Jwq0p9JgkY,IfcWall,WALL-3-x-539.7--15 exterior,3,03,-4.572,164.41674,0.0,38.1,0.16764,15.8496
 WALL-3-y--14.7-460.6,1T7ENGMmnPhulbAjf2Pdhe,IfcWall,WALL-3-y--14.7-460.6 exterior,3,03,-4.56438,140.39088,0.0,0.16764,24.01824,15.8496
@@ -130,6 +134,10 @@ void/D106,1r$uzwan5GIAJ1Tj__4NQl,IfcOpeningElement,D106 nominal void,1,02,-0.024
 D106,2fmjbNnTLUiPkOdGtOhlIL,IfcDoor,D106 | Exterior door,1,02,0.065532,15.24,0.0,0.051816,1.2192,2.4384
 void/D107,0FAkpaLyXI9vxckj06pqo5,IfcOpeningElement,D107 nominal void,1,02,5.1816,22.652736,0.0,1.8288,0.231648,2.4384
 D107,3EuwEWkwrI8uuRHotlMgdi,IfcDoor,D107 | Exterior pair,1,02,5.1816,22.742652,0.0,1.8288,0.051816,2.4384
+void/D125,30JYI2nfzJAgNjxdPTKSa9,IfcOpeningElement,D125 nominal void,1,02,18.8976,22.652736,0.0,1.8288,0.231648,2.4384
+D125,1IP7TZf8vQwPSVXCEmLoW2,IfcDoor,D125 | Sliding door,1,02,18.8976,22.742652,0.0,1.8288,0.051816,2.4384
+void/D126,2$uASJX_PJbAQFgp0tjq26,IfcOpeningElement,D126 nominal void,1,02,29.693616,23.0124,0.0,0.201168,1.2192,2.4384
+D126,3$WgZGAOLS785ouT8NPV$k,IfcDoor,D126 | Exterior door,1,02,29.768292,23.0124,0.0,0.051816,1.2192,2.4384
 void/D108,1m7q7RHmjI1w4PaLq5AkcE,IfcOpeningElement,D108 nominal void,1,02,26.740104,0.3048,0.0,0.164592,1.2192,2.4384
 D108,1kQe2ROETIdh$9nn9NaSQo,IfcDoor,D108 | Hinged door,1,02,26.796492,0.3048,0.0,0.051816,1.2192,2.4384
 void/D109,2jKpOyOF5JQAHXhyBJbHp0,IfcOpeningElement,D109 nominal void,1,02,19.424904,2.7432,0.0,0.164592,1.2192,2.4384
@@ -501,10 +509,8 @@ Site near-T1 Shop cabinet-1,2zgy3vGAHO3RFgcrxzi6cq,IfcBuildingElementProxy,T1 Sh
 Site near-Service section-1,1xIL6JmN1RSOGQ7EwNAMRB,IfcBuildingElementProxy,Service section,0,01,8.2296,27.432,0.0,1.524,3.048,2.1336
 Site parking-Parking-1,2MkL4n6qPJaO5twv0LIVuE,IfcBuildingElementProxy,Parking,0,01,33.528,-18.288,-0.10668,18.288,18.288,0.10668
 Site parking-Staff drive-1,2sPueO68vVfwoEYfkbMko3,IfcBuildingElementProxy,Staff drive,0,01,39.0144,-40.8432,-0.10668,7.3152,22.5552,0.10668
-Site parking-Footpath-1,0Crcv7hJvNdwphjEXgNwRU,IfcBuildingElementProxy,Footpath,0,01,33.528,0.0,-0.10668,27.432,1.8288,0.10668
-Site parking-Path-1,1kRHklOr9TOv9JsxzbigT0,IfcBuildingElementProxy,Path,0,01,58.2168,1.8288,-0.10668,1.8288,4.8768,0.10668
-Site parking-Stay drive-1,3rFz50Kp1NtfjBZ0$T6vuq,IfcBuildingElementProxy,Stay drive,0,01,64.3128,-40.8432,-0.10668,4.8768,55.4736,0.10668
-Site parking-Campus road-1,0DuxxKzbHLT8B8UM2TAXRH,IfcBuildingElementProxy,Campus road,0,01,-91.44,-48.768,-0.10668,173.736,7.9248,0.10668
+Site parking-Footpath-1,0Crcv7hJvNdwphjEXgNwRU,IfcBuildingElementProxy,Footpath,0,01,33.528,0.0,-0.10668,22.5552,1.8288,0.10668
+Site parking-Campus road-1,0DuxxKzbHLT8B8UM2TAXRH,IfcBuildingElementProxy,Campus road,0,01,-91.44,-48.768,-0.10668,195.072,7.9248,0.10668
 Site campus-Industrial drive-1,3V5VJbX_9JCh046mwGaP7I,IfcBuildingElementProxy,Industrial drive,0,01,-18.288,-40.8432,-0.10668,9.144,189.5856,0.10668
 Site campus-West handling apron-1,00ma6sgsnMQA5T5zjJZYD6,IfcBuildingElementProxy,West handling apron,0,01,-18.288,148.7424,-0.10668,9.144,10.0584,0.10668
 Site campus-Perimeter rail-1,1v7cLh1oHHiwYAkxcteVUV,IfcBuildingElementProxy,Perimeter rail,0,01,-9.144,124.968,0.3048,70.104,0.12192,0.054864
@@ -532,27 +538,6 @@ Site campus-306 perimeter screen-12,3ZwtoZmkHSaPeaZJpMgLGm,IfcBuildingElementPro
 Site campus-Industrial court-1,0O7uwFLR5QFhrkyLb31lpp,IfcBuildingElementProxy,Industrial court,0,01,-22.21992,124.99848,-0.115824,83.17992,47.48784,0.09144
 Site campus-RDG receiving apron-1,2uWu54JprNkQJ5_31FtTHP,IfcBuildingElementProxy,RDG receiving apron,0,01,-9.144,128.016,-0.10668,42.672,12.192,0.10668
 Site campus-Utility corridor-1,1NfQRLI3bHeQo88yQ_ql4$,IfcBuildingElementProxy,Utility corridor,0,01,11.5824,22.86,-0.10668,3.6576,105.156,0.10668
-Stay-Gravel pad-1,02pOu6pwHUhw92bh4efK4x,IfcBuildingElementProxy,Gravel pad,0,ALT,55.4736,14.6304,-0.12192,19.2024,22.86,0.10668
-Stay-Trailer pad-1,28NJ1rXF1Vk9i2WpYvuC5o,IfcBuildingElementProxy,Trailer pad,0,ALT,61.5696,18.8976,-0.10668,5.4864,12.4968,0.10668
-Stay-Deck-1,2SwYSQaOTMww4fb7Mh1AoV,IfcBuildingElementProxy,Deck,0,ALT,57.912,21.336,0.0,3.6576,7.3152,0.6096
-Stay-Pergola beam-1,2saUhSUEbNVgQpPD9EOofq,IfcBuildingElementProxy,Pergola beam,0,ALT,58.2168,21.336,3.32232,0.100584,7.48284,0.12192
-Stay-Pergola beam-2,0B0QggBcLNmQZmXJC5LLfK,IfcBuildingElementProxy,Pergola beam,0,ALT,61.2648,21.336,3.32232,0.100584,7.48284,0.12192
-Stay-Shade slat-1,0Vyw3OdUXMrvgxjUMxcXY2,IfcBuildingElementProxy,Shade slat,0,ALT,57.912,21.336,3.44424,3.6576,0.16764,0.079248
-Stay-Shade slat-2,12WKDQOQXHV8AC7_bCuCs1,IfcBuildingElementProxy,Shade slat,0,ALT,57.912,21.9456,3.44424,3.6576,0.16764,0.079248
-Stay-Shade slat-3,25l8$Bp3PIswCuCla7gnYC,IfcBuildingElementProxy,Shade slat,0,ALT,57.912,22.5552,3.44424,3.6576,0.16764,0.079248
-Stay-Shade slat-4,1B2s7W7y1QTg9AWKtfSCB5,IfcBuildingElementProxy,Shade slat,0,ALT,57.912,23.1648,3.44424,3.6576,0.16764,0.079248
-Stay-Shade slat-5,3YsrywED9L0RtX5WuSwQDN,IfcBuildingElementProxy,Shade slat,0,ALT,57.912,23.7744,3.44424,3.6576,0.16764,0.079248
-Stay-Shade slat-6,0uR79MQbrHXOilVeuNQWus,IfcBuildingElementProxy,Shade slat,0,ALT,57.912,24.384,3.44424,3.6576,0.16764,0.079248
-Stay-Shade slat-7,17uxGYpKvMow1XpaQoBnD$,IfcBuildingElementProxy,Shade slat,0,ALT,57.912,24.9936,3.44424,3.6576,0.16764,0.079248
-Stay-Shade slat-8,0zwZ2_1gnJLhfLBLi0UUXt,IfcBuildingElementProxy,Shade slat,0,ALT,57.912,25.6032,3.44424,3.6576,0.16764,0.079248
-Stay-Shade slat-9,1iiWM6JO5PC9QKHSefkIJe,IfcBuildingElementProxy,Shade slat,0,ALT,57.912,26.2128,3.44424,3.6576,0.16764,0.079248
-Stay-Shade slat-10,0RJfnT7LTUGPyOiasyl7GU,IfcBuildingElementProxy,Shade slat,0,ALT,57.912,26.8224,3.44424,3.6576,0.16764,0.079248
-Stay-Shade slat-11,06nyws3MzQXv16CM7irv2X,IfcBuildingElementProxy,Shade slat,0,ALT,57.912,27.432,3.44424,3.6576,0.16764,0.079248
-Stay-Shade slat-12,3BzfzopkHKm9SlzhkyCBeR,IfcBuildingElementProxy,Shade slat,0,ALT,57.912,28.0416,3.44424,3.6576,0.16764,0.079248
-Stay-Shade slat-13,2_u4XRDY1J6eg9$Wi85B73,IfcBuildingElementProxy,Shade slat,0,ALT,57.912,28.6512,3.44424,3.6576,0.16764,0.079248
-Stay-Trailer body-1,2E8ceFQtvMoRkrquGimZ4Z,IfcBuildingElementProxy,Trailer body,0,ALT,62.1792,20.4216,0.51816,2.5908,8.2296,2.68224
-Stay-Roof vent-1,0bZmSKce9RUfH3ij0mvrev,IfcBuildingElementProxy,Roof vent,0,ALT,62.7888,23.7744,3.2004,1.2192,0.9144,0.3048
-Stay-Privacy screen-1,3YFyYj871RT85vWiROvdxp,IfcBuildingElementProxy,Privacy screen,0,ALT,55.4736,15.5448,0.0,0.1524,21.336,1.8288
 Future hangar-Hangar land option-1,1i6REJg0TUzPuRqbI5FK2O,IfcBuildingElementProxy,Hangar land option,0,04,-82.9056,-10.668,-0.10668,60.96,91.44,0.10668
 Future hangar-Limit-1,3Xsem7OLzLvP8SBPNCKkla,IfcBuildingElementProxy,Limit,0,04,-82.9056,-10.668,0.0,0.3048,91.44,0.03048
 Future hangar-Limit-2,3MtAqJgJrJdASlYtom7NVa,IfcBuildingElementProxy,Limit,0,04,-22.2504,-10.668,0.0,0.3048,91.44,0.03048
@@ -1216,13 +1201,6 @@ Site near-Capped stub-2,0b4pEcsxjPqOI9W2k8mcER,IfcBuildingElementProxy,Capped st
 Site near-Capped stub-3,2Q8vPsTynPOuQE6KcLxTr5,IfcBuildingElementProxy,Capped stub,0,01,-5.4864,-12.3444,-1.796796,0.5334,0.03048,0.161544
 Site near-Capped stub-4,1siHgP751KVgdFXQwFLPLL,IfcBuildingElementProxy,Capped stub,0,01,-5.4864,-12.07008,-1.796796,0.5334,0.03048,0.161544
 Site near-Stub end cap-1,3Sg7jnyXbHzfaSTsUcDwAK,IfcBuildingElementProxy,Stub end cap,0,01,-5.51688,-12.3444,-1.833372,0.03048,0.3048,0.234696
-Stay-Walk base-1,1T7bzzMy9TfxX72j8BiTVZ,IfcBuildingElementProxy,Walk base,0,ALT,58.2168,6.7056,-0.10668,1.8288,7.9248,0.10668
-Stay-Walk base-2,1C03OzPCTSrfN_FLTv3z4P,IfcBuildingElementProxy,Walk base,0,ALT,58.2168,14.6304,-0.01524,1.8288,6.7056,0.01524
-Stay-Deck approach-1,3ewX0JccrVXvBjcjb$aa61,IfcBuildingElementProxy,Deck approach,0,ALT,58.2168,6.7056,0.0,1.8288,12.8016,0.6096
-Stay-Deck landing-1,0jkufUn55QffYGz0iZmCRn,IfcBuildingElementProxy,Deck landing,0,ALT,58.2168,19.5072,0.0,1.8288,1.8288,0.6096
-Stay-Entry bridge-1,2d2ufugzzMa883Y9Tt0gBT,IfcBuildingElementProxy,Entry bridge,0,ALT,61.5696,22.5552,0.530352,0.48768,1.8288,0.079248
-Stay-Approach rail-1,0fVrDw4AHROfDHS5oN2RwC,IfcBuildingElementProxy,Approach rail,0,ALT,58.168032,6.7056,0.9144,0.048768,12.8016,0.658368
-Stay-Approach rail-2,3JwTZNlXrKvxqemhx77OJY,IfcBuildingElementProxy,Approach rail,0,ALT,60.0456,6.7056,0.9144,0.048768,12.8016,0.658368
 Future hangar-Access reservation-1,1yqxvWFM1G5xfxLjB4l4KG,IfcBuildingElementProxy,Access reservation,0,04,-66.1416,-40.8432,-0.10668,9.144,30.1752,0.10668
 Site campus-306 screen post-1,2Ve38YblzVef5ZfgSB3fmA,IfcBuildingElementProxy,306 screen post,0,03,5.0292,172.5168,0.021336,0.042672,0.10668,1.807464
 Site campus-306 screen post-2,0NpYRPC5fOYg2oYlrDQaFU,IfcBuildingElementProxy,306 screen post,0,03,7.120128,172.5168,0.021336,0.085344,0.10668,1.807464
@@ -1232,3 +1210,396 @@ Site campus-306 screen post-5,0ohrYtqVDSSg5zMNYqmLlk,IfcBuildingElementProxy,306
 Site campus-306 screen post-6,2OF4PQmPbQ4vX4t37Zx3u9,IfcBuildingElementProxy,306 screen post,0,03,15.654528,172.5168,0.021336,0.085344,0.10668,1.807464
 Site campus-306 screen post-7,0UJw0nyQLRJAqhjncWuP_d,IfcBuildingElementProxy,306 screen post,0,03,17.788128,172.5168,0.021336,0.042672,0.10668,1.807464
 Site campus-306 staging apron-1,0zjWz5Y0DHnwIPS53huP3D,IfcBuildingElementProxy,306 staging apron,0,03,5.0292,164.592,-0.024384,12.8016,8.04672,0.04572
+L1 slab-115 slab-1,0r6_VFJhbMZwokkqlh7NKo,IfcSlab,115 slab,1,02,17.6784,22.86,-0.2286,12.192,10.668,0.2286
+Site near-115 landing-1,2wqE4BnBPH79XRi$6JpUxX,IfcBuildingElementProxy,115 landing,0,01,29.8704,22.86,-0.10668,0.6096,1.8288,0.10668
+Site near-115 landing return-1,0xLEY8umnI_8ms1mVAD3z2,IfcBuildingElementProxy,115 landing return,0,01,30.48,24.384,-0.10668,1.2192,0.3048,0.10668
+Roof-115 roof-1,3KFOMiY75IOvakvMq_c98t,IfcSlab,115 roof,1,02,17.6784,22.86,4.572,12.192,10.668,0.2286
+Roof-115 ceiling module-1,2IaJo7D9fP5eh2VC5IGB95,IfcBuildingElementProxy,115 ceiling module,1,02,18.31848,24.0792,3.3528,1.15824,0.6096,0.18288
+Roof-115 ceiling module-2,0MIWnqImbQ0xj5fePcGrdV,IfcBuildingElementProxy,115 ceiling module,1,02,18.31848,26.5176,3.3528,1.15824,0.6096,0.18288
+Roof-115 ceiling module-3,2IZASdJ0XIcwHjfd0t9$tA,IfcBuildingElementProxy,115 ceiling module,1,02,18.31848,28.956,3.3528,1.15824,0.6096,0.18288
+Roof-115 ceiling module-4,3nGSJaXO9P3PffWa6fr2oP,IfcBuildingElementProxy,115 ceiling module,1,02,18.31848,31.3944,3.3528,1.15824,0.6096,0.18288
+Roof-115 ceiling module-5,3lsac6wiXLWhePE7MGnB_P,IfcBuildingElementProxy,115 ceiling module,1,02,20.75688,24.0792,3.3528,1.15824,0.6096,0.18288
+Roof-115 ceiling module-6,3JHYNf1QnPYAomcxwaEvSR,IfcBuildingElementProxy,115 ceiling module,1,02,20.75688,26.5176,3.3528,1.15824,0.6096,0.18288
+Roof-115 ceiling module-7,2wGSajNeTQjA6FLbAhB_Jl,IfcBuildingElementProxy,115 ceiling module,1,02,20.75688,28.956,3.3528,1.15824,0.6096,0.18288
+Roof-115 ceiling module-8,1xwVAEgefSpvkgfE3Trv4e,IfcBuildingElementProxy,115 ceiling module,1,02,20.75688,31.3944,3.3528,1.15824,0.6096,0.18288
+Roof-115 ceiling module-9,3pMTib1_jMygsfm5w2iOwt,IfcBuildingElementProxy,115 ceiling module,1,02,23.19528,24.0792,3.3528,1.15824,0.6096,0.18288
+Roof-115 ceiling module-10,1IT9eNxS1PLApYT5HcXAhW,IfcBuildingElementProxy,115 ceiling module,1,02,23.19528,26.5176,3.3528,1.15824,0.6096,0.18288
+Roof-115 ceiling module-11,3yczZcq0rLFPW4JAz66s5_,IfcBuildingElementProxy,115 ceiling module,1,02,23.19528,28.956,3.3528,1.15824,0.6096,0.18288
+Roof-115 ceiling module-12,0o$93yYEDLNggs4DIEhUfE,IfcBuildingElementProxy,115 ceiling module,1,02,23.19528,31.3944,3.3528,1.15824,0.6096,0.18288
+Roof-115 ceiling module-13,0n$EQeDNzVnfZwEsmO7xhI,IfcBuildingElementProxy,115 ceiling module,1,02,25.63368,24.0792,3.3528,1.15824,0.6096,0.18288
+Roof-115 ceiling module-14,1rvtrZRiLT7PaemGZX4OoQ,IfcBuildingElementProxy,115 ceiling module,1,02,25.63368,26.5176,3.3528,1.15824,0.6096,0.18288
+Roof-115 ceiling module-15,1ZxT$B4TjRMACbc1GG5aS4,IfcBuildingElementProxy,115 ceiling module,1,02,25.63368,28.956,3.3528,1.15824,0.6096,0.18288
+Roof-115 ceiling module-16,1bteTYl7jOY8Z$QrLZ3pOp,IfcBuildingElementProxy,115 ceiling module,1,02,25.63368,31.3944,3.3528,1.15824,0.6096,0.18288
+Roof-115 ceiling module-17,3EAlU_B5bURggPCX$wIybS,IfcBuildingElementProxy,115 ceiling module,1,02,28.07208,24.0792,3.3528,1.15824,0.6096,0.18288
+Roof-115 ceiling module-18,2SPOq1H6rITwVR1D56$8hT,IfcBuildingElementProxy,115 ceiling module,1,02,28.07208,26.5176,3.3528,1.15824,0.6096,0.18288
+Roof-115 ceiling module-19,0xLOVwhxTN5Qm0RiBsXS1h,IfcBuildingElementProxy,115 ceiling module,1,02,28.07208,28.956,3.3528,1.15824,0.6096,0.18288
+Roof-115 ceiling module-20,3_Y4YLCcrPxeYLNn0NNFS_,IfcBuildingElementProxy,115 ceiling module,1,02,28.07208,31.3944,3.3528,1.15824,0.6096,0.18288
+Roof-115 service spine-1,2wiPe5AZDNGuu1RQjOCzIu,IfcBuildingElementProxy,115 service spine,1,02,17.9832,32.3088,3.6576,11.5824,0.6096,0.6096
+L1 clean115-E01 base-1,0E5atEPX9OQw8XsV9CflO_,IfcBuildingElementProxy,E01 base,1,02,17.9832,31.8516,0.012192,4.2672,1.524,0.085344
+L1 clean115-E01 wind line housing-1,1dp9jI65bTCPItmJVWk7fe,IfcBuildingElementProxy,E01 wind line housing,1,02,17.9832,31.894272,0.097536,4.2672,1.481328,1.941576
+L1 clean115-E01 upper cover-1,2LvPTWdKvGrgajDtc_EcvO,IfcBuildingElementProxy,E01 upper cover,1,02,17.9832,31.894272,2.039112,4.2672,1.481328,0.10668
+L1 clean115-E01 view panel-1,0TP9Us165MER2v3BfpmgKf,IfcBuildingElementProxy,E01 view panel,1,02,18.050256,31.868364,0.630936,0.865632,0.025908,1.182624
+L1 clean115-E01 access-1,2Lfcg1F8vHNeoOpLuzwQG6,IfcBuildingElementProxy,E01 access,1,02,18.050256,31.869888,0.16764,0.865632,0.024384,0.42672
+L1 clean115-E01 handle-1,3mEJwtJFLTihaXv7dcNRQP,IfcBuildingElementProxy,E01 handle,1,02,18.8214,31.855258,0.682752,0.028956,0.013106,0.24384
+L1 clean115-E01 view panel-2,3wuUUutxjKOB2ArApiM6Ge,IfcBuildingElementProxy,E01 view panel,1,02,18.964656,31.868364,0.630936,0.865632,0.025908,1.182624
+L1 clean115-E01 access-2,1vtI48VIXRtwqgxiT1i_$b,IfcBuildingElementProxy,E01 access,1,02,18.964656,31.869888,0.16764,0.865632,0.024384,0.42672
+L1 clean115-E01 handle-2,1D2EgoBQnSMvLwOuTq9zNi,IfcBuildingElementProxy,E01 handle,1,02,19.7358,31.855258,0.682752,0.028956,0.013106,0.24384
+L1 clean115-E01 view panel-3,3faKaYqqzKrvGFDVUIWJBl,IfcBuildingElementProxy,E01 view panel,1,02,19.879056,31.868364,0.630936,0.865632,0.025908,1.182624
+L1 clean115-E01 access-3,2SViVwGG1MiB0rH4fV_9q0,IfcBuildingElementProxy,E01 access,1,02,19.879056,31.869888,0.16764,0.865632,0.024384,0.42672
+L1 clean115-E01 handle-3,1hwyV2COfPPxWFNtHGpb4t,IfcBuildingElementProxy,E01 handle,1,02,20.6502,31.855258,0.682752,0.028956,0.013106,0.24384
+L1 clean115-E01 view panel-4,3LRD0DPuTMjvj4ktT7y99H,IfcBuildingElementProxy,E01 view panel,1,02,20.793456,31.868364,0.630936,0.865632,0.025908,1.182624
+L1 clean115-E01 access-4,0vXScv0xzHhffY1E49Nrar,IfcBuildingElementProxy,E01 access,1,02,20.793456,31.869888,0.16764,0.865632,0.024384,0.42672
+L1 clean115-E01 handle-4,21tJ0F8sTLgBzwuhfhgaae,IfcBuildingElementProxy,E01 handle,1,02,21.5646,31.855258,0.682752,0.028956,0.013106,0.24384
+L1 clean115-E01 operator display-1,0rC9ftGlHJAfxrDV7uQju_,IfcBuildingElementProxy,E01 operator display,1,02,21.7932,31.863792,1.018032,0.35052,0.03048,0.51816
+L1 clean115-E01 screen-1,0lv0KW8VTKqg97q3fYfzxS,IfcBuildingElementProxy,E01 screen,1,02,21.820632,31.854038,1.060704,0.295656,0.009754,0.432816
+L1 clean115-E02 base-1,0W98K0pdfHZOWqAU7iwQ5G,IfcBuildingElementProxy,E02 base,1,02,22.4028,31.8516,0.012192,2.1336,1.2192,0.085344
+L1 clean115-E02 lower housing-1,2d1Y2hQCDJUuYYBd8hpRcH,IfcBuildingElementProxy,E02 lower housing,1,02,22.4028,31.8516,0.097536,2.1336,1.2192,0.65532
+L1 clean115-E02 bed-1,0KPcgFfQ1GJP_0nEVNO1uO,IfcBuildingElementProxy,E02 bed,1,02,22.4028,31.8516,0.752856,2.1336,1.2192,0.097536
+L1 clean115-E02 side column-1,01zZUpyYjGbh$a6$QOZdUX,IfcBuildingElementProxy,E02 side column,1,02,22.4028,31.8516,0.850392,0.219456,1.2192,1.15824
+L1 clean115-E02 side column-2,3n_qBBkRzTjRS04jo3Fex8,IfcBuildingElementProxy,E02 side column,1,02,24.316944,31.8516,0.850392,0.219456,1.2192,1.15824
+L1 clean115-E02 head-1,0_$4Qz_S5TXOUNLvEPCyLk,IfcBuildingElementProxy,E02 head,1,02,22.4028,31.8516,2.008632,2.1336,1.2192,0.44196
+L1 clean115-E02 closed guard-1,05y01vRqjISvL28n_fEffh,IfcBuildingElementProxy,E02 closed guard,1,02,22.622256,31.86684,0.850392,1.694688,0.03048,1.15824
+L1 clean115-E02 guard band-1,2uVia6FYTPf9ecYdDDY4TN,IfcBuildingElementProxy,E02 guard band,1,02,22.622256,31.8516,1.947672,1.694688,0.01524,0.06096
+L1 clean115-E03 base-1,2BHry8_5bUm9VAIeddMW5o,IfcBuildingElementProxy,E03 base,1,02,24.6888,31.8516,0.012192,1.2192,0.9144,0.085344
+L1 clean115-E03 cabinet-1,3kv0d2IDLSmBgDKl$4683N,IfcBuildingElementProxy,E03 cabinet,1,02,24.6888,31.885128,0.097536,1.2192,0.880872,0.710184
+L1 clean115-E03 drawer-1,1Fx_5CFW9S9vTii$9PdqQb,IfcBuildingElementProxy,E03 drawer,1,02,24.73452,31.862268,0.134112,1.12776,0.02286,0.188976
+L1 clean115-E03 pull-1,0QYdWo6YrInQa2jyGnz01x,IfcBuildingElementProxy,E03 pull,1,02,24.81072,31.8516,0.246888,0.97536,0.010668,0.024384
+L1 clean115-E03 drawer-2,07pdp54PDTewRbVUm88A6M,IfcBuildingElementProxy,E03 drawer,1,02,24.73452,31.862268,0.35052,1.12776,0.02286,0.188976
+L1 clean115-E03 pull-2,26k8SqPtrT3fWeiPlTjfDp,IfcBuildingElementProxy,E03 pull,1,02,24.81072,31.8516,0.463296,0.97536,0.010668,0.024384
+L1 clean115-E03 drawer-3,1FG7q2$PTLjRbeLJ3zXoZi,IfcBuildingElementProxy,E03 drawer,1,02,24.73452,31.862268,0.566928,1.12776,0.02286,0.188976
+L1 clean115-E03 pull-3,0_naBO12TIDPf9sr_HWu9m,IfcBuildingElementProxy,E03 pull,1,02,24.81072,31.8516,0.679704,0.97536,0.010668,0.024384
+L1 clean115-E03 work surface-1,1vHWe7R9DGbuQncTMAY1xT,IfcBuildingElementProxy,E03 work surface,1,02,24.6888,31.8516,0.80772,1.2192,0.9144,0.0762
+L1 clean115-E03 test enclosure-1,2sYKzNQDTMef3RM8k9iaEV,IfcBuildingElementProxy,E03 test enclosure,1,02,24.6888,31.888176,0.88392,1.2192,0.877824,0.804672
+L1 clean115-E03 screen-1,0PNjyfJS5NEe4e45KHXVqO,IfcBuildingElementProxy,E03 screen,1,02,24.737568,31.863792,0.996696,1.121664,0.024384,0.606552
+L1 clean115-E04 base-1,0ay97QVRLUae5sku$1kCxq,IfcBuildingElementProxy,E04 base,1,02,26.0604,31.8516,0.012192,1.524,0.9144,0.085344
+L1 clean115-E04 cabinet-1,2TJGhWIebRKfFWe4HK2qFY,IfcBuildingElementProxy,E04 cabinet,1,02,26.0604,31.885128,0.097536,1.524,0.880872,0.710184
+L1 clean115-E04 drawer-1,1LJOQBd5TPOuAAjwPS1ZuG,IfcBuildingElementProxy,E04 drawer,1,02,26.10612,31.862268,0.134112,1.43256,0.02286,0.188976
+L1 clean115-E04 pull-1,3S6lKdfdzToAXZt7BLz_2P,IfcBuildingElementProxy,E04 pull,1,02,26.18232,31.8516,0.246888,1.28016,0.010668,0.024384
+L1 clean115-E04 drawer-2,1LLQtXYxXJkBoWH4qcuX95,IfcBuildingElementProxy,E04 drawer,1,02,26.10612,31.862268,0.35052,1.43256,0.02286,0.188976
+L1 clean115-E04 pull-2,1JyA$QoEjTGgr8CPZhD72E,IfcBuildingElementProxy,E04 pull,1,02,26.18232,31.8516,0.463296,1.28016,0.010668,0.024384
+L1 clean115-E04 drawer-3,0Dvra9Az9TVhtINnh2kY6P,IfcBuildingElementProxy,E04 drawer,1,02,26.10612,31.862268,0.566928,1.43256,0.02286,0.188976
+L1 clean115-E04 pull-3,2DDMlM38fKpx_m5tehPTc7,IfcBuildingElementProxy,E04 pull,1,02,26.18232,31.8516,0.679704,1.28016,0.010668,0.024384
+L1 clean115-E04 work surface-1,1A6w8XtxnImQagUuGZyIRW,IfcBuildingElementProxy,E04 work surface,1,02,26.0604,31.8516,0.80772,1.524,0.9144,0.0762
+L1 clean115-E04 back riser-1,32kW23MV5LGPm0yyzyJIFc,IfcBuildingElementProxy,E04 back riser,1,02,26.0604,32.607504,0.88392,1.524,0.158496,0.957072
+L1 clean115-E04 capture hood-1,3JcBEo5fvTbQXG0EnMV8Tq,IfcBuildingElementProxy,E04 capture hood,1,02,26.0604,31.8516,1.840992,1.524,0.9144,0.3048
+L1 clean115-E04 hood lip-1,3pUVZ95hfN2B9kth5HogTE,IfcBuildingElementProxy,E04 hood lip,1,02,26.0604,31.8516,1.780032,1.524,0.036576,0.06096
+L1 clean115-E05 base-1,1zWP$JGXvHNhwWfQnDWB9u,IfcBuildingElementProxy,E05 base,1,02,27.7368,31.8516,0.012192,1.8288,1.2192,0.085344
+L1 clean115-E05 cabinet-1,3a6$woxpHPQgrUtnLnhYV2,IfcBuildingElementProxy,E05 cabinet,1,02,27.7368,31.885128,0.097536,1.8288,1.185672,0.710184
+L1 clean115-E05 drawer-1,1EGuA0lmDOSA9JCtHLh4ZK,IfcBuildingElementProxy,E05 drawer,1,02,27.78252,31.862268,0.134112,1.73736,0.02286,0.188976
+L1 clean115-E05 pull-1,1Nbxx$PeHNhxGvKxd5QX7D,IfcBuildingElementProxy,E05 pull,1,02,27.85872,31.8516,0.246888,1.58496,0.010668,0.024384
+L1 clean115-E05 drawer-2,1bJdSb7OjSy88j9as3xVmh,IfcBuildingElementProxy,E05 drawer,1,02,27.78252,31.862268,0.35052,1.73736,0.02286,0.188976
+L1 clean115-E05 pull-2,2j54dT6AjLrvM1CG2ujnTy,IfcBuildingElementProxy,E05 pull,1,02,27.85872,31.8516,0.463296,1.58496,0.010668,0.024384
+L1 clean115-E05 drawer-3,30WZrLugXPkQ9Yz8ONJ$Se,IfcBuildingElementProxy,E05 drawer,1,02,27.78252,31.862268,0.566928,1.73736,0.02286,0.188976
+L1 clean115-E05 pull-3,15d_RAELfRxPupapcdmjqC,IfcBuildingElementProxy,E05 pull,1,02,27.85872,31.8516,0.679704,1.58496,0.010668,0.024384
+L1 clean115-E05 work surface-1,2huwMz1DfOg9__K0ImTTM7,IfcBuildingElementProxy,E05 work surface,1,02,27.7368,31.8516,0.80772,1.8288,1.2192,0.0762
+L1 clean115-E05 fixture-1,0RoWyD0XnRKQVaAQ75pBSS,IfcBuildingElementProxy,E05 fixture,1,02,27.79776,31.906464,0.88392,1.70688,1.109472,0.115824
+L1 clean115-E05 end stop-1,1KmtlGZEfNNfLfayT4nno0,IfcBuildingElementProxy,E05 end stop,1,02,27.813,31.921704,0.999744,0.0762,1.078992,0.536448
+L1 clean115-E05 end stop-2,3yU$dGC2zQlgtdHL5w89Zh,IfcBuildingElementProxy,E05 end stop,1,02,29.4132,31.921704,0.999744,0.0762,1.078992,0.536448
+Stay-Stay drive-1,3hSaGBRwzJmgIsVpZFAjK9,IfcBuildingElementProxy,Stay drive,0,ALT,56.0832,-40.8432,-0.082296,13.4112,76.5048,0.082296
+Stay-Stay drive-2,0tBFyogKrQcwG2deL0XHQH,IfcBuildingElementProxy,Stay drive,0,ALT,87.7824,-40.8432,-0.082296,13.4112,76.5048,0.082296
+Stay-Stay drive-3,0tFRhw_JvSfhuEA0sTo0XM,IfcBuildingElementProxy,Stay drive,0,ALT,56.0832,35.6616,-0.082296,45.1104,23.1648,0.082296
+Stay-Stay drive-4,2__bJf8DnIIg4I9ceFjehs,IfcBuildingElementProxy,Stay drive,0,ALT,46.9392,-40.8432,-0.082296,9.144,10.668,0.082296
+Stay-Stay drive-5,3i8sQb1gTTvvCy43JowzKZ,IfcBuildingElementProxy,Stay drive,0,ALT,77.4192,-40.8432,-0.082296,10.3632,10.668,0.082296
+Stay-Stay drive-6,2ObaZdzffGshwN4LNpnqKv,IfcBuildingElementProxy,Stay drive,0,ALT,69.4944,-19.812,-0.082296,7.9248,33.8328,0.082296
+Stay-Commons gravel-1,0DhVKV6CXL$Ra14JKhe43d,IfcBuildingElementProxy,Commons gravel,0,ALT,69.4944,14.0208,-0.097536,18.288,21.6408,0.082296
+Stay-Commons gravel-2,1cp6hPVELRwwou12V403e5,IfcBuildingElementProxy,Commons gravel,0,ALT,77.4192,-7.3152,-0.097536,10.3632,21.336,0.082296
+Stay-Foot link-1,0sBGRoyH9UR8H1LcBYLvfP,IfcBuildingElementProxy,Foot link,0,ALT,77.4192,0.0,-0.01524,2.1336,1.8288,0.01524
+Stay-Foot link-2,38wIzvvTnJtg9HoWh3xNy9,IfcBuildingElementProxy,Foot link,0,ALT,77.724,1.8288,-0.01524,1.8288,1.8288,0.01524
+Stay-Crossing stripe-1,1W5LB__yvG78ybjBLnOFAY,IfcBuildingElementProxy,Crossing stripe,0,ALT,56.0832,0.0,0.0,0.402336,1.8288,0.006096
+Stay-Crossing stripe-2,211JseZHbO_uTEZfFPR$b1,IfcBuildingElementProxy,Crossing stripe,0,ALT,56.9976,0.0,0.0,0.402336,1.8288,0.006096
+Stay-Crossing stripe-3,0ez2BUsVnN5wqRwFGAFugp,IfcBuildingElementProxy,Crossing stripe,0,ALT,57.912,0.0,0.0,0.402336,1.8288,0.006096
+Stay-Crossing stripe-4,2bDNkTi3XOguBPU51bA83G,IfcBuildingElementProxy,Crossing stripe,0,ALT,58.8264,0.0,0.0,0.402336,1.8288,0.006096
+Stay-Crossing stripe-5,0LRb6qXdPIFglgf_Gshd8p,IfcBuildingElementProxy,Crossing stripe,0,ALT,59.7408,0.0,0.0,0.402336,1.8288,0.006096
+Stay-Crossing stripe-6,05PCKPR7vHowhBxESchJ46,IfcBuildingElementProxy,Crossing stripe,0,ALT,60.6552,0.0,0.0,0.402336,1.8288,0.006096
+Stay-Crossing stripe-7,1$5OQTKNXRsfmfUJ01GJGM,IfcBuildingElementProxy,Crossing stripe,0,ALT,61.5696,0.0,0.0,0.402336,1.8288,0.006096
+Stay-Crossing stripe-8,2N4k_CgwnKABXg2EFtjtlp,IfcBuildingElementProxy,Crossing stripe,0,ALT,62.484,0.0,0.0,0.402336,1.8288,0.006096
+Stay-Crossing stripe-9,1b4oU2X85K1QC4RiiN5880,IfcBuildingElementProxy,Crossing stripe,0,ALT,63.3984,0.0,0.0,0.402336,1.8288,0.006096
+Stay-Crossing stripe-10,0g8QR9e2fV9uwSfqugxz7$,IfcBuildingElementProxy,Crossing stripe,0,ALT,64.3128,0.0,0.0,0.402336,1.8288,0.006096
+Stay-Crossing stripe-11,0dZR9hFHLI19ihhwnXneKp,IfcBuildingElementProxy,Crossing stripe,0,ALT,65.2272,0.0,0.0,0.402336,1.8288,0.006096
+Stay-Crossing stripe-12,1RZjacTNHIIfLfv2fAtmeB,IfcBuildingElementProxy,Crossing stripe,0,ALT,66.1416,0.0,0.0,0.402336,1.8288,0.006096
+Stay-Crossing stripe-13,1HH1o3NZTSdAVi2$DvtwNj,IfcBuildingElementProxy,Crossing stripe,0,ALT,67.056,0.0,0.0,0.402336,1.8288,0.006096
+Stay-Crossing stripe-14,2ZKbBsTwTHDOVF0xJH3Znv,IfcBuildingElementProxy,Crossing stripe,0,ALT,67.9704,0.0,0.0,0.402336,1.8288,0.006096
+Stay-Crossing stripe-15,236spatdPP_Q9IJRskB2cp,IfcBuildingElementProxy,Crossing stripe,0,ALT,68.8848,0.0,0.0,0.402336,1.8288,0.006096
+Stay-Crossing stripe-16,011H$Bck9J98OXUQ$Zhuc4,IfcBuildingElementProxy,Crossing stripe,0,ALT,69.7992,0.0,0.0,0.402336,1.8288,0.006096
+Stay-Crossing stripe-17,3$w_OuLwPJrRAJxiSXq_eC,IfcBuildingElementProxy,Crossing stripe,0,ALT,70.7136,0.0,0.0,0.402336,1.8288,0.006096
+Stay-Crossing stripe-18,10NSZHoCXPHPTHPbZiO7yq,IfcBuildingElementProxy,Crossing stripe,0,ALT,71.628,0.0,0.0,0.402336,1.8288,0.006096
+Stay-Crossing stripe-19,0JSXOsLK5U9v7kcKv4hTKi,IfcBuildingElementProxy,Crossing stripe,0,ALT,72.5424,0.0,0.0,0.402336,1.8288,0.006096
+Stay-Crossing stripe-20,3Z784i7ivGF8tqQJcN4blr,IfcBuildingElementProxy,Crossing stripe,0,ALT,73.4568,0.0,0.0,0.402336,1.8288,0.006096
+Stay-Crossing stripe-21,2arCc7qUnKLOlVTt3Qr105,IfcBuildingElementProxy,Crossing stripe,0,ALT,74.3712,0.0,0.0,0.402336,1.8288,0.006096
+Stay-Crossing stripe-22,3uHyLwPG9GVQwn9KwZpjFk,IfcBuildingElementProxy,Crossing stripe,0,ALT,75.2856,0.0,0.0,0.402336,1.8288,0.006096
+Stay-Crossing stripe-23,3dP02zYqXOCQaZY6I69wR9,IfcBuildingElementProxy,Crossing stripe,0,ALT,76.2,0.0,0.0,0.402336,1.8288,0.006096
+Stay-Crossing stripe-24,22V2XluYnG3wpDK$zivvjn,IfcBuildingElementProxy,Crossing stripe,0,ALT,77.1144,0.0,0.0,0.402336,1.8288,0.006096
+Stay-Trailer pad-1,28NJ1rXF1Vk9i2WpYvuC5o,IfcBuildingElementProxy,Trailer pad,0,ALT,63.7032,16.4592,0.0,5.4864,12.8016,0.00762
+Stay-Pad edge-1,0w30yERpfIYflrIs3EPcTK,IfcBuildingElementProxy,Pad edge,0,ALT,63.82512,16.4592,0.00762,0.06096,12.8016,0.003658
+Stay-Pad edge-2,2DZTdq9TzL_PbZ_DMjUom7,IfcBuildingElementProxy,Pad edge,0,ALT,69.00672,16.4592,0.00762,0.06096,12.8016,0.003658
+Stay-Trailer pad-2,0g_WjP4$jKqRLR_yX4ddjS,IfcBuildingElementProxy,Trailer pad,0,ALT,88.0872,16.4592,0.0,5.4864,12.8016,0.00762
+Stay-Pad edge-3,3IHJ6DS75UpxAU0d0rOFuO,IfcBuildingElementProxy,Pad edge,0,ALT,88.20912,16.4592,0.00762,0.06096,12.8016,0.003658
+Stay-Pad edge-4,2ooll7r4vOdRv5Utr8fTYc,IfcBuildingElementProxy,Pad edge,0,ALT,93.39072,16.4592,0.00762,0.06096,12.8016,0.003658
+Stay-Bypass center-1,3qYEc3iAfQAQg4w0Vr7wZ8,IfcBuildingElementProxy,Bypass center,0,ALT,60.313824,-29.2608,0.0,0.073152,2.1336,0.004572
+Stay-Bypass center-2,3xqgrVSKjJnevUW9auJFbB,IfcBuildingElementProxy,Bypass center,0,ALT,60.313824,-24.384,0.0,0.073152,2.1336,0.004572
+Stay-Bypass center-3,1lNaThulfLNRfdVtju8bh0,IfcBuildingElementProxy,Bypass center,0,ALT,60.313824,-19.5072,0.0,0.073152,2.1336,0.004572
+Stay-Bypass center-4,3a1Ii5_dnOOwgvp9yk$o3M,IfcBuildingElementProxy,Bypass center,0,ALT,60.313824,-14.6304,0.0,0.073152,2.1336,0.004572
+Stay-Bypass center-5,05$UvA6UjJEwopIvXvXV88,IfcBuildingElementProxy,Bypass center,0,ALT,60.313824,-9.7536,0.0,0.073152,2.1336,0.004572
+Stay-Bypass center-6,3IhXrjTXfIwuSX_0rRJ9QY,IfcBuildingElementProxy,Bypass center,0,ALT,60.313824,-4.8768,0.0,0.073152,2.1336,0.004572
+Stay-Bypass center-7,3xZCUHW85S$Q628wKS5phM,IfcBuildingElementProxy,Bypass center,0,ALT,60.313824,0.0,0.0,0.073152,2.1336,0.004572
+Stay-Bypass center-8,0rceoPVSvOFx55ErfbkvjC,IfcBuildingElementProxy,Bypass center,0,ALT,60.313824,4.8768,0.0,0.073152,2.1336,0.004572
+Stay-Bypass center-9,1XpdpJ8cHOMPOBcOBc5_EC,IfcBuildingElementProxy,Bypass center,0,ALT,60.313824,9.7536,0.0,0.073152,2.1336,0.004572
+Stay-Bypass center-10,2bZocKSFPPRxkpszgL4OAy,IfcBuildingElementProxy,Bypass center,0,ALT,60.313824,14.6304,0.0,0.073152,2.1336,0.004572
+Stay-Bypass center-11,1hpp00rtHLEeP9gQMH17zC,IfcBuildingElementProxy,Bypass center,0,ALT,60.313824,19.5072,0.0,0.073152,2.1336,0.004572
+Stay-Bypass center-12,3$EtMql7jUBPfUVMQBtyIn,IfcBuildingElementProxy,Bypass center,0,ALT,60.313824,24.384,0.0,0.073152,2.1336,0.004572
+Stay-Bypass center-13,3iYONYXZ5KOBylFeUUrEHv,IfcBuildingElementProxy,Bypass center,0,ALT,60.313824,29.2608,0.0,0.073152,2.1336,0.004572
+Stay-Bypass center-14,27jo6RyEHL3f3fxWdAb6Eo,IfcBuildingElementProxy,Bypass center,0,ALT,60.313824,34.1376,0.0,0.073152,2.1336,0.004572
+Stay-Bypass center-15,1sOhwPsELHE9ne9OD1yZsD,IfcBuildingElementProxy,Bypass center,0,ALT,96.889824,-29.2608,0.0,0.073152,2.1336,0.004572
+Stay-Bypass center-16,3svotiAPXJbvRQzNH247pZ,IfcBuildingElementProxy,Bypass center,0,ALT,96.889824,-24.384,0.0,0.073152,2.1336,0.004572
+Stay-Bypass center-17,1CpunFae5O6efq6$PJ5aYC,IfcBuildingElementProxy,Bypass center,0,ALT,96.889824,-19.5072,0.0,0.073152,2.1336,0.004572
+Stay-Bypass center-18,39H4GQM6nIUgQxYy7DuSE3,IfcBuildingElementProxy,Bypass center,0,ALT,96.889824,-14.6304,0.0,0.073152,2.1336,0.004572
+Stay-Bypass center-19,0kiaERKSjTHhsENoPP1L2e,IfcBuildingElementProxy,Bypass center,0,ALT,96.889824,-9.7536,0.0,0.073152,2.1336,0.004572
+Stay-Bypass center-20,35cu0zj6TSbf4UZi_yRxsp,IfcBuildingElementProxy,Bypass center,0,ALT,96.889824,-4.8768,0.0,0.073152,2.1336,0.004572
+Stay-Bypass center-21,2riSZgs35Gr9YYUpwFLxXT,IfcBuildingElementProxy,Bypass center,0,ALT,96.889824,0.0,0.0,0.073152,2.1336,0.004572
+Stay-Bypass center-22,06XMGa6uHRLB4sXZp8M39D,IfcBuildingElementProxy,Bypass center,0,ALT,96.889824,4.8768,0.0,0.073152,2.1336,0.004572
+Stay-Bypass center-23,3G6LMC3PLR4eMwVmt4_fio,IfcBuildingElementProxy,Bypass center,0,ALT,96.889824,9.7536,0.0,0.073152,2.1336,0.004572
+Stay-Bypass center-24,0RsWV0RwXKEvf4_kiueRmu,IfcBuildingElementProxy,Bypass center,0,ALT,96.889824,14.6304,0.0,0.073152,2.1336,0.004572
+Stay-Bypass center-25,3XTHR9UQrMb8k6EOvI2yWd,IfcBuildingElementProxy,Bypass center,0,ALT,96.889824,19.5072,0.0,0.073152,2.1336,0.004572
+Stay-Bypass center-26,1ulk62Q_5LBfNh4MP_j37d,IfcBuildingElementProxy,Bypass center,0,ALT,96.889824,24.384,0.0,0.073152,2.1336,0.004572
+Stay-Bypass center-27,1BTcAvIDvHBuWR9uQ0i_q_,IfcBuildingElementProxy,Bypass center,0,ALT,96.889824,29.2608,0.0,0.073152,2.1336,0.004572
+Stay-Bypass center-28,0SnUP6CmbSjR0_aaVNcXPt,IfcBuildingElementProxy,Bypass center,0,ALT,96.889824,34.1376,0.0,0.073152,2.1336,0.004572
+Stay-CT stall edge-1,2s1a9U4ejGBPNPmRJScskm,IfcBuildingElementProxy,CT stall edge,0,ALT,71.9328,5.4864,0.0,0.0762,7.9248,0.006096
+Stay-CT stall edge-2,19Z2KURjbT3eDHP5FT97Yg,IfcBuildingElementProxy,CT stall edge,0,ALT,76.1238,5.4864,0.0,0.0762,7.9248,0.006096
+Stay-CT stall edge-3,3DNNdzVrjVUQ9wxGzXwpUt,IfcBuildingElementProxy,CT stall edge,0,ALT,72.009,13.335,0.0,4.1148,0.0762,0.006096
+Stay-Ramp support-1,1gPlvBA_bTweEmrdHwIswE,IfcBuildingElementProxy,Ramp support,0,ALT,77.724,3.6576,-0.01524,1.8288,12.8016,0.01524
+Stay-Deck approach-1,3ewX0JccrVXvBjcjb$aa61,IfcBuildingElementProxy,Deck approach,0,ALT,77.724,3.6576,0.0,1.8288,12.8016,0.6096
+Stay-Deck landing-1,0jkufUn55QffYGz0iZmCRn,IfcBuildingElementProxy,Deck landing,0,ALT,77.724,16.4592,0.0,1.8288,1.8288,0.6096
+Stay-Approach rail-1,0fVrDw4AHROfDHS5oN2RwC,IfcBuildingElementProxy,Approach rail,0,ALT,77.675232,3.6576,0.9144,0.048768,12.8016,0.658368
+Stay-Approach post-1,2T0ypUmI9IWhSxhsjR4ZVw,IfcBuildingElementProxy,Approach post,0,ALT,77.675232,3.6576,-0.01524,0.048768,0.042672,0.92964
+Stay-Approach post-2,0Pj5y9_4zU8OQRwiC09ur4,IfcBuildingElementProxy,Approach post,0,ALT,77.675232,5.474208,-0.01524,0.048768,0.042672,1.016726
+Stay-Approach post-3,0zlgAUM8TPq8FVs0v$SK5S,IfcBuildingElementProxy,Approach post,0,ALT,77.675232,7.290816,-0.01524,0.048768,0.042672,1.103811
+Stay-Approach post-4,2eo2XbhmnMpe14akLOu53H,IfcBuildingElementProxy,Approach post,0,ALT,77.675232,9.107424,-0.01524,0.048768,0.042672,1.190897
+Stay-Approach post-5,3hILbHx_DKtwUcp49nTlIW,IfcBuildingElementProxy,Approach post,0,ALT,77.675232,10.924032,-0.01524,0.048768,0.042672,1.277983
+Stay-Approach post-6,0KZJ3v3XrM8PGSe5VE1$gz,IfcBuildingElementProxy,Approach post,0,ALT,77.675232,12.74064,-0.01524,0.048768,0.042672,1.365069
+Stay-Approach post-7,0lQNOmLLHUcOvj$GRI80x3,IfcBuildingElementProxy,Approach post,0,ALT,77.675232,14.557248,-0.01524,0.048768,0.042672,1.452154
+Stay-Approach post-8,2zzRM8jvPV3wJNzv8D$jkN,IfcBuildingElementProxy,Approach post,0,ALT,77.675232,16.373856,-0.01524,0.048768,0.042672,1.53924
+Stay-Landing rail-1,0i5W7F3VjGgeNkY5DR9_$A,IfcBuildingElementProxy,Landing rail,0,ALT,77.675232,16.4592,1.524,0.048768,1.8288,0.048768
+Stay-Landing post-1,0EJ1BlJS5QO8qN9mZuHyL_,IfcBuildingElementProxy,Landing post,0,ALT,77.675232,18.22704,-0.01524,0.048768,0.04572,1.53924
+Stay-Approach rail-2,3JwTZNlXrKvxqemhx77OJY,IfcBuildingElementProxy,Approach rail,0,ALT,79.5528,3.6576,0.9144,0.048768,12.8016,0.658368
+Stay-Approach post-9,19j13oluHUBe4I8CMSwrpR,IfcBuildingElementProxy,Approach post,0,ALT,79.5528,3.6576,-0.01524,0.048768,0.042672,0.92964
+Stay-Approach post-10,2mtj8W5gXKzhxPAockux8Y,IfcBuildingElementProxy,Approach post,0,ALT,79.5528,5.474208,-0.01524,0.048768,0.042672,1.016726
+Stay-Approach post-11,0kQRY7ceHU5hGeyBlOrA_g,IfcBuildingElementProxy,Approach post,0,ALT,79.5528,7.290816,-0.01524,0.048768,0.042672,1.103811
+Stay-Approach post-12,3V7WDkLeTMKueMpPpvoGEg,IfcBuildingElementProxy,Approach post,0,ALT,79.5528,9.107424,-0.01524,0.048768,0.042672,1.190897
+Stay-Approach post-13,21Z2vgNsfRGxfEXNx0yGXW,IfcBuildingElementProxy,Approach post,0,ALT,79.5528,10.924032,-0.01524,0.048768,0.042672,1.277983
+Stay-Approach post-14,18ViZOn5nLkQFZyJZ1k84_,IfcBuildingElementProxy,Approach post,0,ALT,79.5528,12.74064,-0.01524,0.048768,0.042672,1.365069
+Stay-Approach post-15,1940tqmHDRAA9KRbOScNMg,IfcBuildingElementProxy,Approach post,0,ALT,79.5528,14.557248,-0.01524,0.048768,0.042672,1.452154
+Stay-Approach post-16,2q2ff5e85LYA001T_24mmh,IfcBuildingElementProxy,Approach post,0,ALT,79.5528,16.373856,-0.01524,0.048768,0.042672,1.53924
+Stay-Landing rail-2,2ovJhNicLRNwTpQgxvjpsX,IfcBuildingElementProxy,Landing rail,0,ALT,79.5528,16.4592,1.524,0.048768,1.8288,0.048768
+Stay-Landing post-2,3HD8pPqYbRIwn5lKSwBSxV,IfcBuildingElementProxy,Landing post,0,ALT,79.5528,18.22704,-0.01524,0.048768,0.04572,1.53924
+Stay-Deck-1,2SwYSQaOTMww4fb7Mh1AoV,IfcBuildingElementProxy,Deck,0,ALT,69.4944,18.288,-0.01524,18.288,9.144,0.62484
+Stay-Deck rail-1,0B3yahwtvUaOXmBm5hPB9H,IfcBuildingElementProxy,Deck rail,0,ALT,69.4944,18.288,1.524,8.18388,0.051816,0.042672
+Stay-Deck infill-1,2C6siMkmrU9R5H9sbRN2Vg,IfcBuildingElementProxy,Deck infill,0,ALT,69.4944,18.288,0.6096,8.18388,0.051816,0.9144
+Stay-Deck rail-2,1Gl4hsF3HVwxJQYIXuZLy9,IfcBuildingElementProxy,Deck rail,0,ALT,79.59852,18.288,1.524,8.18388,0.051816,0.042672
+Stay-Deck infill-2,2asxJlfFfUEQNChDECRk6k,IfcBuildingElementProxy,Deck infill,0,ALT,79.59852,18.288,0.6096,8.18388,0.051816,0.9144
+Stay-Deck rail-3,2KHxJ1TgnJwfQ6dtCBNzW$,IfcBuildingElementProxy,Deck rail,0,ALT,69.4944,27.380184,1.524,18.288,0.051816,0.042672
+Stay-Deck infill-3,3m2Ku5XnzOpBhtcNqX0NWO,IfcBuildingElementProxy,Deck infill,0,ALT,69.4944,27.380184,0.6096,18.288,0.051816,0.9144
+Stay-Deck rail-4,116IzfoR5J4wfSNiK3LNWs,IfcBuildingElementProxy,Deck rail,0,ALT,69.4944,18.339816,1.524,0.051816,1.472184,0.042672
+Stay-Deck infill-4,2c1V4dwnbLOf9cHxatajgx,IfcBuildingElementProxy,Deck infill,0,ALT,69.4944,18.339816,0.6096,0.051816,1.472184,0.9144
+Stay-Deck rail-5,24TYmfPg1UVOYDg40yasUa,IfcBuildingElementProxy,Deck rail,0,ALT,69.4944,21.6408,1.524,0.051816,5.739384,0.042672
+Stay-Deck infill-5,0uhz9gSnHM8PTanDYHENuk,IfcBuildingElementProxy,Deck infill,0,ALT,69.4944,21.6408,0.6096,0.051816,5.739384,0.9144
+Stay-Deck rail-6,2aKhI_74zNSfYEr_toKJFh,IfcBuildingElementProxy,Deck rail,0,ALT,87.730584,18.339816,1.524,0.051816,5.739384,0.042672
+Stay-Deck infill-6,3zxuTFNvXQtxj8d8zq3tG6,IfcBuildingElementProxy,Deck infill,0,ALT,87.730584,18.339816,0.6096,0.051816,5.739384,0.9144
+Stay-Deck rail-7,3$a4D8_31LGwCyMsLbhmHy,IfcBuildingElementProxy,Deck rail,0,ALT,87.730584,25.908,1.524,0.051816,1.472184,0.042672
+Stay-Deck infill-7,3FVae_xTzNM8mV3W7Ut3Qw,IfcBuildingElementProxy,Deck infill,0,ALT,87.730584,25.908,0.6096,0.051816,1.472184,0.9144
+Stay-Privacy post-1,1sASAiROzGxeRZsUEra_5_,IfcBuildingElementProxy,Privacy post,0,ALT,71.9328,19.2024,0.6096,0.0762,0.0762,1.8288
+Stay-Privacy post-2,2AkpaVk2zMPB970N_$jm5w,IfcBuildingElementProxy,Privacy post,0,ALT,71.9328,21.7932,0.6096,0.0762,0.0762,1.8288
+Stay-Privacy post-3,2w735w22zIWveHVnnMwB$q,IfcBuildingElementProxy,Privacy post,0,ALT,71.9328,24.384,0.6096,0.0762,0.0762,1.8288
+Stay-Privacy post-4,2gwNmi1AXNDBv5_s9yL4Fq,IfcBuildingElementProxy,Privacy post,0,ALT,71.9328,26.5176,0.6096,0.0762,0.0762,1.8288
+Stay-Privacy slat-1,2P49DgJ_PTDwlAtJmxN$RY,IfcBuildingElementProxy,Privacy slat,0,ALT,71.9328,21.9456,0.71628,0.0762,2.31648,0.128016
+Stay-Privacy slat-2,2usZInXZXQ8vzfVfi4tpT5,IfcBuildingElementProxy,Privacy slat,0,ALT,71.9328,21.9456,0.926592,0.0762,2.31648,0.128016
+Stay-Privacy slat-3,1qPLcUzufMGf8AHVdFPMAB,IfcBuildingElementProxy,Privacy slat,0,ALT,71.9328,21.9456,1.136904,0.0762,2.31648,0.128016
+Stay-Privacy slat-4,1p8NxygwTN$vKg3vdkk8NS,IfcBuildingElementProxy,Privacy slat,0,ALT,71.9328,21.9456,1.347216,0.0762,2.31648,0.128016
+Stay-Privacy slat-5,0KQzO6gZrOmRI_KCwFMqdj,IfcBuildingElementProxy,Privacy slat,0,ALT,71.9328,21.9456,1.557528,0.0762,2.31648,0.128016
+Stay-Privacy slat-6,2uDFkiQRjH0v8YlPL9q84b,IfcBuildingElementProxy,Privacy slat,0,ALT,71.9328,21.9456,1.76784,0.0762,2.31648,0.128016
+Stay-Privacy slat-7,1B0vq6iCrTKx4e3hVo9KR7,IfcBuildingElementProxy,Privacy slat,0,ALT,71.9328,21.9456,1.978152,0.0762,2.31648,0.128016
+Stay-Privacy slat-8,2f4SikbbTR2AxtGFP8_jLC,IfcBuildingElementProxy,Privacy slat,0,ALT,71.9328,21.9456,2.188464,0.0762,2.31648,0.128016
+Stay-Privacy post-5,2FaftrWb1J8Br1g7eaiBSZ,IfcBuildingElementProxy,Privacy post,0,ALT,85.2678,19.2024,0.6096,0.0762,0.0762,1.8288
+Stay-Privacy post-6,3WGZnNW39HmOMbwynmRsOr,IfcBuildingElementProxy,Privacy post,0,ALT,85.2678,21.7932,0.6096,0.0762,0.0762,1.8288
+Stay-Privacy post-7,1oHwjkLCfPLw1kkKr3$W_M,IfcBuildingElementProxy,Privacy post,0,ALT,85.2678,24.384,0.6096,0.0762,0.0762,1.8288
+Stay-Privacy post-8,1oQ9MkoS9OueqtcgobvMrz,IfcBuildingElementProxy,Privacy post,0,ALT,85.2678,26.5176,0.6096,0.0762,0.0762,1.8288
+Stay-Privacy slat-9,39uPpd$a5Mfg$pXpL5JJO3,IfcBuildingElementProxy,Privacy slat,0,ALT,85.2678,21.9456,0.71628,0.0762,2.31648,0.128016
+Stay-Privacy slat-10,0cosk74KjVSR2cKgvXpz5E,IfcBuildingElementProxy,Privacy slat,0,ALT,85.2678,21.9456,0.926592,0.0762,2.31648,0.128016
+Stay-Privacy slat-11,0AkO10bKTM_h$HYDfMrlAN,IfcBuildingElementProxy,Privacy slat,0,ALT,85.2678,21.9456,1.136904,0.0762,2.31648,0.128016
+Stay-Privacy slat-12,0_L4_xwGXGIgEVMoyyr6fZ,IfcBuildingElementProxy,Privacy slat,0,ALT,85.2678,21.9456,1.347216,0.0762,2.31648,0.128016
+Stay-Privacy slat-13,1O5kDJgpfSQe7fw1NfK3FL,IfcBuildingElementProxy,Privacy slat,0,ALT,85.2678,21.9456,1.557528,0.0762,2.31648,0.128016
+Stay-Privacy slat-14,297WbOeD9LugSfYxeIcsLQ,IfcBuildingElementProxy,Privacy slat,0,ALT,85.2678,21.9456,1.76784,0.0762,2.31648,0.128016
+Stay-Privacy slat-15,3Gd6aXdwTK0hoBj_WoGTCG,IfcBuildingElementProxy,Privacy slat,0,ALT,85.2678,21.9456,1.978152,0.0762,2.31648,0.128016
+Stay-Privacy slat-16,09vYXG$FPPGxzKtKLPuBr1,IfcBuildingElementProxy,Privacy slat,0,ALT,85.2678,21.9456,2.188464,0.0762,2.31648,0.128016
+Stay-Pergola post-1,0eBJK3br1TsxG55rJ9Et5S,IfcBuildingElementProxy,Pergola post,0,ALT,73.4568,20.1168,0.6096,0.13716,0.13716,2.80416
+Stay-Pergola post-2,29RXkIOoHGqvtE4u17Uath,IfcBuildingElementProxy,Pergola post,0,ALT,73.4568,25.908,0.6096,0.13716,0.13716,2.80416
+Stay-Pergola beam-1,2saUhSUEbNVgQpPD9EOofq,IfcBuildingElementProxy,Pergola beam,0,ALT,73.4568,19.812,3.41376,0.13716,6.5532,0.16764
+Stay-Pergola post-3,3nJxAOP4PLsRkVQoa5UuxO,IfcBuildingElementProxy,Pergola post,0,ALT,77.4192,20.1168,0.6096,0.13716,0.13716,2.80416
+Stay-Pergola post-4,02eFKJOXPOOOtl275epyJ6,IfcBuildingElementProxy,Pergola post,0,ALT,77.4192,25.908,0.6096,0.13716,0.13716,2.80416
+Stay-Pergola beam-2,0B0QggBcLNmQZmXJC5LLfK,IfcBuildingElementProxy,Pergola beam,0,ALT,77.4192,19.812,3.41376,0.13716,6.5532,0.16764
+Stay-Shade slat-1,0Vyw3OdUXMrvgxjUMxcXY2,IfcBuildingElementProxy,Shade slat,0,ALT,73.152,19.91868,3.5814,4.7244,0.149352,0.082296
+Stay-Shade slat-2,12WKDQOQXHV8AC7_bCuCs1,IfcBuildingElementProxy,Shade slat,0,ALT,73.152,20.28444,3.5814,4.7244,0.149352,0.082296
+Stay-Shade slat-3,25l8$Bp3PIswCuCla7gnYC,IfcBuildingElementProxy,Shade slat,0,ALT,73.152,20.6502,3.5814,4.7244,0.149352,0.082296
+Stay-Shade slat-4,1B2s7W7y1QTg9AWKtfSCB5,IfcBuildingElementProxy,Shade slat,0,ALT,73.152,21.01596,3.5814,4.7244,0.149352,0.082296
+Stay-Shade slat-5,3YsrywED9L0RtX5WuSwQDN,IfcBuildingElementProxy,Shade slat,0,ALT,73.152,21.38172,3.5814,4.7244,0.149352,0.082296
+Stay-Shade slat-6,0uR79MQbrHXOilVeuNQWus,IfcBuildingElementProxy,Shade slat,0,ALT,73.152,21.74748,3.5814,4.7244,0.149352,0.082296
+Stay-Shade slat-7,17uxGYpKvMow1XpaQoBnD$,IfcBuildingElementProxy,Shade slat,0,ALT,73.152,22.11324,3.5814,4.7244,0.149352,0.082296
+Stay-Shade slat-8,0zwZ2_1gnJLhfLBLi0UUXt,IfcBuildingElementProxy,Shade slat,0,ALT,73.152,22.479,3.5814,4.7244,0.149352,0.082296
+Stay-Shade slat-9,1iiWM6JO5PC9QKHSefkIJe,IfcBuildingElementProxy,Shade slat,0,ALT,73.152,22.84476,3.5814,4.7244,0.149352,0.082296
+Stay-Shade slat-10,0RJfnT7LTUGPyOiasyl7GU,IfcBuildingElementProxy,Shade slat,0,ALT,73.152,23.21052,3.5814,4.7244,0.149352,0.082296
+Stay-Shade slat-11,06nyws3MzQXv16CM7irv2X,IfcBuildingElementProxy,Shade slat,0,ALT,73.152,23.57628,3.5814,4.7244,0.149352,0.082296
+Stay-Shade slat-12,3BzfzopkHKm9SlzhkyCBeR,IfcBuildingElementProxy,Shade slat,0,ALT,73.152,23.94204,3.5814,4.7244,0.149352,0.082296
+Stay-Shade slat-13,2_u4XRDY1J6eg9$Wi85B73,IfcBuildingElementProxy,Shade slat,0,ALT,73.152,24.3078,3.5814,4.7244,0.149352,0.082296
+Stay-Shade slat-14,3D5kf8kYPL9OfygUI7MHHw,IfcBuildingElementProxy,Shade slat,0,ALT,73.152,24.67356,3.5814,4.7244,0.149352,0.082296
+Stay-Shade slat-15,18FW7rP6PR3vVR9qqbs$HP,IfcBuildingElementProxy,Shade slat,0,ALT,73.152,25.03932,3.5814,4.7244,0.149352,0.082296
+Stay-Shade slat-16,192pt7RSHKTus3jRs1kGWh,IfcBuildingElementProxy,Shade slat,0,ALT,73.152,25.40508,3.5814,4.7244,0.149352,0.082296
+Stay-Shade slat-17,0U3bZlxMHGsvVDDrUiRL2z,IfcBuildingElementProxy,Shade slat,0,ALT,73.152,25.77084,3.5814,4.7244,0.149352,0.082296
+Stay-Shade slat-18,3a_GHsOAjQSOkM28tC8Cuh,IfcBuildingElementProxy,Shade slat,0,ALT,73.152,26.1366,3.5814,4.7244,0.149352,0.082296
+Stay-Trestle-1,0KFzt0fwTTNhk9eSYqINDc,IfcBuildingElementProxy,Trestle,0,ALT,74.91984,21.6408,0.6096,0.073152,0.64008,0.70104
+Stay-Trestle-2,0JxWr1cHbKQeHpmBYdF4HM,IfcBuildingElementProxy,Trestle,0,ALT,75.2856,21.6408,0.6096,0.073152,0.64008,0.70104
+Stay-Trestle-3,1lXPjpWDjKOAOgVbku1x70,IfcBuildingElementProxy,Trestle,0,ALT,75.65136,21.6408,0.6096,0.073152,0.64008,0.70104
+Stay-Trestle-4,1i_Ku5y1TLCPZm2AvJPgdM,IfcBuildingElementProxy,Trestle,0,ALT,74.91984,24.0792,0.6096,0.073152,0.64008,0.70104
+Stay-Trestle-5,1MpgLBxp1KDhOBOy$F36J2,IfcBuildingElementProxy,Trestle,0,ALT,75.2856,24.0792,0.6096,0.073152,0.64008,0.70104
+Stay-Trestle-6,0MWo60YJXTShZ_cu8hzfkc,IfcBuildingElementProxy,Trestle,0,ALT,75.65136,24.0792,0.6096,0.073152,0.64008,0.70104
+Stay-Community table-1,33QW6tI4jJueD3k99pcRGx,IfcBuildingElementProxy,Community table,0,ALT,74.79792,21.1836,1.31064,1.03632,3.9624,0.085344
+Stay-Dining bench-1,1l$wEeEnrGQv7pU2ulnr4i,IfcBuildingElementProxy,Dining bench,0,ALT,74.24928,21.1836,1.060704,0.420624,1.79832,0.073152
+Stay-Dining bench-2,0j9qHaXO5IZxemNx_w2H5z,IfcBuildingElementProxy,Dining bench,0,ALT,74.24928,23.34768,1.060704,0.420624,1.79832,0.073152
+Stay-Dining bench-3,3zvJpJ8ZDIJe3kkg4eHvoW,IfcBuildingElementProxy,Dining bench,0,ALT,76.00188,21.1836,1.060704,0.420624,1.79832,0.073152
+Stay-Dining bench-4,0_r$wOTELICw3GeGvZn3Zc,IfcBuildingElementProxy,Dining bench,0,ALT,76.00188,23.34768,1.060704,0.420624,1.79832,0.073152
+Stay-Bench legs-1,0lA9bKtq9PDhLyJec$JTTX,IfcBuildingElementProxy,Bench legs,0,ALT,74.3712,21.336,0.6096,0.09144,0.13716,0.451104
+Stay-Bench legs-2,08fZD0W6DOkgKYOxECeN8e,IfcBuildingElementProxy,Bench legs,0,ALT,74.3712,22.7076,0.6096,0.09144,0.13716,0.451104
+Stay-Bench legs-3,1JF$Y_5uHLbg2oY$Sfgvmx,IfcBuildingElementProxy,Bench legs,0,ALT,74.3712,23.50008,0.6096,0.09144,0.13716,0.451104
+Stay-Bench legs-4,09bpSKr0PPcBrQlXnaZG7N,IfcBuildingElementProxy,Bench legs,0,ALT,74.3712,24.87168,0.6096,0.09144,0.13716,0.451104
+Stay-Bench legs-5,0ExjLyC39VS9k4zlBSSaeZ,IfcBuildingElementProxy,Bench legs,0,ALT,76.13904,21.336,0.6096,0.09144,0.13716,0.451104
+Stay-Bench legs-6,3JeALULA9NVONU5r7e4Hte,IfcBuildingElementProxy,Bench legs,0,ALT,76.13904,22.7076,0.6096,0.09144,0.13716,0.451104
+Stay-Bench legs-7,3_YBHL3lDS1PM3DUwiKrS8,IfcBuildingElementProxy,Bench legs,0,ALT,76.13904,23.50008,0.6096,0.09144,0.13716,0.451104
+Stay-Bench legs-8,2gdaaHsnzL29Z$P4EdUoqP,IfcBuildingElementProxy,Bench legs,0,ALT,76.13904,24.87168,0.6096,0.09144,0.13716,0.451104
+Stay-Circle inlay-1,1UoHJICYTNQP0JRdbTy2nD,IfcBuildingElementProxy,Circle inlay,0,ALT,79.248,20.4216,0.6096,4.8768,4.8768,0.018288
+Stay-Cold round table-1,3bQX_Z37zKqeHUsySNPX38,IfcBuildingElementProxy,Cold round table,0,ALT,81.01584,22.18944,0.627888,1.34112,1.34112,0.329184
+Stay-Stone top-1,2YysAOGifRnO4TyS88GF_k,IfcBuildingElementProxy,Stone top,0,ALT,80.90916,22.08276,0.957072,1.55448,1.55448,0.073152
+Stay-Circular stool-1,0kSsMy491L$OBzn9tDVrrO,IfcBuildingElementProxy,Circular stool,0,ALT,83.2104,22.5552,0.627888,0.6096,0.6096,0.387096
+Stay-Round seat-1,0BS9l2gOjGpAlG4exL0Wb0,IfcBuildingElementProxy,Round seat,0,ALT,83.167728,22.512528,1.014984,0.694944,0.694944,0.082296
+Stay-Circular stool-2,3R4HY_y4XHLBUgjQYwRCg0,IfcBuildingElementProxy,Circular stool,0,ALT,82.965387,23.4696,0.627888,0.6096,0.6096,0.387096
+Stay-Round seat-2,2LUy7oLyXHseJc0WlQ3uo$,IfcBuildingElementProxy,Round seat,0,ALT,82.922715,23.426928,1.014984,0.694944,0.694944,0.082296
+Stay-Circular stool-3,2m2Cpfq2rQ6BLj9ivjuyLj,IfcBuildingElementProxy,Circular stool,0,ALT,82.296,24.138987,0.627888,0.6096,0.6096,0.387096
+Stay-Round seat-3,2qJClf1kfJpe9gDBlwd_9S,IfcBuildingElementProxy,Round seat,0,ALT,82.253328,24.096315,1.014984,0.694944,0.694944,0.082296
+Stay-Circular stool-4,3GDYLd0vDHdeFAfBTC62IH,IfcBuildingElementProxy,Circular stool,0,ALT,81.3816,24.384,0.627888,0.6096,0.6096,0.387096
+Stay-Round seat-4,1XhsveMiTGAgtG0fqQNvCY,IfcBuildingElementProxy,Round seat,0,ALT,81.338928,24.341328,1.014984,0.694944,0.694944,0.082296
+Stay-Circular stool-5,0o383eEsHIMOKxSatGhox0,IfcBuildingElementProxy,Circular stool,0,ALT,80.4672,24.138987,0.627888,0.6096,0.6096,0.387096
+Stay-Round seat-5,2HS$bn_1PKlgoJ12brM$Es,IfcBuildingElementProxy,Round seat,0,ALT,80.424528,24.096315,1.014984,0.694944,0.694944,0.082296
+Stay-Circular stool-6,26I6jYvrLL$QrfUULLcUA2,IfcBuildingElementProxy,Circular stool,0,ALT,79.5528,22.5552,0.627888,0.6096,0.6096,0.387096
+Stay-Round seat-6,0w2$TrZhnUwxGhfo4$Pieb,IfcBuildingElementProxy,Round seat,0,ALT,79.510128,22.512528,1.014984,0.694944,0.694944,0.082296
+Stay-Circular stool-7,0tvl0gQ3LP1xECvWz23ABl,IfcBuildingElementProxy,Circular stool,0,ALT,79.797813,21.6408,0.627888,0.6096,0.6096,0.387096
+Stay-Round seat-7,0s78DAXjTPieTpgLOumboV,IfcBuildingElementProxy,Round seat,0,ALT,79.755141,21.598128,1.014984,0.694944,0.694944,0.082296
+Stay-Circular stool-8,156XXrU0DLtPeIyQ8YTe38,IfcBuildingElementProxy,Circular stool,0,ALT,80.4672,20.971413,0.627888,0.6096,0.6096,0.387096
+Stay-Round seat-8,3edtZHEjLSB8YgM8020rsv,IfcBuildingElementProxy,Round seat,0,ALT,80.424528,20.928741,1.014984,0.694944,0.694944,0.082296
+Stay-Circular stool-9,2qXGIHJ8zKnPjZIendVJqf,IfcBuildingElementProxy,Circular stool,0,ALT,81.3816,20.7264,0.627888,0.6096,0.6096,0.387096
+Stay-Round seat-9,0bzzlHD1PVbBbr5czkP04h,IfcBuildingElementProxy,Round seat,0,ALT,81.338928,20.683728,1.014984,0.694944,0.694944,0.082296
+Stay-Circular stool-10,1nlbYIsB1NVARycuQFK6IN,IfcBuildingElementProxy,Circular stool,0,ALT,82.296,20.971413,0.627888,0.6096,0.6096,0.387096
+Stay-Round seat-10,2M63agslvSke5Bu0_l4j1R,IfcBuildingElementProxy,Round seat,0,ALT,82.253328,20.928741,1.014984,0.694944,0.694944,0.082296
+Stay-Circular stool-11,22N4t0YmnQv9TOt8FL7a9T,IfcBuildingElementProxy,Circular stool,0,ALT,82.965387,21.6408,0.627888,0.6096,0.6096,0.387096
+Stay-Round seat-11,37taFMbKHUyBGhClP6Kec$,IfcBuildingElementProxy,Round seat,0,ALT,82.922715,21.598128,1.014984,0.694944,0.694944,0.082296
+Stay-Planting ring-1,2WhNKABpHH5fRwAuJjzvey,IfcBuildingElementProxy,Planting ring,0,ALT,71.3232,30.7848,-0.01524,1.2192,1.2192,0.09144
+Stay-Tree trunk-1,0Oyr7S2V1NuusLeHrlkPfZ,IfcBuildingElementProxy,Tree trunk,0,ALT,71.820024,31.281624,0.0762,0.225552,0.225552,1.8288
+Stay-Lower canopy-1,3vyKp2t21L5P35LaqEIY3z,IfcBuildingElementProxy,Lower canopy,0,ALT,70.4088,29.8704,1.905,3.048,3.048,1.2192
+Stay-Upper canopy-1,1nWjsPAgfIfvFed4HFgJLO,IfcBuildingElementProxy,Upper canopy,0,ALT,70.7898,30.2514,3.1242,2.286,2.286,0.9144
+Stay-Planting ring-2,1RVlepzUbVSfStHCDHSEoB,IfcBuildingElementProxy,Planting ring,0,ALT,74.9808,31.6992,-0.01524,1.2192,1.2192,0.09144
+Stay-Tree trunk-2,1197fJWzvUN8zGJwsq1oPs,IfcBuildingElementProxy,Tree trunk,0,ALT,75.477624,32.196024,0.0762,0.225552,0.225552,1.8288
+Stay-Lower canopy-2,0pSbU1aTrJ4uIjCYixnmrd,IfcBuildingElementProxy,Lower canopy,0,ALT,74.0664,30.7848,1.905,3.048,3.048,1.2192
+Stay-Upper canopy-2,20WtMlnKjLrBltpYc$szt5,IfcBuildingElementProxy,Upper canopy,0,ALT,74.4474,31.1658,3.1242,2.286,2.286,0.9144
+Stay-Planting ring-3,0aifmj5m1MNAhK6cvXjLbs,IfcBuildingElementProxy,Planting ring,0,ALT,81.9912,32.004,-0.01524,1.2192,1.2192,0.09144
+Stay-Tree trunk-3,1TZY$Ns8XT1ePkVpNeLdC4,IfcBuildingElementProxy,Tree trunk,0,ALT,82.488024,32.500824,0.0762,0.225552,0.225552,1.8288
+Stay-Lower canopy-3,2_18pyH7DRthGfc$1$EI6M,IfcBuildingElementProxy,Lower canopy,0,ALT,81.0768,31.0896,1.905,3.048,3.048,1.2192
+Stay-Upper canopy-3,3D7LDxXqbQRReY5l4_khVq,IfcBuildingElementProxy,Upper canopy,0,ALT,81.4578,31.4706,3.1242,2.286,2.286,0.9144
+Stay-Planting ring-4,1Qi_opDnnS0fMdWmhD7owC,IfcBuildingElementProxy,Planting ring,0,ALT,84.7344,28.956,-0.01524,1.2192,1.2192,0.09144
+Stay-Tree trunk-4,1owUN6fFXO$wALKN2IovzV,IfcBuildingElementProxy,Tree trunk,0,ALT,85.231224,29.452824,0.0762,0.225552,0.225552,1.8288
+Stay-Lower canopy-4,2vTFkOPCDHyR1cqEcgyEvd,IfcBuildingElementProxy,Lower canopy,0,ALT,83.82,28.0416,1.905,3.048,3.048,1.2192
+Stay-Upper canopy-4,2YY2Eg8wvQNuk$Xs8TFOJ3,IfcBuildingElementProxy,Upper canopy,0,ALT,84.201,28.4226,3.1242,2.286,2.286,0.9144
+Stay-Planting ring-5,1Ls1WUwBrKYOELXR9WzsSZ,IfcBuildingElementProxy,Planting ring,0,ALT,84.4296,12.8016,-0.01524,1.2192,1.2192,0.09144
+Stay-Tree trunk-5,2cRN3J$ubVxROAXWA1ciwR,IfcBuildingElementProxy,Tree trunk,0,ALT,84.926424,13.298424,0.0762,0.225552,0.225552,1.8288
+Stay-Lower canopy-5,1gLjMsF$DUtAH3UY3jQOJu,IfcBuildingElementProxy,Lower canopy,0,ALT,83.5152,11.8872,1.905,3.048,3.048,1.2192
+Stay-Upper canopy-5,1ukGU4E8XNOvYns1HGJD$b,IfcBuildingElementProxy,Upper canopy,0,ALT,83.8962,12.2682,3.1242,2.286,2.286,0.9144
+Stay-Planting ring-6,2PLCySl5PMJw4Cqk13Gwgk,IfcBuildingElementProxy,Planting ring,0,ALT,83.82,7.0104,-0.01524,1.2192,1.2192,0.09144
+Stay-Tree trunk-6,0cXxRwAUjVtx7m2yjaMoLm,IfcBuildingElementProxy,Tree trunk,0,ALT,84.316824,7.507224,0.0762,0.225552,0.225552,1.8288
+Stay-Lower canopy-6,31ErP8PWDOj9TldiaXuBrJ,IfcBuildingElementProxy,Lower canopy,0,ALT,82.9056,6.096,1.905,3.048,3.048,1.2192
+Stay-Upper canopy-6,2nryM5SwPGtBYG8ZB7wfOf,IfcBuildingElementProxy,Upper canopy,0,ALT,83.2866,6.477,3.1242,2.286,2.286,0.9144
+Stay-Planting ring-7,0HrGcSJD9JKBKlfgByX$5J,IfcBuildingElementProxy,Planting ring,0,ALT,80.772,9.144,-0.01524,1.2192,1.2192,0.09144
+Stay-Tree trunk-7,2VP268elbIrhJhEekPSwRL,IfcBuildingElementProxy,Tree trunk,0,ALT,81.268824,9.640824,0.0762,0.225552,0.225552,1.8288
+Stay-Lower canopy-7,2gACQfK91U29F9edLCPzgv,IfcBuildingElementProxy,Lower canopy,0,ALT,79.8576,8.2296,1.905,3.048,3.048,1.2192
+Stay-Upper canopy-7,2_42odm9jMivhAzDt9hrlz,IfcBuildingElementProxy,Upper canopy,0,ALT,80.2386,8.6106,3.1242,2.286,2.286,0.9144
+Stay W-Trailer body-1,1MInPnco5TTAdrwOaVGbYs,IfcBuildingElementProxy,Trailer body,0,ALT,65.151,18.5674,0.475488,2.5908,7.62,2.16408
+Stay W-Trailer frame-1,1rZAeX9YrKRBw1HIJfz8mU,IfcBuildingElementProxy,Trailer frame,0,ALT,65.34912,18.796,0.408432,2.19456,7.19328,0.067056
+Stay W-Tow tongue-1,0fZfsJbRzKJuFAyaeRcJXS,IfcBuildingElementProxy,Tow tongue,0,ALT,66.379344,25.78608,0.432816,0.134112,1.36652,0.073152
+Stay W-Tongue case-1,0IVGkvzyvGfeiuDlLRo1pm,IfcBuildingElementProxy,Tongue case,0,ALT,66.03492,25.99944,0.512064,0.82296,0.51816,0.54864
+Stay W-Roof vent-1,3fJumrTDHOlRdxtOi75RcP,IfcBuildingElementProxy,Roof vent,0,ALT,65.86728,21.6408,2.63652,1.15824,1.2192,0.283464
+Stay W-Sky hatch-1,1FPmcZBqrOZuGWh83r_cam,IfcBuildingElementProxy,Sky hatch,0,ALT,66.09588,24.2316,2.63652,0.70104,0.64008,0.064008
+Stay W-Tyre-1,02xiu9cuDLswnxhKKga4$s,IfcBuildingElementProxy,Tyre,0,ALT,65.172336,21.26996,0.00762,0.32004,0.79248,0.79248
+Stay W-Rim-1,0n$hnmWxbRYw5jrTMV6H2n,IfcBuildingElementProxy,Rim,0,ALT,65.154048,21.4376,0.17526,0.018288,0.4572,0.4572
+Stay W-Tyre-2,2jhM3gk7nLJv7XxuD3OL9Q,IfcBuildingElementProxy,Tyre,0,ALT,65.172336,22.18436,0.00762,0.32004,0.79248,0.79248
+Stay W-Rim-2,2YzK7KT5vTx8di17K1qmaV,IfcBuildingElementProxy,Rim,0,ALT,65.154048,22.352,0.17526,0.018288,0.4572,0.4572
+Stay W-Trailer glass-1,2usmdJCp5PsAuwoGpY96lS,IfcBuildingElementProxy,Trailer glass,0,ALT,65.151,19.30908,1.517904,0.03048,0.71628,0.682752
+Stay W-Trailer glass-2,1ub9jDgALGgf3nhJZpO1G8,IfcBuildingElementProxy,Trailer glass,0,ALT,65.151,21.38172,1.517904,0.03048,1.524,0.682752
+Stay W-Trailer glass-3,0Clk_je75Hwu1Fi45WGyrK,IfcBuildingElementProxy,Trailer glass,0,ALT,65.151,23.57628,1.517904,0.03048,1.524,0.682752
+Stay W-Tyre-3,12u0sMO29KeuI0i98PSprO,IfcBuildingElementProxy,Tyre,0,ALT,67.400424,21.26996,0.00762,0.32004,0.79248,0.79248
+Stay W-Rim-3,2Grc41OjvUcReIVCTS7RNG,IfcBuildingElementProxy,Rim,0,ALT,67.720464,21.4376,0.17526,0.018288,0.4572,0.4572
+Stay W-Tyre-4,3FhHGxzRjVYvXmJVE$pMq8,IfcBuildingElementProxy,Tyre,0,ALT,67.400424,22.18436,0.00762,0.32004,0.79248,0.79248
+Stay W-Rim-4,2AR5uxJ_nP$Or0_hbU3le5,IfcBuildingElementProxy,Rim,0,ALT,67.720464,22.352,0.17526,0.018288,0.4572,0.4572
+Stay W-Trailer glass-4,0IyL6iheXVRQkpZzqI0TSe,IfcBuildingElementProxy,Trailer glass,0,ALT,67.71132,19.30908,1.517904,0.03048,0.71628,0.682752
+Stay W-Trailer glass-5,1aLS6myv1Pz8aJ8sUny0FK,IfcBuildingElementProxy,Trailer glass,0,ALT,67.71132,21.38172,1.517904,0.03048,1.524,0.682752
+Stay W-Trailer glass-6,0GugyqtyvOTRUlmlxiOlkH,IfcBuildingElementProxy,Trailer glass,0,ALT,67.71132,23.57628,1.517904,0.03048,1.524,0.682752
+Stay W-Trailer entrance-1,1fLQfHBlrV$Rkhyhp95ovQ,IfcBuildingElementProxy,Trailer entrance,0,ALT,67.699128,20.29968,0.6096,0.042672,0.85344,1.84404
+Stay W-Entry glazing-1,3HSX6wcuzOCAFIq1Ck1RVD,IfcBuildingElementProxy,Entry glazing,0,ALT,67.738752,20.37588,1.6764,0.003048,0.70104,0.512064
+Stay W-Marker strip-1,3BUkJ2IPnUpPBLYHMhYnzb,IfcBuildingElementProxy,Marker strip,0,ALT,65.4558,18.5674,1.103376,1.9812,0.03048,0.067056
+Stay W bridge-Entry bridge-1,2tN7PjjgfVwBV7sWWSJVhc,IfcBuildingElementProxy,Entry bridge,0,ALT,67.80276,19.812,0.530352,1.69164,1.8288,0.079248
+Stay W bridge-Entry joint-1,3PQiKZDzzPZPtfkXs6DQWX,IfcBuildingElementProxy,Entry joint,0,ALT,67.7418,20.29968,0.57912,0.06096,0.85344,0.03048
+Stay W bridge-Bridge rail-1,04WX67UAjQKReDlOhbiPH7,IfcBuildingElementProxy,Bridge rail,0,ALT,67.827144,19.812,1.524,1.667256,0.04572,0.042672
+Stay W bridge-Bridge infill-1,2Dl4tazx5OIxK5_VUuwYn3,IfcBuildingElementProxy,Bridge infill,0,ALT,67.827144,19.812,0.6096,1.667256,0.04572,0.9144
+Stay W bridge-Bridge rail-2,0l2PJjuPLHoxvHH6N4wM_W,IfcBuildingElementProxy,Bridge rail,0,ALT,67.827144,21.59508,1.524,1.667256,0.04572,0.042672
+Stay W bridge-Bridge infill-2,1C3zGmkDDNwgP8bJVyGgPJ,IfcBuildingElementProxy,Bridge infill,0,ALT,67.827144,21.59508,0.6096,1.667256,0.04572,0.9144
+Stay-Utility reservation-1,1O79G9D2HTRwDLEn$E815P,IfcBuildingElementProxy,Utility reservation,0,ALT,68.85432,24.384,0.0,0.48768,0.6096,0.9144
+Stay E-Trailer body-1,2OXa0d$ULU39GdTJnuJ3pe,IfcBuildingElementProxy,Trailer body,0,ALT,89.535,19.5326,0.475488,2.5908,7.62,2.16408
+Stay E-Trailer frame-1,3pBzi4sA1S3BLcrFde2R1r,IfcBuildingElementProxy,Trailer frame,0,ALT,89.73312,19.73072,0.408432,2.19456,7.19328,0.067056
+Stay E-Tow tongue-1,3iuxLRAFnGuxV3YDamt8cX,IfcBuildingElementProxy,Tow tongue,0,ALT,90.763344,18.5674,0.432816,0.134112,1.36652,0.073152
+Stay E-Tongue case-1,1s0gsNchjK$RHZ2ewfWh$h,IfcBuildingElementProxy,Tongue case,0,ALT,90.41892,19.2024,0.512064,0.82296,0.51816,0.54864
+Stay E-Roof vent-1,3$SG$9HqrIvONWYTuvcSLi,IfcBuildingElementProxy,Roof vent,0,ALT,90.25128,22.86,2.63652,1.15824,1.2192,0.283464
+Stay E-Sky hatch-1,0GZgSkOZHULgZv5664KZNb,IfcBuildingElementProxy,Sky hatch,0,ALT,90.47988,20.84832,2.63652,0.70104,0.64008,0.064008
+Stay E-Tyre-1,0FsGW_OD9M_RJx1VcPT2je,IfcBuildingElementProxy,Tyre,0,ALT,91.784424,23.65756,0.00762,0.32004,0.79248,0.79248
+Stay E-Rim-1,3_7HIO4U1UMPW9S3Cnb_1W,IfcBuildingElementProxy,Rim,0,ALT,92.104464,23.8252,0.17526,0.018288,0.4572,0.4572
+Stay E-Tyre-2,0WVZ3ad9HK49ztBhIrzB5k,IfcBuildingElementProxy,Tyre,0,ALT,91.784424,22.74316,0.00762,0.32004,0.79248,0.79248
+Stay E-Rim-2,0COyI5eXzHwAOuK2xRR3iD,IfcBuildingElementProxy,Rim,0,ALT,92.104464,22.9108,0.17526,0.018288,0.4572,0.4572
+Stay E-Trailer glass-1,0SQwcQA39Ra9sw7aGgIl4G,IfcBuildingElementProxy,Trailer glass,0,ALT,92.09532,25.69464,1.517904,0.03048,0.71628,0.682752
+Stay E-Trailer glass-2,0ZmD9MYEzRvB8fwBidUtM9,IfcBuildingElementProxy,Trailer glass,0,ALT,92.09532,22.81428,1.517904,0.03048,1.524,0.682752
+Stay E-Trailer glass-3,2IHdaksiLQE9zyuWnqEXFW,IfcBuildingElementProxy,Trailer glass,0,ALT,92.09532,20.61972,1.517904,0.03048,1.524,0.682752
+Stay E-Tyre-3,33Xyi7QWHG0P3X4PdGgQoy,IfcBuildingElementProxy,Tyre,0,ALT,89.556336,23.65756,0.00762,0.32004,0.79248,0.79248
+Stay E-Rim-3,39_bD_cQrQ5vwodWicP5jO,IfcBuildingElementProxy,Rim,0,ALT,89.538048,23.8252,0.17526,0.018288,0.4572,0.4572
+Stay E-Tyre-4,2_lBJVGMjHQBXiwq$Wk1Kb,IfcBuildingElementProxy,Tyre,0,ALT,89.556336,22.74316,0.00762,0.32004,0.79248,0.79248
+Stay E-Rim-4,1AT6UYL95REuDU1t097RjS,IfcBuildingElementProxy,Rim,0,ALT,89.538048,22.9108,0.17526,0.018288,0.4572,0.4572
+Stay E-Trailer glass-4,03$qwzYbPHPPk5BiXYWEKo,IfcBuildingElementProxy,Trailer glass,0,ALT,89.535,25.69464,1.517904,0.03048,0.71628,0.682752
+Stay E-Trailer glass-5,3AFr1yLTfVSApwKl1Fz7tB,IfcBuildingElementProxy,Trailer glass,0,ALT,89.535,22.81428,1.517904,0.03048,1.524,0.682752
+Stay E-Trailer glass-6,2zSYejAXLVjxmJpAQUeJFc,IfcBuildingElementProxy,Trailer glass,0,ALT,89.535,20.61972,1.517904,0.03048,1.524,0.682752
+Stay E-Trailer entrance-1,0YM0eh0BnNlhUTJq81ZMI8,IfcBuildingElementProxy,Trailer entrance,0,ALT,89.535,24.56688,0.6096,0.042672,0.85344,1.84404
+Stay E-Entry glazing-1,2yPydXqTvSP95mspMSU8aI,IfcBuildingElementProxy,Entry glazing,0,ALT,89.535,24.64308,1.6764,0.003048,0.70104,0.512064
+Stay E-Marker strip-1,01Z3EsrYbSVBfz$W60Wvhk,IfcBuildingElementProxy,Marker strip,0,ALT,89.8398,27.12212,1.103376,1.9812,0.03048,0.067056
+Stay E bridge-Entry bridge-1,1OkrplI19RYA7$28Yfxlb$,IfcBuildingElementProxy,Entry bridge,0,ALT,87.7824,24.0792,0.530352,1.69164,1.8288,0.079248
+Stay E bridge-Entry joint-1,0g_LppbATHXh4qhVAY094X,IfcBuildingElementProxy,Entry joint,0,ALT,89.47404,24.56688,0.57912,0.06096,0.85344,0.03048
+Stay E bridge-Bridge rail-1,2OcHC7sYzU_8lZqulupv_J,IfcBuildingElementProxy,Bridge rail,0,ALT,87.7824,25.86228,1.524,1.667256,0.04572,0.042672
+Stay E bridge-Bridge infill-1,27xJoz7JTGMOAszOamx3Hj,IfcBuildingElementProxy,Bridge infill,0,ALT,87.7824,25.86228,0.6096,1.667256,0.04572,0.9144
+Stay E bridge-Bridge rail-2,0oLdQK3VvUJPEmRGz_U_7m,IfcBuildingElementProxy,Bridge rail,0,ALT,87.7824,24.0792,1.524,1.667256,0.04572,0.042672
+Stay E bridge-Bridge infill-2,3pVQbENhnTWQZ6cRjx3Ze6,IfcBuildingElementProxy,Bridge infill,0,ALT,87.7824,24.0792,0.6096,1.667256,0.04572,0.9144
+Stay-Utility reservation-2,3jUasqrb5GJfcFNGMmMrBM,IfcBuildingElementProxy,Utility reservation,0,ALT,87.9348,20.7264,0.0,0.48768,0.6096,0.9144
+Stay CT-Chassis-1,2$nVVnpo9IvhHSWBngAJ29,IfcBuildingElementProxy,Chassis,0,ALT,73.24344,6.607302,0.292608,1.64592,5.682996,0.399288
+Stay CT-Stainless belt-1,1L_XWpHS9OjAx3t4lqPOk9,IfcBuildingElementProxy,Stainless belt,0,ALT,73.051416,6.607302,0.691896,2.029968,5.682996,0.451104
+Stay CT-Bed cover-1,2O_sc2sELGhvJZwAvFrF00,IfcBuildingElementProxy,Bed cover,0,ALT,73.194672,6.73608,1.146048,1.743456,1.8288,0.036576
+Stay CT-Rear glass-1,0esa7bfqDKtxEc7Y3iF$4$,IfcBuildingElementProxy,Rear glass,0,ALT,73.179432,7.07136,1.143,1.773936,2.56032,0.707136
+Stay CT-Windscreen-1,1G08SAyMnHuxKYMqckVYvZ,IfcBuildingElementProxy,Windscreen,0,ALT,73.179432,9.63168,1.143,1.773936,2.19456,0.707136
+Stay CT-Mirror-1,3FW$nuAf1Q3BUJ_pgAi0aF,IfcBuildingElementProxy,Mirror,0,ALT,72.859773,10.0584,1.23444,0.191643,0.41148,0.164592
+Stay CT-Truck tire-1,37EoPACL9RHPaZujL7p7Ua,IfcBuildingElementProxy,Truck tire,0,ALT,73.023984,7.341108,0.0,0.286512,0.871728,0.871728
+Stay CT-Truck rim-1,3DK17jf7HJvu4LeSaEi2nY,IfcBuildingElementProxy,Truck rim,0,ALT,72.9996,7.49046,0.149352,0.024384,0.573024,0.573024
+Stay CT-Truck tire-2,3HkA3d13zJ$Q_dm8z9nyf3,IfcBuildingElementProxy,Truck tire,0,ALT,73.023984,10.976102,0.0,0.286512,0.871728,0.871728
+Stay CT-Truck rim-2,30QXL$XcbJ9fn$5L3Gk$Wx,IfcBuildingElementProxy,Truck rim,0,ALT,72.9996,11.125454,0.149352,0.024384,0.573024,0.573024
+Stay CT-Mirror-2,3DQ2Lvy1zQKBxL_oWNYgaZ,IfcBuildingElementProxy,Mirror,0,ALT,75.081384,10.0584,1.23444,0.191643,0.41148,0.164592
+Stay CT-Truck tire-3,2iM8IIOb1Io8DL1fWjgPRD,IfcBuildingElementProxy,Truck tire,0,ALT,74.822304,7.341108,0.0,0.286512,0.871728,0.871728
+Stay CT-Truck rim-3,3rzCalT8PV49kFDM2EG0Ge,IfcBuildingElementProxy,Truck rim,0,ALT,75.108816,7.49046,0.149352,0.024384,0.573024,0.573024
+Stay CT-Truck tire-4,1938WpEfLQYOdtAue$yTLn,IfcBuildingElementProxy,Truck tire,0,ALT,74.822304,10.976102,0.0,0.286512,0.871728,0.871728
+Stay CT-Truck rim-4,2YshxBlFzJIAwCkyW_cUzh,IfcBuildingElementProxy,Truck rim,0,ALT,75.108816,11.125454,0.149352,0.024384,0.573024,0.573024
+Stay CT-Rear lamps-1,0qtAyxH_PJ$O7COo4y_8X$,IfcBuildingElementProxy,Rear lamps,0,ALT,73.152,6.607302,1.094232,1.8288,0.03048,0.039624
+Stay CT-Front lamps-1,2TjTI772bMs8La2SfZrTuH,IfcBuildingElementProxy,Front lamps,0,ALT,73.152,12.259818,1.094232,1.8288,0.03048,0.039624

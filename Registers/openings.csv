@@ -23,6 +23,8 @@ D121,1,Hinged door,4,8,110 / 112,Provisional swing
 D122,1,Sliding door,9,8,111 / 113,Travel to be confirmed
 D123,1,Sliding door,8,8,112 / 113,Travel to be confirmed
 D124,1,Sliding door,6,8,114 / 112,Travel to be confirmed
+D125,1,Sliding door,6,8,112 / 115,Travel to be confirmed
+D126,1,Exterior door,4.0,8,115 / E ext.,Provisional swing
 H101,1,Dock shutter,10,10,101 / S ext.,Depressed approach
 H102,1,Folding hangar,40,16,103 / S ext.,40 ft sash. Side zones on A406
 H103,1,Roll-up,10,11,102 / 103,Internal transfer

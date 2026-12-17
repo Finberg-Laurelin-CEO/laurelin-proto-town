@@ -58,6 +58,8 @@ Scheme,Space,Basis,East ft,North ft,East limit ft,North limit ft,Area SF,Area m2
 02 baseline,113,Balance,92,71,98,74.4,20.4,1.895222
 02 baseline,113,Balance,80.19,72,80.75,74.4,1.344,0.124862
 02 baseline,113,Balance,82,73,92,74.4,14.0,1.300643
-Later alternate,X,Gross,58.0,75.0,98.0,110.0,1400.0,130.064256
-Later alternate,X,Interior,58.5,75.0,97.5,109.5,1345.5,125.00104
-Later alternate,X,Continuous allocation,62.0,80.0,94.0,104.0,768.0,71.349535
+02 seed,115,South travel and door approach,58.5,75,97.5,79.5,175.5,16.304484
+02 seed,115,East connection,93.5,79.5,97.5,101.5,88.0,8.175468
+02 seed,115,Front service,58.5,101.5,97.5,104.5,117.0,10.869656
+02 seed,115,Equipment and gaps,58.5,104.5,97.5,109.5,195.0,18.116093
+02 seed,115,Net floor,58.5,79.5,93.5,101.5,770.0,71.535341

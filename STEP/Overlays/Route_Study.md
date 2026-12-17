@@ -1,4 +1,4 @@
-# PT-01 G  /  Optional route study
+# PT-01 H  /  Optional route study
 
 Load `Route_Study.step` at the campus origin in millimetres, with +X east, +Y north and +Z up. Use a top view and hide roofs, upper floors and the separate closed-leaf study. The three route names each contain four independently selectable groups. Isolate groups where projections overlap.
 
@@ -19,4 +19,4 @@ Load `Route_Study.step` at the campus origin in millimetres, with +X east, +Y no
 
 The solids are thin plan graphics. Their small vertical offsets separate the layers for display. Ignore those offsets for height, quantities and clash checks. Colours and opacity depend on the receiving CAD application.
 
-The geometry follows `routes.json` and `checks/route.py`. Turn sample positions include the recorded pivot advance. The separate 2 ft expansion sensitivity is omitted. The study excludes actual steering, human behaviour, door motion, floor performance and handoff. No route approval or equipment rating is implied.
+The Clean route ends in the original suite. No handoff or cart movement into 115 has been established. The geometry follows `routes.json` and `checks/route.py`. Turn sample positions include the recorded pivot advance. The separate 2 ft expansion sensitivity is omitted. The study excludes actual steering, human behaviour, door motion, floor performance and handoff. No route approval or equipment rating is implied.

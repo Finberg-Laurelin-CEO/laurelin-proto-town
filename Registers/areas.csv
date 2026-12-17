@@ -12,6 +12,7 @@ Level,ID,Use,Width ft,Depth ft,Gross planning sf,Category
 1,110,Gowning,22,6.5,143.0,clean
 1,111,Parts lock,20,6.5,130.0,clean
 1,112,Clean A,22,19.5,429.0,clean
+1,115,Clean production,40,35,1400,clean
 1,113,Clean B,20,19.5,390.0,clean
 1,1A,Stair A,12,26,312,support
 1,1B,Stair B,12,26,312,support
