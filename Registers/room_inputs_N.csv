@@ -1,9 +1,9 @@
 ROOM,LEVEL,PROGRAM,INTERIOR D MARKS,EXTERIOR,OPEN TO,REVIEW NOTE,Gross planning SF,Activity / shifts,Concurrent staff,Visitors,Peak overlap,Materials / inventory ref,Equipment / utility ref,Accessibility needs,Review criteria,Design load by architect,Responsible reviewer,Decision record
 101,A / 1,Receiving,—,D103 W,103,H101 separate,374,,,,,,,,,,,
-102,A / 1,CNC shop,D110,—,—,Machine room,528,,,,,,,,,,,
-103,A / 1,Prototype hall,"D109, D111, D112",—,101,H102 separate,1722,,,,,,,,,,,
-104,A / 1,Entry,"D108, D109",D101 S,105,Verify user brief,384,,,,,,,,,,,
-105,A / 1,Bench gallery,—,—,"104, 106",Verify user brief,350,,,,,,,,,,,
+102,A / 1,CNC shop,—,—,103,MC-03 + TL-01,528,,,,,,,,,,,
+103,A / 1,Prototype hall,"D109, D110, D111, D112",—,"101, 102, 105",MC-01 + MC-02,1722,,,,,,,,,,,
+104,A / 1,Entry,"D108, D109",D101 S,—,Verify user brief,384,,,,,,,,,,,
+105,A / 1,Machining,—,—,"103, 106",MC-04 + lift approach,350,,,,,,,,,,,
 106,A / 1,Service spine,"D110, D111, D112, D113, D114, D115, D116, D117, D118, D119, D120, D105",D104 W,105,Shared crossing,800,,,,,,,,,,,
 107,A / 1,Power / plant,D116,D107 N,—,Verify user brief,416,,,,,,,,,,,
 108,A / 1,ANOR III,D117,—,—,Specialist review,520,,,,,,,,,,,

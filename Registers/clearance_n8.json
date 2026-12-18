@@ -1,0 +1,548 @@
+{
+  "revision": "N.8",
+  "sha256": {
+    "machines": "8fe04d5dfd0ac68da4c975f4605bad7af1e08e1344106936b034a7a1793ffe24",
+    "routes": "3bee3c38fe2e47c8f8a69e869fd9ca50a4b96de6e0ad6c6dd6f8bf1735e9eb20",
+    "k": "bb61fc5d9898e8d00fc6f376df3b265a97632f3e5907be9a73d9958782cda449",
+    "preseed": "95b5b0f902fce95358fb814fe054a86569c1192529a3a3f94ae1b93db5614ab0",
+    "seed": "320433df3c8c1df693355f091678d8ff146caeefe35fd5f4b7ad4a6899ef1a54",
+    "scene": "5ff96e252ad42f1b43528793e39a041de6cc33c8049714c2cc17f2456c97883b",
+    "factory": "503ad751e10aea54398798bd8fadca6bc43e3aedea80314ffd0f75654fc727b5",
+    "plus": "0cad39834523301c43260881a9645fc106e2931d2a8f3673503365d28432e8a4"
+  },
+  "basis": [
+    "Feet east, north, up. Gaps marked in are inches. W/S/E/N are outer limits.",
+    "Solids projected as boxes up to the machine or article height. H403 open for the separate dispatch sweep only.",
+    "Paint is symbolic. A and Clean use the issued swept rectangles and turn discs independently.",
+    "T4 is an eight-foot-wide northbound probe before the dispatch turn. 513 is optional.",
+    "No worker, lifting, installation, test, operational or regulatory clearance is established."
+  ],
+  "identical_shop_scenes": [
+    "preseed",
+    "seed",
+    "scene"
+  ],
+  "shop": {
+    "machines": {
+      "MC-01": {
+        "reserve_wsen_ft": [
+          49.85,
+          19.5,
+          63.941667,
+          35.766667
+        ],
+        "offsets_wsen_in": [
+          36.0,
+          36.0,
+          42.0,
+          36.0
+        ],
+        "physical": {
+          "gap_ft": 0.85,
+          "nearest": "L1 kit / Jig top"
+        },
+        "other_reservations_in": {
+          "lane": 4.92,
+          "park": 228.24,
+          "lift": 90.7
+        }
+      },
+      "MC-02": {
+        "reserve_wsen_ft": [
+          20,
+          17.75,
+          32.95,
+          31.516667
+        ],
+        "offsets_wsen_in": [
+          36.0,
+          42.0,
+          36.0,
+          36.0
+        ],
+        "physical": {
+          "gap_ft": 0.56,
+          "nearest": "L1 partition / Room wall"
+        },
+        "other_reservations_in": {
+          "lane": 3.6,
+          "park": 13.0,
+          "lift": 462.6
+        }
+      },
+      "MC-03": {
+        "reserve_wsen_ft": [
+          4.5,
+          17.633333,
+          19.5,
+          40.383333
+        ],
+        "offsets_wsen_in": [
+          36.0,
+          80.0,
+          42.0,
+          36.0
+        ],
+        "physical": {
+          "gap_ft": 0.426667,
+          "nearest": "L1 partition / Room wall"
+        },
+        "other_reservations_in": {
+          "lane": 165.0,
+          "park": 89.64,
+          "lift": 624.0
+        }
+      },
+      "MC-04": {
+        "reserve_wsen_ft": [
+          64.45,
+          24.5,
+          77.4,
+          38.266667
+        ],
+        "offsets_wsen_in": [
+          36.0,
+          36.0,
+          36.0,
+          42.0
+        ],
+        "physical": {
+          "gap_ft": 0.41,
+          "nearest": "L1 partition / Room wall"
+        },
+        "other_reservations_in": {
+          "lane": 180.12,
+          "park": 403.44,
+          "lift": 12.0
+        }
+      }
+    },
+    "pairs": {
+      "MC-01/MC-02": {
+        "service_in": 202.8,
+        "body_in": 274.8
+      },
+      "MC-01/MC-03": {
+        "service_in": 364.2,
+        "body_in": 442.2
+      },
+      "MC-01/MC-04": {
+        "service_in": 6.1,
+        "body_in": 84.1
+      },
+      "MC-02/MC-03": {
+        "service_in": 6.0,
+        "body_in": 84.0
+      },
+      "MC-02/MC-04": {
+        "service_in": 378.0,
+        "body_in": 450.0
+      },
+      "MC-03/MC-04": {
+        "service_in": 539.4,
+        "body_in": 617.4
+      }
+    },
+    "cart_routes": {
+      "A": {
+        "loaded": {
+          "gap_in": 31.8,
+          "machine": "MC-02",
+          "sweep": "leg 3"
+        },
+        "buffered": {
+          "gap_in": 7.8,
+          "machine": "MC-02",
+          "sweep": "leg 3"
+        },
+        "trailing": {
+          "gap_in": 19.2399,
+          "machine": "MC-03",
+          "sweep": "turn 1"
+        }
+      },
+      "Clean": {
+        "loaded": {
+          "gap_in": 71.68,
+          "machine": "MC-04",
+          "sweep": "leg 1"
+        },
+        "buffered": {
+          "gap_in": 47.68,
+          "machine": "MC-04",
+          "sweep": "leg 1"
+        },
+        "trailing": {
+          "gap_in": 68.68,
+          "machine": "MC-04",
+          "sweep": "leg 1"
+        }
+      }
+    }
+  },
+  "factory": {
+    "slab_wsen_ft": [
+      -272,
+      -35,
+      -72,
+      325
+    ],
+    "site_guards": [
+      {
+        "name": "Industrial drive",
+        "wsen_ft": [
+          -60,
+          194,
+          -30,
+          325
+        ]
+      },
+      {
+        "name": "Industrial drive",
+        "wsen_ft": [
+          -60,
+          -134,
+          -30,
+          146
+        ]
+      },
+      {
+        "name": "Arrival apron",
+        "wsen_ft": [
+          -272,
+          -134,
+          -112,
+          -35
+        ]
+      },
+      {
+        "name": "East dispatch apron",
+        "wsen_ft": [
+          -30,
+          265,
+          50,
+          325
+        ]
+      },
+      {
+        "name": "Service link",
+        "wsen_ft": [
+          -72,
+          271,
+          -60,
+          323
+        ]
+      },
+      {
+        "name": "Factory slab",
+        "wsen_ft": [
+          -272,
+          -35,
+          -72,
+          325
+        ]
+      }
+    ],
+    "positions": {
+      "T0": {
+        "mark_wsen_ft": [
+          -159.0,
+          -29.0,
+          -127.0,
+          31.0
+        ],
+        "massing": "installed proxy",
+        "body_to_other_solids": {
+          "gap_ft": 7.55,
+          "nearest": "Factory Fitout / T0 check worktop"
+        },
+        "ends": {
+          "south": {
+            "to_outer_ft": 7.5,
+            "to_inner_ft": 7.19,
+            "strip_wsen_ft": [
+              -159.0,
+              -29.0,
+              -127.0,
+              -21.5
+            ],
+            "adjacent": {
+              "gap_ft": 5.3,
+              "nearest": "Factory Walls / Dado"
+            }
+          },
+          "north": {
+            "to_outer_ft": 7.5,
+            "to_inner_ft": 7.19,
+            "strip_wsen_ft": [
+              -159.0,
+              23.5,
+              -127.0,
+              31.0
+            ],
+            "adjacent": {
+              "gap_ft": 6.800735,
+              "nearest": "Factory Fitout / T0 prototype top"
+            }
+          }
+        }
+      },
+      "T1": {
+        "mark_wsen_ft": [
+          -159.0,
+          43.0,
+          -127.0,
+          103.0
+        ],
+        "massing": "installed proxy",
+        "body_to_other_solids": {
+          "gap_ft": 7.55,
+          "nearest": "Factory Fitout / T1 review worktop"
+        },
+        "ends": {
+          "south": {
+            "to_outer_ft": 7.5,
+            "to_inner_ft": 7.19,
+            "strip_wsen_ft": [
+              -159.0,
+              43.0,
+              -127.0,
+              50.5
+            ],
+            "adjacent": {
+              "gap_ft": 3.0,
+              "nearest": "Factory Fitout / Bench top"
+            }
+          },
+          "north": {
+            "to_outer_ft": 7.5,
+            "to_inner_ft": 7.19,
+            "strip_wsen_ft": [
+              -159.0,
+              95.5,
+              -127.0,
+              103.0
+            ],
+            "adjacent": {
+              "gap_ft": 3.0,
+              "nearest": "Factory Fitout / Mobile tool base"
+            }
+          }
+        }
+      },
+      "T2": {
+        "mark_wsen_ft": [
+          -159.0,
+          115.0,
+          -127.0,
+          175.0
+        ],
+        "massing": "installed proxy",
+        "body_to_other_solids": {
+          "gap_ft": 7.55,
+          "nearest": "Factory Fitout / T2 review worktop"
+        },
+        "ends": {
+          "south": {
+            "to_outer_ft": 7.5,
+            "to_inner_ft": 7.19,
+            "strip_wsen_ft": [
+              -159.0,
+              115.0,
+              -127.0,
+              122.5
+            ],
+            "adjacent": {
+              "gap_ft": 3.0,
+              "nearest": "Factory Fitout / Bench top"
+            }
+          },
+          "north": {
+            "to_outer_ft": 7.5,
+            "to_inner_ft": 7.19,
+            "strip_wsen_ft": [
+              -159.0,
+              167.5,
+              -127.0,
+              175.0
+            ],
+            "adjacent": {
+              "gap_ft": 3.0,
+              "nearest": "Factory Fitout / Mobile tool base"
+            }
+          }
+        }
+      },
+      "T3": {
+        "mark_wsen_ft": [
+          -159.0,
+          187.0,
+          -127.0,
+          247.0
+        ],
+        "massing": "installed proxy",
+        "body_to_other_solids": {
+          "gap_ft": 7.55,
+          "nearest": "Factory Fitout / T3 check worktop"
+        },
+        "ends": {
+          "south": {
+            "to_outer_ft": 7.5,
+            "to_inner_ft": 7.19,
+            "strip_wsen_ft": [
+              -159.0,
+              187.0,
+              -127.0,
+              194.5
+            ],
+            "adjacent": {
+              "gap_ft": 3.0,
+              "nearest": "Factory Fitout / Bench top"
+            }
+          },
+          "north": {
+            "to_outer_ft": 7.5,
+            "to_inner_ft": 7.19,
+            "strip_wsen_ft": [
+              -159.0,
+              239.5,
+              -127.0,
+              247.0
+            ],
+            "adjacent": {
+              "gap_ft": 3.0,
+              "nearest": "Factory Fitout / Mobile tool base"
+            }
+          }
+        }
+      },
+      "T4": {
+        "mark_wsen_ft": [
+          -159.0,
+          259.0,
+          -127.0,
+          319.0
+        ],
+        "massing": "probe only",
+        "body_to_other_solids": {
+          "gap_ft": 12.8,
+          "nearest": "Factory Walls / Dado"
+        },
+        "ends": {
+          "south": {
+            "to_outer_ft": 7.5,
+            "to_inner_ft": 7.19,
+            "strip_wsen_ft": [
+              -159.0,
+              259.0,
+              -127.0,
+              266.5
+            ],
+            "adjacent": {
+              "gap_ft": 14.7,
+              "nearest": "Factory Rooms / Partition"
+            }
+          },
+          "north": {
+            "to_outer_ft": 7.5,
+            "to_inner_ft": 7.19,
+            "strip_wsen_ft": [
+              -159.0,
+              311.5,
+              -127.0,
+              319.0
+            ],
+            "adjacent": {
+              "gap_ft": 5.3,
+              "nearest": "Factory Walls / Dado"
+            }
+          }
+        }
+      }
+    },
+    "cross_strips_12ft": {
+      "T1": {
+        "gap_ft": 6.708204,
+        "nearest": "Factory Fitout / Bench top"
+      },
+      "T2": {
+        "gap_ft": 6.708204,
+        "nearest": "Factory Fitout / Bench top"
+      },
+      "T3": {
+        "gap_ft": 6.708204,
+        "nearest": "Factory Fitout / Bench top"
+      },
+      "T4": {
+        "gap_ft": 6.708204,
+        "nearest": "Factory Fitout / Mobile tool base"
+      }
+    },
+    "dispatch_open_H403": {
+      "turn_enu_ft": [
+        -143,
+        295,
+        0.1
+      ],
+      "turn_disc_gap_ft": 6.44721,
+      "turn_nearest": "Factory Walls / Dado",
+      "north_leg": {
+        "gap_ft": 6.8,
+        "nearest": "Factory Walls / Dado"
+      },
+      "east_leg": {
+        "gap_ft": 16.0,
+        "nearest": "Factory Rooms / Partition"
+      },
+      "apron_gaps_wsen_ft": [
+        17.5,
+        26,
+        17.5,
+        26
+      ]
+    }
+  },
+  "wing": {
+    "mark_wsen_ft": [
+      233,
+      196,
+      293,
+      212.0
+    ],
+    "massing": "installed proxy",
+    "body_to_other_solids": {
+      "gap_ft": 8.0,
+      "nearest": "Plus Equipment / 513 layout edge"
+    },
+    "ends": {
+      "west": {
+        "to_outer_ft": 7.5,
+        "to_inner_ft": 7.3,
+        "strip_wsen_ft": [
+          233,
+          196,
+          240.5,
+          212.0
+        ],
+        "adjacent": {
+          "gap_ft": 1.7,
+          "nearest": "Plus Rooms / D61 head"
+        }
+      },
+      "east": {
+        "to_outer_ft": 7.5,
+        "to_inner_ft": 7.3,
+        "strip_wsen_ft": [
+          285.5,
+          196,
+          293,
+          212.0
+        ],
+        "adjacent": {
+          "gap_ft": 1.52,
+          "nearest": "Plus Doors / G54 panel"
+        }
+      }
+    }
+  }
+}

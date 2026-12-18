@@ -1,0 +1,1717 @@
+{
+  "revision": "N.8",
+  "routes_sha256": "3bee3c38fe2e47c8f8a69e869fd9ca50a4b96de6e0ad6c6dd6f8bf1735e9eb20",
+  "units": "Campus feet east, north and up. Boxes use min XYZ then max XYZ.",
+  "scope": [
+    "Independent A and Clean paths share E37 N45.24. Simultaneous travel is excluded.",
+    "Approach widths vary. The parked chassis narrows the gap in front of MC-02.",
+    "Horizontal 2 ft cart expansion and 2.5 by 2 by 6.5 ft rear person-space checks are separate sensitivities.",
+    "Full rear turn discs are conservative. The oriented turn lower bound uses 0.5 degree samples with interpolation error.",
+    "Service volumes checked against solids to each machine top. Six pairwise gaps must each be at least 6 in in this layout.",
+    "Every service reserve is checked separately from solids against loaded, expanded and trailing proxy sweeps.",
+    "No motion to or from the parked dolly, door swing, steering, handling, life safety or manufacturer approval is modeled."
+  ],
+  "models": {
+    "preseed": {
+      "sha256": "95b5b0f902fce95358fb814fe054a86569c1192529a3a3f94ae1b93db5614ab0",
+      "solids": 6850,
+      "above_finish": 6180,
+      "shop": {
+        "machines": {
+          "MC-01": {
+            "model": "Haas VF-4",
+            "parts": 37,
+            "front": "W",
+            "body_ft": [
+              52.85,
+              22.5,
+              0.04,
+              60.441666667,
+              32.766666667,
+              10.19
+            ],
+            "service_xy_ft": [
+              49.85,
+              19.5,
+              63.941667,
+              35.766667
+            ],
+            "service_to_solids": {
+              "clear": true,
+              "gap_ft": 0.85,
+              "nearest": "Jig top",
+              "sweep": "MC-01",
+              "overhead_ft": 8.31,
+              "contacts": 0,
+              "marking_crossings": 0
+            }
+          },
+          "MC-02": {
+            "model": "Haas Mini Mill",
+            "parts": 38,
+            "front": "N",
+            "body_ft": [
+              23.0,
+              21.25,
+              0.04,
+              29.95,
+              28.516666667,
+              8.456666667
+            ],
+            "service_xy_ft": [
+              20,
+              17.75,
+              32.95,
+              31.516667
+            ],
+            "service_to_solids": {
+              "clear": true,
+              "gap_ft": 0.56,
+              "nearest": "Room wall",
+              "sweep": "MC-02",
+              "overhead_ft": 10.043333,
+              "contacts": 0,
+              "marking_crossings": 0
+            }
+          },
+          "MC-03": {
+            "model": "Haas ST-25",
+            "parts": 40,
+            "front": "W",
+            "body_ft": [
+              7.5,
+              24.3,
+              0.04,
+              16.0,
+              37.383333333,
+              6.623333333
+            ],
+            "service_xy_ft": [
+              4.5,
+              17.633333,
+              19.5,
+              40.383333
+            ],
+            "service_to_solids": {
+              "clear": true,
+              "gap_ft": 0.426667,
+              "nearest": "Room wall",
+              "sweep": "MC-03",
+              "overhead_ft": 11.876667,
+              "contacts": 0,
+              "marking_crossings": 0
+            },
+            "withdrawal_xy_ft": [
+              7.5,
+              17.633333,
+              17.083333,
+              37.383333
+            ]
+          },
+          "MC-04": {
+            "model": "Haas Mini Mill",
+            "parts": 38,
+            "front": "S",
+            "body_ft": [
+              67.45,
+              27.5,
+              0.04,
+              74.4,
+              34.766666667,
+              8.456666667
+            ],
+            "service_xy_ft": [
+              64.45,
+              24.5,
+              77.4,
+              38.266667
+            ],
+            "service_to_solids": {
+              "clear": true,
+              "gap_ft": 0.41,
+              "nearest": "Room wall",
+              "sweep": "MC-04",
+              "overhead_ft": 10.043333,
+              "contacts": 0,
+              "marking_crossings": 0
+            }
+          }
+        },
+        "proposed_parts": 207,
+        "positive_volume_overlaps": 0,
+        "shared_service_areas": [],
+        "service_gaps_inches": {
+          "MC-02 / MC-01": 202.8,
+          "MC-03 / MC-01": 364.2,
+          "MC-03 / MC-02": 6.0,
+          "MC-04 / MC-01": 6.1,
+          "MC-04 / MC-02": 378.0,
+          "MC-04 / MC-03": 539.4
+        },
+        "south_wall_to_withdrawal_ft": 0.443333,
+        "MC01_to_MC04_body_gap_ft": 7.008333,
+        "MC03_to_MC02_body_gap_ft": 7.0,
+        "doors": {
+          "D110": {
+            "opening_ft": 4,
+            "between_jambs_ft": 3.88,
+            "finish_to_frame_ft": 7.74
+          },
+          "D109": {
+            "opening_ft": 4,
+            "between_jambs_ft": 3.88,
+            "finish_to_frame_ft": 7.74
+          }
+        },
+        "clear_volumes_ft": {
+          "MC03_to_west_benches": [
+            4,
+            24.3,
+            0.04,
+            7.5,
+            37.383333333,
+            7.78
+          ],
+          "MC03_to_MC02": [
+            16.0,
+            24.3,
+            0.04,
+            23.0,
+            28.516666667,
+            7.78
+          ],
+          "MC01_to_MC04": [
+            60.441666667,
+            27.5,
+            0.04,
+            67.45,
+            32.766666667,
+            7.78
+          ],
+          "MC02_to_parked_chassis": [
+            27.5,
+            28.516666667,
+            0.04,
+            30.3,
+            33,
+            7.78
+          ],
+          "approach_to_D110": [
+            22.06,
+            28.516666667,
+            0.04,
+            25.94,
+            41.22,
+            7.78
+          ],
+          "D109_throat": [
+            63.78,
+            9.06,
+            0.04,
+            64.22,
+            12.94,
+            7.78
+          ],
+          "former_E22_partition": [
+            22,
+            17.19,
+            0.04,
+            22.19,
+            40.78,
+            18.5
+          ],
+          "former_E64_centerline": [
+            64.0,
+            16.19,
+            0.04,
+            64.19,
+            40.81,
+            18.5
+          ],
+          "lift_approach": [
+            71.5,
+            18.5,
+            0.04,
+            77.81,
+            23.5,
+            7.78
+          ]
+        },
+        "lift_to_MC04_service_ft": 1.0,
+        "cart_park": {
+          "center_ft": [
+            28.9,
+            35.25
+          ],
+          "parts": 29,
+          "bounds_ft": [
+            27.5,
+            33.0,
+            0.04,
+            30.3,
+            37.5,
+            3.3535
+          ],
+          "stripe_inner_xy_ft": [
+            27.06,
+            32.69,
+            30.74,
+            37.86
+          ],
+          "margins_wsen_ft": [
+            0.44,
+            0.31,
+            0.44,
+            0.36
+          ],
+          "fixed": {
+            "clear": true,
+            "gap_ft": 3.31,
+            "nearest": "Room wall",
+            "sweep": "103 cart park",
+            "overhead_ft": 15.1465,
+            "contacts": 0,
+            "marking_crossings": 0
+          }
+        }
+      },
+      "routes": {
+        "A": {
+          "points_ft": [
+            [
+              14.1,
+              7.6
+            ],
+            [
+              14.1,
+              11.6
+            ],
+            [
+              37,
+              11.6
+            ],
+            [
+              37,
+              45.24
+            ],
+            [
+              37,
+              54.35
+            ],
+            [
+              40,
+              54.35
+            ]
+          ],
+          "turn_advance_ft": {
+            "4": 1.65
+          },
+          "loaded_bounds_ft": [
+            -1.4,
+            -2.25,
+            0.04,
+            1.4,
+            2.25,
+            3.804645669
+          ],
+          "loaded_solids": 48,
+          "load_only_solids": 19,
+          "sweeps": 8,
+          "loaded": {
+            "clear": true,
+            "gap_ft": 2.45,
+            "nearest": "Hold card",
+            "sweep": "leg 1",
+            "overhead_ft": 3.975354,
+            "contacts": 0,
+            "marking_crossings": 2
+          },
+          "expanded_2ft": {
+            "clear": true,
+            "gap_ft": 0.45,
+            "nearest": "Hold card",
+            "sweep": "leg 1",
+            "overhead_ft": 3.975354,
+            "contacts": 0,
+            "marking_crossings": 5
+          },
+          "rear_disc": {
+            "clear": true,
+            "gap_ft": 0.779989,
+            "nearest": "Room wall",
+            "sweep": "turn 1",
+            "overhead_ft": 1.24,
+            "contacts": 0,
+            "marking_crossings": 3
+          },
+          "rear_oriented_lower_bound_ft": 2.260013,
+          "oriented_contacts": 0,
+          "floor_gaps": {
+            "loaded": [],
+            "expanded": [],
+            "operator_disc": []
+          },
+          "service_clearance": {
+            "loaded": {
+              "clear": true,
+              "gap_ft": 2.65,
+              "tag": "MC-02",
+              "sweep": "leg 3"
+            },
+            "expanded_2ft": {
+              "clear": true,
+              "gap_ft": 0.65,
+              "tag": "MC-02",
+              "sweep": "leg 3"
+            },
+            "operator_disc": {
+              "clear": true,
+              "gap_ft": 1.603322,
+              "tag": "MC-03",
+              "sweep": "turn 1"
+            }
+          },
+          "legs_and_turns": [
+            {
+              "sweep": "leg 1",
+              "gap_ft": 2.45,
+              "object": "Hold card",
+              "item": 4778,
+              "overhead_ft": 14.695354
+            },
+            {
+              "sweep": "turn 1",
+              "gap_ft": 2.56,
+              "object": "Room wall",
+              "item": 2588,
+              "overhead_ft": 14.695354
+            },
+            {
+              "sweep": "leg 2",
+              "gap_ft": 3.2,
+              "object": "Rack",
+              "item": 3467,
+              "overhead_ft": 14.695354
+            },
+            {
+              "sweep": "turn 2",
+              "gap_ft": 8.55,
+              "object": "hangar base",
+              "item": 2154,
+              "overhead_ft": 14.695354
+            },
+            {
+              "sweep": "leg 3",
+              "gap_ft": 3.54,
+              "object": "Jamb",
+              "item": 2597,
+              "overhead_ft": 3.975354
+            },
+            {
+              "sweep": "leg 4",
+              "gap_ft": 3.268791,
+              "object": "Low plinth",
+              "item": 3527,
+              "overhead_ft": 3.975354
+            },
+            {
+              "sweep": "turn 4",
+              "gap_ft": 2.723342,
+              "object": "Low plinth",
+              "item": 3527,
+              "overhead_ft": 5.485354
+            },
+            {
+              "sweep": "leg 5",
+              "gap_ft": 2.6,
+              "object": "Transfer edge",
+              "item": 3848,
+              "overhead_ft": 5.485354
+            }
+          ]
+        },
+        "Clean": {
+          "points_ft": [
+            [
+              37,
+              45.24
+            ],
+            [
+              88.5,
+              45.24
+            ],
+            [
+              88.5,
+              52.25
+            ],
+            [
+              88.5,
+              58
+            ],
+            [
+              88.5,
+              63.85
+            ],
+            [
+              69,
+              63.85
+            ]
+          ],
+          "turn_advance_ft": {
+            "1": 3.2
+          },
+          "loaded_bounds_ft": [
+            -1.0,
+            -1.5,
+            0.04,
+            1.0,
+            1.5,
+            3.3535
+          ],
+          "loaded_solids": 55,
+          "load_only_solids": 26,
+          "sweeps": 7,
+          "loaded": {
+            "clear": true,
+            "gap_ft": 2.247224,
+            "nearest": "Room wall",
+            "sweep": "turn 1",
+            "overhead_ft": 4.4265,
+            "contacts": 0,
+            "marking_crossings": 0
+          },
+          "expanded_2ft": {
+            "clear": true,
+            "gap_ft": 0.247224,
+            "nearest": "Room wall",
+            "sweep": "turn 1",
+            "overhead_ft": 4.4265,
+            "contacts": 0,
+            "marking_crossings": 0
+          },
+          "rear_disc": {
+            "clear": true,
+            "gap_ft": 0.333483,
+            "nearest": "Room wall",
+            "sweep": "turn 1",
+            "overhead_ft": 1.24,
+            "contacts": 0,
+            "marking_crossings": 0
+          },
+          "rear_oriented_lower_bound_ft": 2.264821,
+          "oriented_contacts": 0,
+          "floor_gaps": {
+            "loaded": [],
+            "expanded": [],
+            "operator_disc": []
+          },
+          "service_clearance": {
+            "loaded": {
+              "clear": true,
+              "gap_ft": 5.973333,
+              "tag": "MC-04",
+              "sweep": "leg 1"
+            },
+            "expanded_2ft": {
+              "clear": true,
+              "gap_ft": 3.973333,
+              "tag": "MC-04",
+              "sweep": "leg 1"
+            },
+            "operator_disc": {
+              "clear": true,
+              "gap_ft": 5.723333,
+              "tag": "MC-04",
+              "sweep": "leg 1"
+            }
+          },
+          "legs_and_turns": [
+            {
+              "sweep": "leg 1",
+              "gap_ft": 2.545,
+              "object": "Jamb",
+              "item": 2620,
+              "overhead_ft": 15.1465
+            },
+            {
+              "sweep": "turn 1",
+              "gap_ft": 2.247224,
+              "object": "Room wall",
+              "item": 2562,
+              "overhead_ft": 4.4265
+            },
+            {
+              "sweep": "leg 2",
+              "gap_ft": 3.44,
+              "object": "Jamb",
+              "item": 2634,
+              "overhead_ft": 4.4265
+            },
+            {
+              "sweep": "leg 3",
+              "gap_ft": 3.44,
+              "object": "Jamb",
+              "item": 2647,
+              "overhead_ft": 4.4265
+            },
+            {
+              "sweep": "leg 4",
+              "gap_ft": 3.528431,
+              "object": "Jamb",
+              "item": 2647,
+              "overhead_ft": 15.1465
+            },
+            {
+              "sweep": "turn 4",
+              "gap_ft": 4.347224,
+              "object": "Clean bench top",
+              "item": 3540,
+              "overhead_ft": 15.1465
+            },
+            {
+              "sweep": "leg 5",
+              "gap_ft": 2.79,
+              "object": "Jamb",
+              "item": 2579,
+              "overhead_ft": 4.4265
+            }
+          ]
+        }
+      }
+    },
+    "seed": {
+      "sha256": "320433df3c8c1df693355f091678d8ff146caeefe35fd5f4b7ad4a6899ef1a54",
+      "solids": 6947,
+      "above_finish": 6278,
+      "shop": {
+        "machines": {
+          "MC-01": {
+            "model": "Haas VF-4",
+            "parts": 37,
+            "front": "W",
+            "body_ft": [
+              52.85,
+              22.5,
+              0.04,
+              60.441666667,
+              32.766666667,
+              10.19
+            ],
+            "service_xy_ft": [
+              49.85,
+              19.5,
+              63.941667,
+              35.766667
+            ],
+            "service_to_solids": {
+              "clear": true,
+              "gap_ft": 0.85,
+              "nearest": "Jig top",
+              "sweep": "MC-01",
+              "overhead_ft": 8.31,
+              "contacts": 0,
+              "marking_crossings": 0
+            }
+          },
+          "MC-02": {
+            "model": "Haas Mini Mill",
+            "parts": 38,
+            "front": "N",
+            "body_ft": [
+              23.0,
+              21.25,
+              0.04,
+              29.95,
+              28.516666667,
+              8.456666667
+            ],
+            "service_xy_ft": [
+              20,
+              17.75,
+              32.95,
+              31.516667
+            ],
+            "service_to_solids": {
+              "clear": true,
+              "gap_ft": 0.56,
+              "nearest": "Room wall",
+              "sweep": "MC-02",
+              "overhead_ft": 10.043333,
+              "contacts": 0,
+              "marking_crossings": 0
+            }
+          },
+          "MC-03": {
+            "model": "Haas ST-25",
+            "parts": 40,
+            "front": "W",
+            "body_ft": [
+              7.5,
+              24.3,
+              0.04,
+              16.0,
+              37.383333333,
+              6.623333333
+            ],
+            "service_xy_ft": [
+              4.5,
+              17.633333,
+              19.5,
+              40.383333
+            ],
+            "service_to_solids": {
+              "clear": true,
+              "gap_ft": 0.426667,
+              "nearest": "Room wall",
+              "sweep": "MC-03",
+              "overhead_ft": 11.876667,
+              "contacts": 0,
+              "marking_crossings": 0
+            },
+            "withdrawal_xy_ft": [
+              7.5,
+              17.633333,
+              17.083333,
+              37.383333
+            ]
+          },
+          "MC-04": {
+            "model": "Haas Mini Mill",
+            "parts": 38,
+            "front": "S",
+            "body_ft": [
+              67.45,
+              27.5,
+              0.04,
+              74.4,
+              34.766666667,
+              8.456666667
+            ],
+            "service_xy_ft": [
+              64.45,
+              24.5,
+              77.4,
+              38.266667
+            ],
+            "service_to_solids": {
+              "clear": true,
+              "gap_ft": 0.41,
+              "nearest": "Room wall",
+              "sweep": "MC-04",
+              "overhead_ft": 10.043333,
+              "contacts": 0,
+              "marking_crossings": 0
+            }
+          }
+        },
+        "proposed_parts": 207,
+        "positive_volume_overlaps": 0,
+        "shared_service_areas": [],
+        "service_gaps_inches": {
+          "MC-02 / MC-01": 202.8,
+          "MC-03 / MC-01": 364.2,
+          "MC-03 / MC-02": 6.0,
+          "MC-04 / MC-01": 6.1,
+          "MC-04 / MC-02": 378.0,
+          "MC-04 / MC-03": 539.4
+        },
+        "south_wall_to_withdrawal_ft": 0.443333,
+        "MC01_to_MC04_body_gap_ft": 7.008333,
+        "MC03_to_MC02_body_gap_ft": 7.0,
+        "doors": {
+          "D110": {
+            "opening_ft": 4,
+            "between_jambs_ft": 3.88,
+            "finish_to_frame_ft": 7.74
+          },
+          "D109": {
+            "opening_ft": 4,
+            "between_jambs_ft": 3.88,
+            "finish_to_frame_ft": 7.74
+          }
+        },
+        "clear_volumes_ft": {
+          "MC03_to_west_benches": [
+            4,
+            24.3,
+            0.04,
+            7.5,
+            37.383333333,
+            7.78
+          ],
+          "MC03_to_MC02": [
+            16.0,
+            24.3,
+            0.04,
+            23.0,
+            28.516666667,
+            7.78
+          ],
+          "MC01_to_MC04": [
+            60.441666667,
+            27.5,
+            0.04,
+            67.45,
+            32.766666667,
+            7.78
+          ],
+          "MC02_to_parked_chassis": [
+            27.5,
+            28.516666667,
+            0.04,
+            30.3,
+            33,
+            7.78
+          ],
+          "approach_to_D110": [
+            22.06,
+            28.516666667,
+            0.04,
+            25.94,
+            41.22,
+            7.78
+          ],
+          "D109_throat": [
+            63.78,
+            9.06,
+            0.04,
+            64.22,
+            12.94,
+            7.78
+          ],
+          "former_E22_partition": [
+            22,
+            17.19,
+            0.04,
+            22.19,
+            40.78,
+            18.5
+          ],
+          "former_E64_centerline": [
+            64.0,
+            16.19,
+            0.04,
+            64.19,
+            40.81,
+            18.5
+          ],
+          "lift_approach": [
+            71.5,
+            18.5,
+            0.04,
+            77.81,
+            23.5,
+            7.78
+          ]
+        },
+        "lift_to_MC04_service_ft": 1.0,
+        "cart_park": {
+          "center_ft": [
+            28.9,
+            35.25
+          ],
+          "parts": 29,
+          "bounds_ft": [
+            27.5,
+            33.0,
+            0.04,
+            30.3,
+            37.5,
+            3.3535
+          ],
+          "stripe_inner_xy_ft": [
+            27.06,
+            32.69,
+            30.74,
+            37.86
+          ],
+          "margins_wsen_ft": [
+            0.44,
+            0.31,
+            0.44,
+            0.36
+          ],
+          "fixed": {
+            "clear": true,
+            "gap_ft": 3.31,
+            "nearest": "Room wall",
+            "sweep": "103 cart park",
+            "overhead_ft": 15.1465,
+            "contacts": 0,
+            "marking_crossings": 0
+          }
+        }
+      },
+      "routes": {
+        "A": {
+          "points_ft": [
+            [
+              14.1,
+              7.6
+            ],
+            [
+              14.1,
+              11.6
+            ],
+            [
+              37,
+              11.6
+            ],
+            [
+              37,
+              45.24
+            ],
+            [
+              37,
+              54.35
+            ],
+            [
+              40,
+              54.35
+            ]
+          ],
+          "turn_advance_ft": {
+            "4": 1.65
+          },
+          "loaded_bounds_ft": [
+            -1.4,
+            -2.25,
+            0.04,
+            1.4,
+            2.25,
+            3.804645669
+          ],
+          "loaded_solids": 48,
+          "load_only_solids": 19,
+          "sweeps": 8,
+          "loaded": {
+            "clear": true,
+            "gap_ft": 2.45,
+            "nearest": "Hold card",
+            "sweep": "leg 1",
+            "overhead_ft": 3.975354,
+            "contacts": 0,
+            "marking_crossings": 2
+          },
+          "expanded_2ft": {
+            "clear": true,
+            "gap_ft": 0.45,
+            "nearest": "Hold card",
+            "sweep": "leg 1",
+            "overhead_ft": 3.975354,
+            "contacts": 0,
+            "marking_crossings": 5
+          },
+          "rear_disc": {
+            "clear": true,
+            "gap_ft": 0.779989,
+            "nearest": "Room wall",
+            "sweep": "turn 1",
+            "overhead_ft": 1.24,
+            "contacts": 0,
+            "marking_crossings": 3
+          },
+          "rear_oriented_lower_bound_ft": 2.260013,
+          "oriented_contacts": 0,
+          "floor_gaps": {
+            "loaded": [],
+            "expanded": [],
+            "operator_disc": []
+          },
+          "service_clearance": {
+            "loaded": {
+              "clear": true,
+              "gap_ft": 2.65,
+              "tag": "MC-02",
+              "sweep": "leg 3"
+            },
+            "expanded_2ft": {
+              "clear": true,
+              "gap_ft": 0.65,
+              "tag": "MC-02",
+              "sweep": "leg 3"
+            },
+            "operator_disc": {
+              "clear": true,
+              "gap_ft": 1.603322,
+              "tag": "MC-03",
+              "sweep": "turn 1"
+            }
+          },
+          "legs_and_turns": [
+            {
+              "sweep": "leg 1",
+              "gap_ft": 2.45,
+              "object": "Hold card",
+              "item": 4780,
+              "overhead_ft": 14.695354
+            },
+            {
+              "sweep": "turn 1",
+              "gap_ft": 2.56,
+              "object": "Room wall",
+              "item": 2588,
+              "overhead_ft": 14.695354
+            },
+            {
+              "sweep": "leg 2",
+              "gap_ft": 3.2,
+              "object": "Rack",
+              "item": 3467,
+              "overhead_ft": 14.695354
+            },
+            {
+              "sweep": "turn 2",
+              "gap_ft": 8.55,
+              "object": "hangar base",
+              "item": 2154,
+              "overhead_ft": 14.695354
+            },
+            {
+              "sweep": "leg 3",
+              "gap_ft": 3.54,
+              "object": "Jamb",
+              "item": 2597,
+              "overhead_ft": 3.975354
+            },
+            {
+              "sweep": "leg 4",
+              "gap_ft": 3.268791,
+              "object": "Low plinth",
+              "item": 3527,
+              "overhead_ft": 3.975354
+            },
+            {
+              "sweep": "turn 4",
+              "gap_ft": 2.723342,
+              "object": "Low plinth",
+              "item": 3527,
+              "overhead_ft": 5.485354
+            },
+            {
+              "sweep": "leg 5",
+              "gap_ft": 2.6,
+              "object": "Transfer edge",
+              "item": 3850,
+              "overhead_ft": 5.485354
+            }
+          ]
+        },
+        "Clean": {
+          "points_ft": [
+            [
+              37,
+              45.24
+            ],
+            [
+              88.5,
+              45.24
+            ],
+            [
+              88.5,
+              52.25
+            ],
+            [
+              88.5,
+              58
+            ],
+            [
+              88.5,
+              63.85
+            ],
+            [
+              69,
+              63.85
+            ]
+          ],
+          "turn_advance_ft": {
+            "1": 3.2
+          },
+          "loaded_bounds_ft": [
+            -1.0,
+            -1.5,
+            0.04,
+            1.0,
+            1.5,
+            3.3535
+          ],
+          "loaded_solids": 55,
+          "load_only_solids": 26,
+          "sweeps": 7,
+          "loaded": {
+            "clear": true,
+            "gap_ft": 2.247224,
+            "nearest": "Room wall",
+            "sweep": "turn 1",
+            "overhead_ft": 4.4265,
+            "contacts": 0,
+            "marking_crossings": 0
+          },
+          "expanded_2ft": {
+            "clear": true,
+            "gap_ft": 0.247224,
+            "nearest": "Room wall",
+            "sweep": "turn 1",
+            "overhead_ft": 4.4265,
+            "contacts": 0,
+            "marking_crossings": 0
+          },
+          "rear_disc": {
+            "clear": true,
+            "gap_ft": 0.333483,
+            "nearest": "Room wall",
+            "sweep": "turn 1",
+            "overhead_ft": 1.24,
+            "contacts": 0,
+            "marking_crossings": 0
+          },
+          "rear_oriented_lower_bound_ft": 2.264821,
+          "oriented_contacts": 0,
+          "floor_gaps": {
+            "loaded": [],
+            "expanded": [],
+            "operator_disc": []
+          },
+          "service_clearance": {
+            "loaded": {
+              "clear": true,
+              "gap_ft": 5.973333,
+              "tag": "MC-04",
+              "sweep": "leg 1"
+            },
+            "expanded_2ft": {
+              "clear": true,
+              "gap_ft": 3.973333,
+              "tag": "MC-04",
+              "sweep": "leg 1"
+            },
+            "operator_disc": {
+              "clear": true,
+              "gap_ft": 5.723333,
+              "tag": "MC-04",
+              "sweep": "leg 1"
+            }
+          },
+          "legs_and_turns": [
+            {
+              "sweep": "leg 1",
+              "gap_ft": 2.545,
+              "object": "Jamb",
+              "item": 2620,
+              "overhead_ft": 15.1465
+            },
+            {
+              "sweep": "turn 1",
+              "gap_ft": 2.247224,
+              "object": "Room wall",
+              "item": 2562,
+              "overhead_ft": 4.4265
+            },
+            {
+              "sweep": "leg 2",
+              "gap_ft": 3.44,
+              "object": "Jamb",
+              "item": 2634,
+              "overhead_ft": 4.4265
+            },
+            {
+              "sweep": "leg 3",
+              "gap_ft": 3.44,
+              "object": "Jamb",
+              "item": 2647,
+              "overhead_ft": 4.4265
+            },
+            {
+              "sweep": "leg 4",
+              "gap_ft": 3.528431,
+              "object": "Jamb",
+              "item": 2647,
+              "overhead_ft": 15.1465
+            },
+            {
+              "sweep": "turn 4",
+              "gap_ft": 4.347224,
+              "object": "Clean bench top",
+              "item": 3540,
+              "overhead_ft": 15.1465
+            },
+            {
+              "sweep": "leg 5",
+              "gap_ft": 2.79,
+              "object": "Jamb",
+              "item": 2579,
+              "overhead_ft": 4.4265
+            }
+          ]
+        }
+      }
+    },
+    "scene": {
+      "sha256": "5ff96e252ad42f1b43528793e39a041de6cc33c8049714c2cc17f2456c97883b",
+      "solids": 8384,
+      "above_finish": 7509,
+      "shop": {
+        "machines": {
+          "MC-01": {
+            "model": "Haas VF-4",
+            "parts": 37,
+            "front": "W",
+            "body_ft": [
+              52.85,
+              22.5,
+              0.04,
+              60.441666667,
+              32.766666667,
+              10.19
+            ],
+            "service_xy_ft": [
+              49.85,
+              19.5,
+              63.941667,
+              35.766667
+            ],
+            "service_to_solids": {
+              "clear": true,
+              "gap_ft": 0.85,
+              "nearest": "Jig top",
+              "sweep": "MC-01",
+              "overhead_ft": 8.31,
+              "contacts": 0,
+              "marking_crossings": 0
+            }
+          },
+          "MC-02": {
+            "model": "Haas Mini Mill",
+            "parts": 38,
+            "front": "N",
+            "body_ft": [
+              23.0,
+              21.25,
+              0.04,
+              29.95,
+              28.516666667,
+              8.456666667
+            ],
+            "service_xy_ft": [
+              20,
+              17.75,
+              32.95,
+              31.516667
+            ],
+            "service_to_solids": {
+              "clear": true,
+              "gap_ft": 0.56,
+              "nearest": "Room wall",
+              "sweep": "MC-02",
+              "overhead_ft": 10.043333,
+              "contacts": 0,
+              "marking_crossings": 0
+            }
+          },
+          "MC-03": {
+            "model": "Haas ST-25",
+            "parts": 40,
+            "front": "W",
+            "body_ft": [
+              7.5,
+              24.3,
+              0.04,
+              16.0,
+              37.383333333,
+              6.623333333
+            ],
+            "service_xy_ft": [
+              4.5,
+              17.633333,
+              19.5,
+              40.383333
+            ],
+            "service_to_solids": {
+              "clear": true,
+              "gap_ft": 0.426667,
+              "nearest": "Room wall",
+              "sweep": "MC-03",
+              "overhead_ft": 11.876667,
+              "contacts": 0,
+              "marking_crossings": 0
+            },
+            "withdrawal_xy_ft": [
+              7.5,
+              17.633333,
+              17.083333,
+              37.383333
+            ]
+          },
+          "MC-04": {
+            "model": "Haas Mini Mill",
+            "parts": 38,
+            "front": "S",
+            "body_ft": [
+              67.45,
+              27.5,
+              0.04,
+              74.4,
+              34.766666667,
+              8.456666667
+            ],
+            "service_xy_ft": [
+              64.45,
+              24.5,
+              77.4,
+              38.266667
+            ],
+            "service_to_solids": {
+              "clear": true,
+              "gap_ft": 0.41,
+              "nearest": "Room wall",
+              "sweep": "MC-04",
+              "overhead_ft": 10.043333,
+              "contacts": 0,
+              "marking_crossings": 0
+            }
+          }
+        },
+        "proposed_parts": 207,
+        "positive_volume_overlaps": 0,
+        "shared_service_areas": [],
+        "service_gaps_inches": {
+          "MC-02 / MC-01": 202.8,
+          "MC-03 / MC-01": 364.2,
+          "MC-03 / MC-02": 6.0,
+          "MC-04 / MC-01": 6.1,
+          "MC-04 / MC-02": 378.0,
+          "MC-04 / MC-03": 539.4
+        },
+        "south_wall_to_withdrawal_ft": 0.443333,
+        "MC01_to_MC04_body_gap_ft": 7.008333,
+        "MC03_to_MC02_body_gap_ft": 7.0,
+        "doors": {
+          "D110": {
+            "opening_ft": 4,
+            "between_jambs_ft": 3.88,
+            "finish_to_frame_ft": 7.74
+          },
+          "D109": {
+            "opening_ft": 4,
+            "between_jambs_ft": 3.88,
+            "finish_to_frame_ft": 7.74
+          }
+        },
+        "clear_volumes_ft": {
+          "MC03_to_west_benches": [
+            4,
+            24.3,
+            0.04,
+            7.5,
+            37.383333333,
+            7.78
+          ],
+          "MC03_to_MC02": [
+            16.0,
+            24.3,
+            0.04,
+            23.0,
+            28.516666667,
+            7.78
+          ],
+          "MC01_to_MC04": [
+            60.441666667,
+            27.5,
+            0.04,
+            67.45,
+            32.766666667,
+            7.78
+          ],
+          "MC02_to_parked_chassis": [
+            27.5,
+            28.516666667,
+            0.04,
+            30.3,
+            33,
+            7.78
+          ],
+          "approach_to_D110": [
+            22.06,
+            28.516666667,
+            0.04,
+            25.94,
+            41.22,
+            7.78
+          ],
+          "D109_throat": [
+            63.78,
+            9.06,
+            0.04,
+            64.22,
+            12.94,
+            7.78
+          ],
+          "former_E22_partition": [
+            22,
+            17.19,
+            0.04,
+            22.19,
+            40.78,
+            18.5
+          ],
+          "former_E64_centerline": [
+            64.0,
+            16.19,
+            0.04,
+            64.19,
+            40.81,
+            18.5
+          ],
+          "lift_approach": [
+            71.5,
+            18.5,
+            0.04,
+            77.81,
+            23.5,
+            7.78
+          ]
+        },
+        "lift_to_MC04_service_ft": 1.0,
+        "cart_park": {
+          "center_ft": [
+            28.9,
+            35.25
+          ],
+          "parts": 29,
+          "bounds_ft": [
+            27.5,
+            33.0,
+            0.04,
+            30.3,
+            37.5,
+            3.3535
+          ],
+          "stripe_inner_xy_ft": [
+            27.06,
+            32.69,
+            30.74,
+            37.86
+          ],
+          "margins_wsen_ft": [
+            0.44,
+            0.31,
+            0.44,
+            0.36
+          ],
+          "fixed": {
+            "clear": true,
+            "gap_ft": 3.31,
+            "nearest": "Room wall",
+            "sweep": "103 cart park",
+            "overhead_ft": 15.1465,
+            "contacts": 0,
+            "marking_crossings": 0
+          }
+        }
+      },
+      "routes": {
+        "A": {
+          "points_ft": [
+            [
+              14.1,
+              7.6
+            ],
+            [
+              14.1,
+              11.6
+            ],
+            [
+              37,
+              11.6
+            ],
+            [
+              37,
+              45.24
+            ],
+            [
+              37,
+              54.35
+            ],
+            [
+              40,
+              54.35
+            ]
+          ],
+          "turn_advance_ft": {
+            "4": 1.65
+          },
+          "loaded_bounds_ft": [
+            -1.4,
+            -2.25,
+            0.04,
+            1.4,
+            2.25,
+            3.804645669
+          ],
+          "loaded_solids": 48,
+          "load_only_solids": 19,
+          "sweeps": 8,
+          "loaded": {
+            "clear": true,
+            "gap_ft": 2.45,
+            "nearest": "Hold card",
+            "sweep": "leg 1",
+            "overhead_ft": 3.975354,
+            "contacts": 0,
+            "marking_crossings": 2
+          },
+          "expanded_2ft": {
+            "clear": true,
+            "gap_ft": 0.45,
+            "nearest": "Hold card",
+            "sweep": "leg 1",
+            "overhead_ft": 3.975354,
+            "contacts": 0,
+            "marking_crossings": 5
+          },
+          "rear_disc": {
+            "clear": true,
+            "gap_ft": 0.779989,
+            "nearest": "Room wall",
+            "sweep": "turn 1",
+            "overhead_ft": 1.24,
+            "contacts": 0,
+            "marking_crossings": 3
+          },
+          "rear_oriented_lower_bound_ft": 2.260013,
+          "oriented_contacts": 0,
+          "floor_gaps": {
+            "loaded": [],
+            "expanded": [],
+            "operator_disc": []
+          },
+          "service_clearance": {
+            "loaded": {
+              "clear": true,
+              "gap_ft": 2.65,
+              "tag": "MC-02",
+              "sweep": "leg 3"
+            },
+            "expanded_2ft": {
+              "clear": true,
+              "gap_ft": 0.65,
+              "tag": "MC-02",
+              "sweep": "leg 3"
+            },
+            "operator_disc": {
+              "clear": true,
+              "gap_ft": 1.603322,
+              "tag": "MC-03",
+              "sweep": "turn 1"
+            }
+          },
+          "legs_and_turns": [
+            {
+              "sweep": "leg 1",
+              "gap_ft": 2.45,
+              "object": "Hold card",
+              "item": 2745,
+              "overhead_ft": 14.695354
+            },
+            {
+              "sweep": "turn 1",
+              "gap_ft": 2.56,
+              "object": "Room wall",
+              "item": 552,
+              "overhead_ft": 14.695354
+            },
+            {
+              "sweep": "leg 2",
+              "gap_ft": 3.2,
+              "object": "Rack",
+              "item": 1431,
+              "overhead_ft": 14.695354
+            },
+            {
+              "sweep": "turn 2",
+              "gap_ft": 8.55,
+              "object": "hangar base",
+              "item": 118,
+              "overhead_ft": 14.695354
+            },
+            {
+              "sweep": "leg 3",
+              "gap_ft": 3.54,
+              "object": "Jamb",
+              "item": 561,
+              "overhead_ft": 3.975354
+            },
+            {
+              "sweep": "leg 4",
+              "gap_ft": 3.268791,
+              "object": "Low plinth",
+              "item": 1491,
+              "overhead_ft": 3.975354
+            },
+            {
+              "sweep": "turn 4",
+              "gap_ft": 2.723342,
+              "object": "Low plinth",
+              "item": 1491,
+              "overhead_ft": 5.485354
+            },
+            {
+              "sweep": "leg 5",
+              "gap_ft": 2.6,
+              "object": "Transfer edge",
+              "item": 1815,
+              "overhead_ft": 5.485354
+            }
+          ]
+        },
+        "Clean": {
+          "points_ft": [
+            [
+              37,
+              45.24
+            ],
+            [
+              88.5,
+              45.24
+            ],
+            [
+              88.5,
+              52.25
+            ],
+            [
+              88.5,
+              58
+            ],
+            [
+              88.5,
+              63.85
+            ],
+            [
+              69,
+              63.85
+            ]
+          ],
+          "turn_advance_ft": {
+            "1": 3.2
+          },
+          "loaded_bounds_ft": [
+            -1.0,
+            -1.5,
+            0.04,
+            1.0,
+            1.5,
+            3.3535
+          ],
+          "loaded_solids": 55,
+          "load_only_solids": 26,
+          "sweeps": 7,
+          "loaded": {
+            "clear": true,
+            "gap_ft": 2.247224,
+            "nearest": "Room wall",
+            "sweep": "turn 1",
+            "overhead_ft": 4.4265,
+            "contacts": 0,
+            "marking_crossings": 0
+          },
+          "expanded_2ft": {
+            "clear": true,
+            "gap_ft": 0.247224,
+            "nearest": "Room wall",
+            "sweep": "turn 1",
+            "overhead_ft": 4.4265,
+            "contacts": 0,
+            "marking_crossings": 0
+          },
+          "rear_disc": {
+            "clear": true,
+            "gap_ft": 0.333483,
+            "nearest": "Room wall",
+            "sweep": "turn 1",
+            "overhead_ft": 1.24,
+            "contacts": 0,
+            "marking_crossings": 0
+          },
+          "rear_oriented_lower_bound_ft": 2.264821,
+          "oriented_contacts": 0,
+          "floor_gaps": {
+            "loaded": [],
+            "expanded": [],
+            "operator_disc": []
+          },
+          "service_clearance": {
+            "loaded": {
+              "clear": true,
+              "gap_ft": 5.973333,
+              "tag": "MC-04",
+              "sweep": "leg 1"
+            },
+            "expanded_2ft": {
+              "clear": true,
+              "gap_ft": 3.973333,
+              "tag": "MC-04",
+              "sweep": "leg 1"
+            },
+            "operator_disc": {
+              "clear": true,
+              "gap_ft": 5.723333,
+              "tag": "MC-04",
+              "sweep": "leg 1"
+            }
+          },
+          "legs_and_turns": [
+            {
+              "sweep": "leg 1",
+              "gap_ft": 2.545,
+              "object": "Jamb",
+              "item": 584,
+              "overhead_ft": 15.1465
+            },
+            {
+              "sweep": "turn 1",
+              "gap_ft": 2.247224,
+              "object": "Room wall",
+              "item": 526,
+              "overhead_ft": 4.4265
+            },
+            {
+              "sweep": "leg 2",
+              "gap_ft": 3.44,
+              "object": "Jamb",
+              "item": 598,
+              "overhead_ft": 4.4265
+            },
+            {
+              "sweep": "leg 3",
+              "gap_ft": 3.44,
+              "object": "Jamb",
+              "item": 611,
+              "overhead_ft": 4.4265
+            },
+            {
+              "sweep": "leg 4",
+              "gap_ft": 3.528431,
+              "object": "Jamb",
+              "item": 611,
+              "overhead_ft": 15.1465
+            },
+            {
+              "sweep": "turn 4",
+              "gap_ft": 4.347224,
+              "object": "Clean bench top",
+              "item": 1504,
+              "overhead_ft": 15.1465
+            },
+            {
+              "sweep": "leg 5",
+              "gap_ft": 2.79,
+              "object": "Jamb",
+              "item": 543,
+              "overhead_ft": 4.4265
+            }
+          ]
+        }
+      }
+    }
+  }
+}

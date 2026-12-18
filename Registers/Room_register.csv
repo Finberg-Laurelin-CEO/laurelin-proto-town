@@ -1,9 +1,9 @@
 ﻿Building,Room,Use,West E ft,South N ft,East E ft,North N ft,Planning ft²,Basis
 A L1,101,Receiving,0,0,22,17,374,Nominal planning zone
-A L1,102,CNC shop,0,17,22,41,528,Nominal planning zone
-A L1,103,Prototype hall,22,0,64,41,1722,Nominal planning zone
+A L1,102,CNC shop,0,17,22,41,528,Open shop 102 + 103 + 105 / A114
+A L1,103,Prototype hall,22,0,64,41,1722,Open shop 102 + 103 + 105 / A114
 A L1,104,Entry,64,0,88,16,384,Nominal planning zone
-A L1,105,Bench gallery,64,16,78,41,350,Nominal planning zone
+A L1,105,Machining,64,16,78,41,350,Open shop 102 + 103 + 105 / A114
 A L1,106,Service spine,0,41,100,49,800,Nominal planning zone
 A L1,107,Power / plant,12,49,28,75,416,Nominal planning zone
 A L1,108,ANOR III,28,49,48,75,520,Nominal planning zone
@@ -37,22 +37,22 @@ A L2,210,Occupancy hold,28,49,60,75,832,Nominal planning zone
 A L2,211,Dry electronics,60,49,80,75,520,Nominal planning zone
 A L2,212,Dry break room,80,49,100,75,520,Nominal planning zone
 A L1,116,Project gallery,100,41,130,110,2140,With 70 sq ft recess at conversion
-D,401,Production lines,-232,25,-112,205,21600,Nominal planning zone
-D,402,Prototype bays,-232,-35,-112,25,7200,Nominal planning zone
-D,403,Dispatch,-232,205,-112,265,7200,Nominal planning zone
-D,404,Receiving,-272,-35,-232,25,2400,Nominal planning zone
-D,405,Stores,-272,25,-232,85,2400,Nominal planning zone
-D,406,Kitting,-272,85,-232,145,2400,Nominal planning zone
-D,407,Bench prep,-272,145,-232,205,2400,Nominal planning zone
-D,408,Tool crib,-272,205,-232,265,2400,Nominal planning zone
-D,409,Entry + planning,-112,-35,-72,5,1600,Nominal planning zone
-D,410,Team room,-112,5,-72,45,1600,Nominal planning zone
-D,411,Change,-112,45,-72,65,800,Nominal planning zone
-D,412,Wash 1,-112,65,-92,85,400,Nominal planning zone
-D,413,Wash 2,-92,65,-72,85,400,Nominal planning zone
-D,414,Building services,-112,85,-72,145,2400,Nominal planning zone
-D,415,Inspection,-112,145,-72,205,2400,Nominal planning zone
-D,416,Outbound,-112,205,-72,265,2400,Nominal planning zone
+D,401,Production lines,-232,37,-112,253,25920,Nominal planning zone
+D,402,Prototype bays,-232,-35,-112,37,8640,Nominal planning zone
+D,403,Dispatch,-232,253,-112,325,8640,Nominal planning zone
+D,404,Receiving,-272,-35,-232,37,2880,Nominal planning zone
+D,405,Stores,-272,37,-232,109,2880,Nominal planning zone
+D,406,Kitting,-272,109,-232,181,2880,Nominal planning zone
+D,407,Bench prep,-272,181,-232,253,2880,Nominal planning zone
+D,408,Tool crib,-272,253,-232,325,2880,Nominal planning zone
+D,409,Entry + planning,-112,-35,-72,25,2400,Nominal planning zone
+D,410,Team room,-112,25,-72,85,2400,Nominal planning zone
+D,411,Change,-112,85,-72,105,800,Nominal planning zone
+D,412,Wash 1,-112,105,-92,125,400,Nominal planning zone
+D,413,Wash 2,-92,105,-72,125,400,Nominal planning zone
+D,414,Building services,-112,125,-72,205,3200,Nominal planning zone
+D,415,Inspection,-112,205,-72,265,2400,Nominal planning zone
+D,416,Outbound,-112,265,-72,325,2400,Nominal planning zone
 B+ incl. optional wing,501,Reactor hall incl. enclosure,63,132,207,208,10944,Nominal planning zone
 B+ incl. optional wing,502,Staging,55,110,113,132,1276,Nominal planning zone
 B+ incl. optional wing,503,Preparation,113,110,137,132,528,Nominal planning zone
