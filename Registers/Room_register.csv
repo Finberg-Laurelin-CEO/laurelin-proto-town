@@ -76,19 +76,19 @@ Alternative lease (local),006,WC,36,22,50,32,140,Nominal planning zone
 Alternative lease (local),007,Break,36,32,50,42,140,Nominal planning zone
 Alternative lease (local),008,Tool store,36,42,50,58,224,Nominal planning zone
 Alternative lease (local),009,Clean work,36,58,50,80,308,Nominal planning zone
-C1,R01,Living,437.5,73.5,450.5,87.0,175.5,Stage 01 campus grid before casework
-C1,R02,Entry + dining,450.5,73.5,465.5,87.0,202.5,Stage 01 campus grid before casework
-C1,R03,Kitchen,465.5,73.5,478.5,87.0,175.5,Stage 01 campus grid before casework
-C1,R04,Bedroom 1,437.5,87.5,450.5,100.5,169.0,Stage 01 campus grid before casework
-C1,R05,Bedroom 2,465.5,87.5,478.5,100.5,169.0,Stage 01 campus grid before casework
-C1,R06,Shared bath,451.0,92.0,459.0,100.5,68.0,Stage 01 campus grid before casework
-C1,R07,Laundry + services,459.5,92.0,465.0,100.5,46.75,Stage 01 campus grid before casework
-C1,R08,Private hall,451.0,87.0,465.0,91.5,63.0,Stage 01 campus grid before casework
-C2,W01,Living + dining,451.5,-88,461.75,-76.5,117.875,Stage 01 campus grid before casework
-C2,W02,Kitchenette,461.75,-88,468.5,-76.5,77.625,Stage 01 campus grid before casework
-C2,W03,Queen bedroom,451.5,-99.5,461.75,-88.5,112.75,Stage 01 campus grid before casework
-C2,W04,Shower bath,462.25,-99.5,468.5,-88.5,68.75,Stage 01 campus grid before casework
-C3,E01,Living + study,488.25,-88,498.5,-76.5,117.875,Stage 01 campus grid before casework
-C3,E02,Kitchenette,481.5,-88,488.25,-76.5,77.625,Stage 01 campus grid before casework
-C3,E03,Twin bedroom,488.25,-99.5,498.5,-88.5,112.75,Stage 01 campus grid before casework
-C3,E04,Shower bath,481.5,-99.5,487.75,-88.5,68.75,Stage 01 campus grid before casework
+C1,R01,Living,357.5,73.5,370.5,87.0,175.5,Stage 01 campus grid before casework
+C1,R02,Entry + dining,370.5,73.5,385.5,87.0,202.5,Stage 01 campus grid before casework
+C1,R03,Kitchen,385.5,73.5,398.5,87.0,175.5,Stage 01 campus grid before casework
+C1,R04,Bedroom 1,357.5,87.5,370.5,100.5,169.0,Stage 01 campus grid before casework
+C1,R05,Bedroom 2,385.5,87.5,398.5,100.5,169.0,Stage 01 campus grid before casework
+C1,R06,Shared bath,371.0,92.0,379.0,100.5,68.0,Stage 01 campus grid before casework
+C1,R07,Laundry + services,379.5,92.0,385.0,100.5,46.75,Stage 01 campus grid before casework
+C1,R08,Private hall,371.0,87.0,385.0,91.5,63.0,Stage 01 campus grid before casework
+C2,W01,Living + dining,371.5,-88,381.75,-76.5,117.875,Stage 01 campus grid before casework
+C2,W02,Kitchenette,381.75,-88,388.5,-76.5,77.625,Stage 01 campus grid before casework
+C2,W03,Queen bedroom,371.5,-99.5,381.75,-88.5,112.75,Stage 01 campus grid before casework
+C2,W04,Shower bath,382.25,-99.5,388.5,-88.5,68.75,Stage 01 campus grid before casework
+C3,E01,Living + study,408.25,-88,418.5,-76.5,117.875,Stage 01 campus grid before casework
+C3,E02,Kitchenette,401.5,-88,408.25,-76.5,77.625,Stage 01 campus grid before casework
+C3,E03,Twin bedroom,408.25,-99.5,418.5,-88.5,112.75,Stage 01 campus grid before casework
+C3,E04,Shower bath,401.5,-99.5,407.75,-88.5,68.75,Stage 01 campus grid before casework
