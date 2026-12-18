@@ -1,3 +1,5 @@
+> **Archived N.8 study.** [Open the current pre-seed design](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/).
+
 # PT-01 · Revision N.8 · Design review
 
 ## What remains
@@ -19,7 +21,7 @@ All **19 design inputs** remain open and **16 acceptance records** await evidenc
 
 G002 preserves the earlier detached building in the historical log. R10–R14 and R18 refer to that building. Only the Building A portion of R20 remains active. The working register omits those former building records and retains the Building A roof review. Replace the historical R13 reference on G004 item 03 with a fresh lifting review for the current high bay and B+. No previous handling or structural finding carries over. The equipment designation RDG-1 R10 is separate from log item R10.
 
-[Stage schedule](Stages.csv) · [Room inputs](Registers/room_inputs_N.csv) · [Utility inputs](Registers/load_inputs.csv) · [Machine schedule](Registers/Machine_schedule.csv) · [Drawing library](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Drawings.html?rev=N.8)
+[Stage schedule](Stages.csv) · [Room inputs](Registers/room_inputs_N.csv) · [Utility inputs](Registers/load_inputs.csv) · [Machine schedule](Registers/Machine_schedule.csv) · [Drawing library](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/N8/Drawings.html?rev=N.8)
 
 ## Layout notes
 

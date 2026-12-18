@@ -1,0 +1,8 @@
+*.pdf binary
+*.zip binary
+*.glb binary
+*.step -text -diff
+*.dxf -text -diff
+*.csv -text
+docs/*.html -text
+docs/N8/*.html -text
