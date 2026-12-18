@@ -1,8 +1,10 @@
-# PT-01 · Revision N.2 · Design review
+# PT-01 · Revision N.3 · Design review
 
 Stage 01 includes the complete adobe compound. The three dwellings, covered porches and shared terrace remain in place through each industrial expansion. The four stage views follow one design. A100 is an earlier lease reference. The full site also shows the separate 03T study for review.
 
-The compound moves 80 ft west from Revision N. Add 120 ft to the local eastings on the housing sheets to match the campus grid. The road study now extends to E460, with a separate soil investigation area at E472–592, N20–140. Confirm availability of the additional land before fixing the location.
+The compound now sits across from staff parking. Shift the residential drawings 20 ft east and 90 ft south to match the campus grid. The new approach reaches the south road at N−224 to N−250. The soil investigation occupies E372–492, N−70 to N50. Confirm land and service rights.
+
+M102 locates T1 outside the north wall of power and plant room 107, west of 115. The three rooftop air handlers are space allowances. No electrical capacity, HVAC performance, access, distribution or equipment selections have been verified.
 
 **Limits of this issue.** No surveyed site, permit, construction release, shielding design, safety assessment, test authorization, occupancy approval or purchase commitment is represented.
 
@@ -16,6 +18,6 @@ The compound moves 80 ft west from Revision N. Add 120 ft to the local eastings 
 | 03T · Study | The 3,200 sq ft wing proposes one shared bay and a service aisle. | Secure a delivery route, land rights and independent test reviews. Confirm compatibility and time between bookings. Arrange approved external capacity for earlier testing. |
 | 04 | D adds 60,000 sq ft after prototype and pilot work. S3 and T3 are acceptance positions. | Measure demand, yield, time per unit and staffing before separate product releases. Confirm actual packages, access, carrier and loading areas. The 127 ft west component study starts on the industrial drive. It excludes vehicle turns, road access and concurrent traffic. |
 
-The 120 ft walk connects the staff path to the residential meadow. Two seats and 28 planting locations are included. The nearest modeled gravel edge measures 117.25 ft in plan to the converted hall and 59.03 ft to the 03T study. These figures are geometric dimensions only. They establish no protective distance. Confirm new crossings, slopes, emergency access, operation and residential compatibility independently.
+A 26 × 6 ft path links the staff sidewalk to the residential grounds. The greenway model adds two benches and 146 tree locations. Study planting, water use and setbacks with the actual site. Measured gravel-edge gaps are 69.06 ft to the open bay, 52.80 ft to the converted hall and 94 ft to the 03T study. These are geometric dimensions only. They establish no protective distance. Confirm new crossings, slopes, emergency access, operation and residential compatibility independently.
 
 Review all three kitchens and bathrooms, shared wet bar, smoker, heat lamps, water feature, EV posts, fire protection, drinking water and sanitary disposal before occupation. No contractor pricing has been assumed. Check building and operating costs separately. Keep the source register blank and record review evidence in a copy.
