@@ -2,21 +2,22 @@
 
 Print at actual size on 36 × 24 inch ARCH D. Each reader supports continuous scrolling and saving the PDF. Use the issue as well as the sheet number when referencing a drawing.
 
-## P.6 · Site, homes and courtyard
+## P.7 · Site, homes and courtyard
 
 [Download the PDF](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Compound_ARCH_D.pdf) · [Sheet register](Sheet_index.csv)
 
-- [C101 · Site plan and residential staging](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=P.6#1)
-- [C102 · Residential court and garden plan](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=P.6#2)
-- [C103 · Garden dining and open-air cooking](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=P.6#3)
-- [A106 · H-A / Team casita / Four residents](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=P.6#4)
-- [A109 · H-B / Team casita / Two residents](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=P.6#5)
-- [A110 · H-C / Owner’s casita / One resident](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=P.6#6)
-- [C104 · Wet bar cabana and cooking court](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=P.6#7)
+- [C101 · Site plan and residential staging](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=P.7#1)
+- [C102 · Residential court and garden plan](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=P.7#2)
+- [C103 · Garden dining and open-air cooking](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=P.7#3)
+- [A106 · H-A / Team casita / Four residents](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=P.7#4)
+- [A109 · H-B / Team casita / Two residents](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=P.7#5)
+- [A110 · H-C / Owner’s casita / One resident](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=P.7#6)
+- [C104 · Wet bar cabana and cooking court](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=P.7#7)
+- [C105 · Sanitary flow and on-site treatment study](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=P.7#8)
 
 ## P.2 · Shop reference
 
-Use A101 for the shop floor. P.6 supersedes the site and housing shown in this earlier set.
+Use A101 for the shop floor. P.7 supersedes the site and housing shown in this earlier set.
 
 [Download the PDF](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Shop_ARCH_D.pdf) · [Sheet register](Shop_Sheet_index.csv)
 
@@ -39,7 +40,7 @@ Use A101 for the shop floor. P.6 supersedes the site and housing shown in this e
 
 ## Editable sources
 
-Unzip the Three.js project and run `npm ci` and `npm run build` in the viewer folder. Put the two HTML readers and PDFs beside the built viewer for offline use. The drawing source includes the P.2 reference geometry used by the P.6 set. Run `python3 P5/arch/arch.py` with ReportLab and the listed fonts available.
+Unzip the Three.js project and run `npm ci` and `npm run build` in the viewer folder. Put the two HTML readers and PDFs beside the built viewer for offline use. The drawing source includes the P.2 reference geometry used by the P.7 set. Run `python3 P7/arch/arch.py` with ReportLab and the listed fonts available.
 
 ## Earlier issue
 
