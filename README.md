@@ -1,50 +1,32 @@
 # Laurelin at Proto-Town, Texas
 
-Joseph Finberg · Laurelin Technologies · PT-01 · Pre-seed revision P.1 · 18 December 2026
+Laurelin Technologies · PT-01 · P.5 courtyard and site study · 20 December 2026
 
-**[Explore the site](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/?rev=P.1#site/all)** · **[Walk from shop to casita](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/?rev=P.1#site/tour)** · **[14-sheet ARCH D PDF](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Preseed_ARCH_D.pdf)** · **[CAD and drawing library](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Drawings.html)**
+**[Open the compound at dusk](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/?rev=P.5#site/aerial/open)** · [Full site](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/?rev=P.5#site/all) · [Walk from the shop to House C](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/?rev=P.5#site/tour) · [ARCH D drawings](Drawings/README.md)
 
-[![Roof-off view of the single-level shop and adobe casita](Preview/Preseed.png)](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/?rev=P.1#site/cut)
+[![Aerial view at dusk showing three adobe homes, the cabana bar and the two dining tables](Preview/Compound_P5.png)](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/?rev=P.5#site/aerial/open)
 
-The current concept fits six open desks, six prototype benches, four CNC positions, ANOR III and an enclosed cleanroom inside one 7,500 ft² shop. The home across the garden path has one bedroom, one bathroom, a kitchenette and a covered porch.
+The aerial opens with the cabana roof and dining pergola slats lifted. The three houses keep their roofs. Choose **Lower roofs** to restore both covers, **Day** for daylight or **Walk court** to explore on foot. Drag to look around. Use WASD to move and Q or E to turn. Touch controls are available.
 
-## Explore
+## Build sequence
 
-Use **Walk site** for free movement or **Shop → Casita** for a guided walk. Drag to look around. WASD moves, Q and E turn, and Escape returns to the site. Touch controls work on smaller screens. Select Plan or Cutaway to look inside.
+The opening view shows the proposed compound after expansion. The [stage schedule](Stages.csv) separates it from the initial build.
 
-| View | What to inspect |
-|---|---|
-| [Shop](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/#shop/plan) | Receiving, handling lane and south entry |
-| [Cleanroom 115](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/#shop/area) | 1,400 ft² including changing, process stations, service and 780 ft² of modeled clear floor |
-| [CNC positions](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/#shop/cnc) | Initial VF-4 and Mini Mill, future ST-25 and additional Mini Mill |
-| [ANOR III](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/#shop/assembly) | Dry assembly housing and unverified shield locations |
-| [Open studio](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/#shop/desks) | Six desks on the shop floor |
-| [Casita](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/#home/plan) | 520 ft² enclosed plus a 160 ft² porch |
+| Stage | Proposed work |
+| --- | --- |
+| Site review | Confirm the parcel, utility capacity, water and wastewater service, access and residential separation. |
+| Pre-seed | A 10,000 ft² single-level shop and [House C](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/?rev=P.5#north/plan), a 520 ft² one-bedroom home with a covered porch. |
+| Future housing | [House A](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/?rev=P.5#home/plan) and [House B](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/?rev=P.5#south/plan), each with two bedrooms and 780 ft² inside. |
+| Shared courtyard | [Dining for twelve](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/?rev=P.5#site/dine), the [cabana wet bar](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/?rev=P.5#site/bar), [open cooking terrace](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/?rev=P.5#site/cook) and 177 bulbs on 13 strands. The illuminated spans depend on the proposed buildings or separate supports. |
 
-## CAD models
+## Plans and source files
 
-[Download the complete CAD package](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Preseed_CAD.zip) · [CAD source and checks](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/CAD_Source.zip) · [Three.js project](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/ThreeJS_Source.zip) · [Stage register](Stages.csv)
+- **P.5 governs the site, houses and courtyard.** [Browse seven sheets](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=P.5#1) or [download the compound PDF](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Compound_ARCH_D.pdf). [C103](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=P.5#3) shows dining and circulation. [C104](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Plans.html?rev=P.5#7) shows the wet bar elevation, lighting and cooking court.
+- **P.2 is the shop reference.** [Open A101](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Shop_Plans.html#4) or [download the 16-sheet shop set](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Shop_ARCH_D.pdf). Its site and housing sheets predate P.5.
+- Download the [Three.js source](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/ThreeJS_Source.zip) and [compound drawing source](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Drawing_Source.zip). See the [sheet registers and build notes](Drawings/README.md) and [checksums](SHA256SUMS).
 
-STEP and DXF use millimetres from the southwest shop corner with Z up. GLBs use metres, Y up and negative Z north. The visual site includes planting and other details omitted from the solids.
+These are concept drawings for discussion. Do not use them for construction, procurement or operation. Site utilities, water service, equipment clearances, shielding and fire protection remain subject to professional review.
 
-| Assembly | Solid model | Visual model |
-|---|---|---|
-| Full site | [STEP](STEP/Preseed.step) | [GLB](GLB/Preseed.glb) |
-| Shop | [STEP](STEP/Shop.step) | [GLB](GLB/Shop.glb) |
-| Shop without roof | [STEP](STEP/ShopCut.step) | [GLB](GLB/ShopCut.glb) |
-| Cleanroom 115 | [STEP](STEP/Room_115.step) | [GLB](GLB/Room_115.glb) |
-| ANOR III study | [STEP](STEP/ANOR_III.step) | [GLB](GLB/ANOR_III.glb) |
-| Adobe casita | [STEP](STEP/Casita.step) | [GLB](GLB/Casita.glb) |
-| Casita without roof | [STEP](STEP/CasitaCut.step) | [GLB](GLB/CasitaCut.glb) |
+## Earlier studies
 
-[Layered DXFs](DXF/) · [Sheet register](Drawings/README.md) · [Release checksums](SHA256SUMS)
-
-## Design status
-
-Owner study for spatial review only. Verify equipment clearances, service capacity, occupancy, egress, fire protection, environmental separation and local requirements with qualified professionals. No cleanroom class, protective performance or energized test approval is established. Do not use these files for construction or operation.
-
-## Earlier concept
-
-[Archive of the N.8 campus and later stages](Archive/N8/README.md) · [Archived viewer](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/N8/index.html?stage=04#stages)
-
-P.1 supersedes the larger pre-seed concept. The upper office, high bay, extra homes and later factory belong to the earlier study. Future products require a new site and utility review.
+The root STEP, DXF and GLB folders and [P.1 CAD library](https://finberg-laurelin-ceo.github.io/laurelin-proto-town/Drawings.html) describe the earlier 7,500 ft² shop and single casita. Use the P.5 viewer for the current layout. The [N.8 expansion study](Archive/N8/README.md) remains archived.
